@@ -1,0 +1,408 @@
+{
+ "models": {
+  "mlx:mlx-community/Qwen3.5-9B-4bit": {
+   "cold_load": {
+    "wall_s": 4.02,
+    "load_s": 3.01,
+    "prompt_tokens": 15,
+    "prompt_tok_s": 54.4,
+    "gen_tokens": 2,
+    "gen_tok_s": 49.9,
+    "mlx_peak_gb": 5.15
+   },
+   "ollama_ps": "mlx-lm in-process: active 5.04 GB, peak 5.15 GB",
+   "free_mem_pct_loaded": 28,
+   "swap_gb_loaded": 8.1,
+   "router": [
+    {
+     "q": "What's the total amount spent per category?",
+     "expected": "LOCAL",
+     "got": "PARSE_ERROR",
+     "ok": false,
+     "raw": "{\n  \"route\": \"LOCAL\",\n  \"reason\": \"Calculating the total amount spent per category is a straightforward aggregation task that a small local model can handle by generating simple pandas code.\n}",
+     "wall_s": 3.38,
+     "load_s": 0.0,
+     "prompt_tokens": 190,
+     "prompt_tok_s": 462.2,
+     "gen_tokens": 44,
+     "gen_tok_s": 14.9,
+     "mlx_peak_gb": 5.54
+    },
+    {
+     "q": "Which customer spent the most this month?",
+     "expected": "LOCAL",
+     "got": "PARSE_ERROR",
+     "ok": false,
+     "raw": "{\n  \"route\": \"LOCAL\",\n  \"reason\": \"Finding the customer with the highest monthly spend is a simple aggregation and lookup task that a small local model can handle accurately without needing specialized domain knowledge or extensive context.\n}",
+     "wall_s": 4.25,
+     "load_s": 0.0,
+     "prompt_tokens": 189,
+     "prompt_tok_s": 209.3,
+     "gen_tokens": 50,
+     "gen_tok_s": 15.1,
+     "mlx_peak_gb": 5.54
+    },
+    {
+     "q": "Summarise the complaints mentioned in the notes column.",
+     "expected": "LOCAL",
+     "got": "LOCAL",
+     "ok": true,
+     "raw": "{\"route\": \"LOCAL\", \"reason\": \"Summarizing complaints from a spreadsheet column is a straightforward aggregation task that a small local model can handle accurately without needing specialized domain knowledge or deep multi-step analysis.\"}",
+     "wall_s": 3.96,
+     "load_s": 0.0,
+     "prompt_tokens": 192,
+     "prompt_tok_s": 220.2,
+     "gen_tokens": 44,
+     "gen_tok_s": 14.4,
+     "mlx_peak_gb": 5.54
+    },
+    {
+     "q": "Draft a short apology message for the customer whose item arrived damaged.",
+     "expected": "LOCAL",
+     "got": "LOCAL",
+     "ok": true,
+     "raw": "{\"route\": \"LOCAL\", \"reason\": \"Drafting a short apology message is a simple text generation task that does not require deep analysis, specialized domain knowledge, or access to the full spreadsheet data.\"}",
+     "wall_s": 3.59,
+     "load_s": 0.0,
+     "prompt_tokens": 194,
+     "prompt_tok_s": 199.9,
+     "gen_tokens": 43,
+     "gen_tok_s": 16.7,
+     "mlx_peak_gb": 5.54
+    },
+    {
+     "q": "How many orders were paid by UPI from Bengaluru?",
+     "expected": "LOCAL",
+     "got": "PARSE_ERROR",
+     "ok": false,
+     "raw": "{\n  \"route\": \"LOCAL\",\n  \"reason\": \"This is a simple data lookup and filter operation that a small local model can reliably execute using pandas.\n}",
+     "wall_s": 3.95,
+     "load_s": 0.0,
+     "prompt_tokens": 193,
+     "prompt_tok_s": 172.6,
+     "gen_tokens": 38,
+     "gen_tok_s": 13.6,
+     "mlx_peak_gb": 5.54
+    },
+    {
+     "q": "Design a customer-segmentation and retention strategy from this data, with cohort analysis, a 90-day experiment plan and expected ROI.",
+     "expected": "FRONTIER",
+     "got": "PARSE_ERROR",
+     "ok": false,
+     "raw": "{\n\"route\": \"FRONTIER\",\n\"reason\": \"The request requires a multi-step strategic synthesis involving cohort analysis, experimental design, and ROI forecasting that exceeds the capabilities of a small local model for producing expert-level business strategy.\n}",
+     "wall_s": 4.12,
+     "load_s": 0.0,
+     "prompt_tokens": 209,
+     "prompt_tok_s": 211.4,
+     "gen_tokens": 52,
+     "gen_tok_s": 16.8,
+     "mlx_peak_gb": 5.54
+    },
+    {
+     "q": "Explain the GST and TDS implications of refunding these orders under current Indian tax rules.",
+     "expected": "FRONTIER",
+     "got": "PARSE_ERROR",
+     "ok": false,
+     "raw": "{\n  \"route\": \"FRONTIER\",\n  \"reason\": \"The request requires specialized domain knowledge of Indian tax law regarding GST and TDS, which exceeds the capabilities of a small local model and involves complex regulatory logic that must be handled by a frontier model.\n}",
+     "wall_s": 4.67,
+     "load_s": 0.0,
+     "prompt_tokens": 200,
+     "prompt_tok_s": 193.8,
+     "gen_tokens": 59,
+     "gen_tok_s": 16.3,
+     "mlx_peak_gb": 5.54
+    },
+    {
+     "q": "Write a production-grade Python service with tests that reconciles these transactions against our bank's MT940 statement files.",
+     "expected": "FRONTIER",
+     "got": "PARSE_ERROR",
+     "ok": false,
+     "raw": "{\n  \"route\": \"FRONTIER\",\n  \"reason\": \"The request requires building a production-grade financial service with tests that handles specialized domain knowledge (banking standards like MT940) and complex reconciliation logic, which exceeds the capabilities of a small local model.\n}",
+     "wall_s": 4.99,
+     "load_s": 0.0,
+     "prompt_tokens": 205,
+     "prompt_tok_s": 174.3,
+     "gen_tokens": 61,
+     "gen_tok_s": 16.1,
+     "mlx_peak_gb": 5.54
+    }
+   ],
+   "router_think_on": {
+    "out": "{\"route\": \"FRONTIER\", \"reason\": \"This request requires specialized tax and legal domain knowledge which exceeds the capabilities of a small local model.\"}",
+    "thinking_chars": 8461,
+    "wall_s": 129.45,
+    "load_s": 0.0,
+    "prompt_tokens": 198,
+    "prompt_tok_s": 192.0,
+    "gen_tokens": 1956,
+    "gen_tok_s": 15.2,
+    "mlx_peak_gb": 5.54
+   },
+   "codegen": [
+    {
+     "q": "Total amount_inr per category, sorted descending. result = pandas Series indexed by category.",
+     "code": "import pandas as pd\n\nresult = df.groupby('category')['amount_inr'].sum().sort_values(ascending=False)",
+     "ok": true,
+     "error": null,
+     "result": "category\nElectronics    161160.30\nDining         111752.73\nGroceries      104037.56\nApparel         99761.21\nPharmacy        94145.98\nTravel          92635.13\nName: amount_inr, dtype: float64",
+     "expected": "category\nElectronics    161160.30\nDining         111752.73\nGroceries      104037.56\nApparel         99761.21\nPharmacy        94145.98\nTravel          92635.13\nName: amount_inr, dtype: float64",
+     "wall_s": 6.84,
+     "load_s": 0.0,
+     "prompt_tokens": 1461,
+     "prompt_tok_s": 282.6,
+     "gen_tokens": 30,
+     "gen_tok_s": 18.5,
+     "mlx_peak_gb": 6.35
+    },
+    {
+     "q": "Which customer has the highest total spend? result = (customer_name, total_amount) tuple.",
+     "code": "import pandas as pd\nimport numpy as np\n\n# Masking function to replace real values with placeholders based on privacy rules\ndef mask_sensitive_data(df):\n    # Define mapping for privacy levels\n    mask_map = {\n        'MASK_COLUMN': lambda x: f'<{x.upper().split(\"_\")[0]}_{x.split(\"_\")[-1] if \"_\" in x else \"UNKNOWN\"}>',\n        'SCAN_CELLS': lambda x: x  # Keep as is, but we will handle extraction later\n    }\n    \n    # Apply masking to columns marked as MASK_COLUMN\n    mask_cols = ['customer_name', 'email', 'phone', 'pan', 'upi_id']\n    for col in mask_cols:\n        df[col] = df[col].apply(lambda x: f'<{col.upper().split(\"_\")[0]}_{x.split(\"_\")[-1] if \"_\" in x else \"UNKNOWN\"}>')\n    \n    # Handle SCAN_CELLS column (notes) - extract embedded privacy placeholders\n    # This step is crucial because the task asks for customer_name, which might be embedded in notes\n    # We need to extract the actual names from the notes column where they are masked\n    notes = df['notes']\n    customer_name = df['customer_name']\n    \n    # Pattern to find <PERSON_X> in notes\n    import re\n    person_pattern = r'<PERSON_(\\d+)>'\n    email_pattern = r'<EMAIL_(\\d+)>'\n    phone_pattern = r'<PHONE_(\\d+)>'\n    upi_pattern = r'<UPI_(\\d+)>'\n    gov_id_pattern = r'<GOVT_ID_(\\d+)>'\n    \n    # Extract all person IDs from notes\n    notes_person_ids = notes.apply(lambda x: [int(m.group(1)) for m in re.finditer(person_pattern, x)]).explode().astype(int)\n    notes_email_ids = notes.apply(lambda x: [int(m.group(1)) for m in re.finditer(email_pattern, x)]).explode().astype(int)\n    notes_phone_ids = notes.apply(lambda x: [int(m.group(1)) for m in re.finditer(phone_pattern, x)]).explode().astype(int)\n    notes_upi_ids = notes.apply(lambda x: [int(m.group(1)) for m in re.finditer(upi_pattern, x)]).explode().astype(int)\n    notes_gov_ids = notes.apply(lambda x: [int(m.group(1)) for m in re.finditer(gov_id_pattern, x)]).explode().astype(int))\n    \n    # Create a mapping from ID to the actual value based on the row index\n    # Since we don't have the real data, we simulate the mapping logic assuming the ID corresponds to the row index + 1 (1-based)\n    # In a real scenario, we would join with a master table of customers\n    # For this task, we assume the ID in the notes refers to the customer_name in the same row or another row.\n    # However, without the master table, we can only return the customer_name from the row itself if it's not masked,\n    # or we assume the ID maps to the customer_name in the row where that ID appears.\n    \n    # Since the task asks for the customer with the highest total spend, and the customer_name column is masked,\n    # we need to unmask the customer_name column.\n    # The sample data shows customer_name is masked as <PERSON_X>.\n    # We need to map <PERSON_X> to the actual name.\n    # Since we don't have the real data, we will assume the customer_name is the value we need to return.\n    # But wait, the task says \"Which customer has the highest total spend?\".\n    # If customer_name is masked, we cannot return the real name.\n    # However, the task also says \"Values like <PERSON_3> or <EMAIL_2> are privacy placeholders: the real `df` holds the real values\".\n    # This implies that in the real df, customer_name is NOT masked, but in the provided sample, it is masked.\n    # The instruction says \"Assign the final answer to a variable named `result`.\"\n    # And \"Reply with one",
+     "ok": false,
+     "error": "SyntaxError: unmatched ')' (<string>, line 36)",
+     "result": "None",
+     "expected": "('Venkatesh Iyer', np.float64(175029.7))",
+     "wall_s": 88.72,
+     "load_s": 0.0,
+     "prompt_tokens": 1462,
+     "prompt_tok_s": 208.6,
+     "gen_tokens": 1289,
+     "gen_tok_s": 15.8,
+     "mlx_peak_gb": 6.35
+    },
+    {
+     "q": "How many transactions were paid via UPI by customers in Bengaluru? result = int.",
+     "code": "import pandas as pd\n\nresult = int((df[df['city'] == 'Bengaluru'] & (df['payment_method'] == 'UPI'))['txn_id'].count())",
+     "ok": false,
+     "error": "TypeError: unsupported operand type(s) for &: 'float' and 'bool'",
+     "result": "None",
+     "expected": "2",
+     "wall_s": 7.39,
+     "load_s": 0.0,
+     "prompt_tokens": 1461,
+     "prompt_tok_s": 311.6,
+     "gen_tokens": 44,
+     "gen_tok_s": 16.5,
+     "mlx_peak_gb": 6.35
+    },
+    {
+     "q": "Average amount_inr per payment_method, rounded to 2 decimals. result = dict {payment_method: average}.",
+     "code": "import pandas as pd\nimport numpy as np\n\nresult = df.groupby('payment_method')['amount_inr'].mean().round(2).to_dict()",
+     "ok": true,
+     "error": null,
+     "result": "{'COD': 23252.94, 'Card': 18224.05, 'NetBanking': 23271.55, 'UPI': 22806.83}",
+     "expected": "{'COD': 23252.94, 'Card': 18224.05, 'NetBanking': 23271.55, 'UPI': 22806.83}",
+     "wall_s": 6.85,
+     "load_s": 0.0,
+     "prompt_tokens": 1466,
+     "prompt_tok_s": 311.0,
+     "gen_tokens": 37,
+     "gen_tok_s": 17.7,
+     "mlx_peak_gb": 6.35
+    },
+    {
+     "q": "txn_ids whose notes mention a complaint (case-insensitive). result = sorted list of txn_id strings.",
+     "code": "import pandas as pd\n\nresult = df[df['notes'].str.contains('complaint', case=False, na=False)]['txn_id'].tolist()\nresult = sorted(result)",
+     "ok": true,
+     "error": null,
+     "result": "['T-1004', 'T-1008', 'T-1015', 'T-1019', 'T-1022']",
+     "expected": "['T-1004', 'T-1008', 'T-1015', 'T-1019', 'T-1022']",
+     "wall_s": 7.49,
+     "load_s": 0.0,
+     "prompt_tokens": 1464,
+     "prompt_tok_s": 312.3,
+     "gen_tokens": 42,
+     "gen_tok_s": 15.2,
+     "mlx_peak_gb": 6.35
+    }
+   ],
+   "roundtrip": {
+    "record_masked": "{\"txn_id\": \"T-1005\", \"txn_date\": \"2026-11-02\", \"customer_name\": \"<PERSON_4>\", \"email\": \"<EMAIL_4>\", \"phone\": \"<PHONE_4>\", \"pan\": \"<GOVT_ID_4>\", \"upi_id\": \"<UPI_4>\", \"city\": \"Hyderabad\", \"category\": \"Electronics\", \"amount_inr\": 13986.49, \"payment_method\": \"Card\", \"notes\": \"Refund requested by <PERSON_5>'s wife <PERSON_8>, call her on <PHONE_9>\"}",
+    "reply_masked": "Hi <PERSON_5>, we have received your wife <PERSON_8>'s refund request for transaction T-1005 regarding the Electronics purchase of \u20b913,986.49. We will call you on <PHONE_9> shortly to confirm the next steps. Please stay on the line or keep your phone nearby when we reach out.",
+    "reply_rehydrated": "Hi Rahul Menon, we have received your wife Meera Nair's refund request for transaction T-1005 regarding the Electronics purchase of \u20b913,986.49. We will call you on 9008055231 shortly to confirm the next steps. Please stay on the line or keep your phone nearby when we reach out.",
+    "wall_s": 5.71,
+    "load_s": 0.0,
+    "prompt_tokens": 220,
+    "prompt_tok_s": 215.1,
+    "gen_tokens": 76,
+    "gen_tok_s": 16.3,
+    "mlx_peak_gb": 6.35
+   },
+   "local_summary": {
+    "output": "T-1001: Issue GST invoice\nT-1002: Send gift to kavya.reddy@gmail.com\nT-1005: Call Meera Nair on 9008055231 regarding refund\nT-1006: Send gift to kavya.reddy@gmail.com\nT-1008: Follow up on late delivery complaint (coupon already offered)\nT-1010: Purge shared Aadhaar data\nT-1011: Purge shared Aadhaar data\nT-1015: Follow up on late delivery complaint (coupon already offered)\nT-1017: Call Meera Nair on 9008055231 regarding refund\nT-1019: Monitor vendor escalation for damaged item\nT-1020: Call Meera Nair on 9008055231 regarding refund\nT-1022: Monitor vendor escalation for damaged item\nT-1026: Send gift to kavya.reddy@gmail.com\nT-1027: Call Meera Nair on 9008055231 regarding refund",
+    "wall_s": 19.27,
+    "load_s": 0.0,
+    "prompt_tokens": 738,
+    "prompt_tok_s": 295.2,
+    "gen_tokens": 267,
+    "gen_tok_s": 15.9,
+    "mlx_peak_gb": 6.35
+   },
+   "peak_rss_gb_harness": 3.27,
+   "free_mem_pct_end": 28,
+   "swap_gb_end": 6.96,
+   "mem_after": "mlx-lm in-process: active 5.04 GB, peak 6.35 GB"
+  }
+ },
+ "free_mem_pct_start": 67,
+ "swap_gb_start": 6.44,
+ "masking": {
+  "opf_device": "cpu",
+  "opf_load_s": 3.8,
+  "profile_s": 3.3,
+  "mask_s": 0.4,
+  "opf_calls": 14,
+  "opf_seconds": 7.4,
+  "opf_chars": 3582,
+  "peak_rss_gb_after_opf": 3.27,
+  "policies": {
+   "txn_id": {
+    "policy": "KEEP",
+    "label": null,
+    "coverage": 0.0,
+    "avg_len": 6.0,
+    "why": "no PII detected"
+   },
+   "txn_date": {
+    "policy": "KEEP",
+    "label": "DATE",
+    "coverage": 1.0,
+    "avg_len": 10.0,
+    "why": "DATE column kept by policy"
+   },
+   "customer_name": {
+    "policy": "MASK_COLUMN",
+    "label": "PERSON",
+    "coverage": 1.0,
+    "avg_len": 12.8,
+    "why": "100% of values are PERSON"
+   },
+   "email": {
+    "policy": "MASK_COLUMN",
+    "label": "EMAIL",
+    "coverage": 1.0,
+    "avg_len": 21.8,
+    "why": "100% of values are EMAIL"
+   },
+   "phone": {
+    "policy": "MASK_COLUMN",
+    "label": "PHONE",
+    "coverage": 1.0,
+    "avg_len": 13.2,
+    "why": "100% of values are PHONE"
+   },
+   "pan": {
+    "policy": "MASK_COLUMN",
+    "label": "GOVT_ID",
+    "coverage": 1.0,
+    "avg_len": 10.0,
+    "why": "100% of values are GOVT_ID"
+   },
+   "upi_id": {
+    "policy": "MASK_COLUMN",
+    "label": "UPI",
+    "coverage": 1.0,
+    "avg_len": 14.8,
+    "why": "100% of values are UPI"
+   },
+   "city": {
+    "policy": "KEEP",
+    "label": null,
+    "coverage": 0.0,
+    "avg_len": 6.7,
+    "why": "no PII detected"
+   },
+   "category": {
+    "policy": "KEEP",
+    "label": null,
+    "coverage": 0.0,
+    "avg_len": 7.8,
+    "why": "no PII detected"
+   },
+   "amount_inr": {
+    "policy": "KEEP",
+    "label": null,
+    "coverage": 0.0,
+    "avg_len": 7.8,
+    "why": "no PII detected"
+   },
+   "payment_method": {
+    "policy": "KEEP",
+    "label": null,
+    "coverage": 0.0,
+    "avg_len": 5.0,
+    "why": "no PII detected"
+   },
+   "notes": {
+    "policy": "SCAN_CELLS",
+    "label": "PERSON",
+    "coverage": 0.0,
+    "avg_len": 50.1,
+    "why": "free text, 6 of 10 sampled values contain PII"
+   }
+  },
+  "sensitive_occurrences": 184,
+  "leaks": [],
+  "leaks_without_alias": [
+   {
+    "column": "notes",
+    "value": "Rahul",
+    "masked_cell": "Refund requested by Rahul's wife <PERSON_8>, call her on <PHONE_9>"
+   },
+   {
+    "column": "notes",
+    "value": "Rahul",
+    "masked_cell": "Refund requested by Rahul's wife <PERSON_8>, call her on <PHONE_9>"
+   },
+   {
+    "column": "notes",
+    "value": "Rahul",
+    "masked_cell": "Refund requested by Rahul's wife <PERSON_8>, call her on <PHONE_9>"
+   },
+   {
+    "column": "notes",
+    "value": "Rahul",
+    "masked_cell": "Refund requested by Rahul's wife <PERSON_8>, call her on <PHONE_9>"
+   }
+  ],
+  "vault_size": 54
+ },
+ "payload_leaks": [],
+ "log": [
+  "Loaded sheet: 30 rows x 12 cols; 47 known sensitive values",
+  "\nOPF load 3.8s | profiling 3.3s | masking 0.4s | peak RSS 3.27 GB",
+  "  txn_id          KEEP         no PII detected",
+  "  txn_date        KEEP         DATE column kept by policy",
+  "  customer_name   MASK_COLUMN  100% of values are PERSON",
+  "  email           MASK_COLUMN  100% of values are EMAIL",
+  "  phone           MASK_COLUMN  100% of values are PHONE",
+  "  pan             MASK_COLUMN  100% of values are GOVT_ID",
+  "  upi_id          MASK_COLUMN  100% of values are UPI",
+  "  city            KEEP         no PII detected",
+  "  category        KEEP         no PII detected",
+  "  amount_inr      KEEP         no PII detected",
+  "  payment_method  KEEP         no PII detected",
+  "  notes           SCAN_CELLS   free text, 6 of 10 sampled values contain PII",
+  "Leak check without first-name aliases: 4 of 184 survived ['Rahul']",
+  "Leak check: 0 of 184 sensitive occurrences survived masking",
+  "Frontier payload: 3110 chars, sensitive values present: none",
+  "\n=========== mlx:mlx-community/Qwen3.5-9B-4bit ===========",
+  "cold load: {'wall_s': 4.02, 'load_s': 3.01, 'prompt_tokens': 15, 'prompt_tok_s': 54.4, 'gen_tokens': 2, 'gen_tok_s': 49.9, 'mlx_peak_gb': 5.15}\nmlx-lm in-process: active 5.04 GB, peak 5.15 GB\nsystem free memory: 28%",
+  "  route XX  PARSE_ERROR (3.38s) What's the total amount spent per category?",
+  "  route XX  PARSE_ERROR (4.25s) Which customer spent the most this month?",
+  "  route OK  LOCAL    (3.96s) Summarise the complaints mentioned in the notes column.",
+  "  route OK  LOCAL    (3.59s) Draft a short apology message for the customer whose item arrived dama",
+  "  route XX  PARSE_ERROR (3.95s) How many orders were paid by UPI from Bengaluru?",
+  "  route XX  PARSE_ERROR (4.12s) Design a customer-segmentation and retention strategy from this data, ",
+  "  route XX  PARSE_ERROR (4.67s) Explain the GST and TDS implications of refunding these orders under c",
+  "  route XX  PARSE_ERROR (4.99s) Write a production-grade Python service with tests that reconciles the",
+  "  same request with thinking ON: 129.45s, 1956 tokens -> {\"route\": \"FRONTIER\", \"reason\": \"This request requires specialized tax and legal",
+  "  code OK  (6.84s, 18.5 tok/s) Total amount_inr per category, sorted descending. result = p",
+  "  code XX  (88.72s, 15.8 tok/s) Which customer has the highest total spend? result = (custom  [SyntaxError: unmatched ')' (<string>, line 36)]\n     got None\n     exp ('Venkatesh Iyer', np.float64(175029.7))",
+  "  code XX  (7.39s, 16.5 tok/s) How many transactions were paid via UPI by customers in Beng  [TypeError: unsupported operand type(s) for &: 'float' and 'bool']\n     got None\n     exp 2",
+  "  code OK  (6.85s, 17.7 tok/s) Average amount_inr per payment_method, rounded to 2 decimals",
+  "  code OK  (7.49s, 15.2 tok/s) txn_ids whose notes mention a complaint (case-insensitive). ",
+  "  round trip (5.71s)\n    masked reply : Hi <PERSON_5>, we have received your wife <PERSON_8>'s refund request for transaction T-1005 regarding the Electronics purchase of \u20b913,986.49. We will call you on <PHONE_9> shortly to confirm the next steps. Please stay on the line or keep your phone nearby when we reach out.\n    rehydrated   : Hi Rahul Menon, we have received your wife Meera Nair's refund request for transaction T-1005 regarding the Electronics purchase of \u20b913,986.49. We will call you on 9008055231 shortly to confirm the next steps. Please stay on the line or keep your phone nearby when we reach out.",
+  "  local notes summary (19.27s, 15.9 tok/s, prompt 295.2 tok/s)",
+  "  memory: mlx-lm in-process: active 5.04 GB, peak 6.35 GB | sys free 28% | swap used 6.96 GB"
+ ]
+}

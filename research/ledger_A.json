@@ -1,0 +1,533 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://ollama.com/library/qwen3.5:9b-mtp-q4_K_M",
+      "title": "Ollama library: qwen3.5:9b-mtp-q4_K_M",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "url": "https://github.com/ollama/ollama/pull/17454",
+      "title": "ollama PR #17454: mlx: qwen3.5 MTP speculative decoding",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "url": "https://github.com/ollama/ollama/issues/18541",
+      "title": "ollama issue #18541: MTP regression with Qwen3.8 27B",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "url": "https://github.com/ml-explore/mlx-lm/pull/990",
+      "title": "mlx-lm PR #990: Native MTP speculative decoding (Qwen3.5/3.6)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "url": "https://github.com/ml-explore/mlx-lm/pull/1740",
+      "title": "mlx-lm PR #1740: Native Qwen MTP with transactional prompt-cache reuse",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "url": "https://mlx-optiq.com/blog/mtp-on-apple-silicon",
+      "title": "mlx-optiq: Getting MTP to actually work on Apple Silicon",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "url": "https://github.com/Anionex/qwen35-mtp-mlx",
+      "title": "Anionex/qwen35-mtp-mlx",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "url": "https://github.com/hanxiao/dflash-mlx",
+      "title": "hanxiao/dflash-mlx",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "url": "https://github.com/Aryagm/dflash-mlx",
+      "title": "Aryagm/dflash-mlx",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "url": "https://github.com/jundot/omlx/issues/6215",
+      "title": "omlx issue #6215: DFlash2 almost no speedup on base M4",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "url": "https://ollama.com/library/qwen3.5/tags",
+      "title": "Ollama library: qwen3.5 tags",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "url": "https://llmcheck.net/guides/ollama-mlx-mac",
+      "title": "LLMCheck: Ollama on MLX (0.40+) guide",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "url": "https://ollama.com/blog/mlx-performance",
+      "title": "Ollama blog: highest performance on Apple Silicon with MLX (NVFP4)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "url": "https://ollama.com/blog/mlx",
+      "title": "Ollama blog: Ollama is now powered by MLX (preview)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "url": "https://ollama.com/blog/faster-gemma-4-mlx-mtp",
+      "title": "Ollama blog: Faster Gemma 4 on MLX with MTP",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "url": "https://github.com/ollama/ollama/issues/17933",
+      "title": "ollama issue #17933: structured outputs silently ignored on MLX backend",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "url": "https://machinelearning.apple.com/research/exploring-llms-mlx-m5",
+      "title": "Apple ML Research: Exploring LLMs with MLX and the Neural Accelerators in the M5 GPU",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "url": "https://al-engr.com/m5-nax-coverage-map.html",
+      "title": "al-engr: M5 NAX coverage map",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 19,
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.32.6",
+      "title": "Ollama v0.32.6 release notes",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 20,
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.33.1",
+      "title": "Ollama v0.33.1 release notes",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 21,
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.34.4",
+      "title": "Ollama v0.34.4 release notes",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 22,
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.4",
+      "title": "Ollama v0.40.4 release notes",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 23,
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.12",
+      "title": "Ollama v0.40.12 release notes",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 24,
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.17",
+      "title": "Ollama v0.40.17 release notes",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 25,
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.20.4",
+      "title": "Ollama v0.20.4 release notes",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 26,
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.34.3",
+      "title": "Ollama v0.34.3 release notes",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 27,
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1",
+      "title": "Ollama v0.40.22-rc1 release notes",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 28,
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.34.0",
+      "title": "Ollama v0.34.0 release notes",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 29,
+      "url": "https://github.com/ml-explore/mlx-lm/releases/tag/v0.31.2",
+      "title": "mlx-lm v0.31.2 release notes",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 30,
+      "url": "https://github.com/ml-explore/mlx-lm/releases/tag/v0.32.0",
+      "title": "mlx-lm v0.32.0 release notes",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 31,
+      "url": "https://ollama.com/library/qwen3.5:9b-mtp-nvfp4",
+      "title": "Ollama library: qwen3.5:9b-mtp-nvfp4",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 32,
+      "url": "https://huggingface.co/mlx-community/Qwen3.5-9B-OptiQ-4bit",
+      "title": "HF: mlx-community/Qwen3.5-9B-OptiQ-4bit model card",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 33,
+      "url": "https://huggingface.co/nace-ai/Qwen3.5-9B-MLX",
+      "title": "HF: nace-ai/Qwen3.5-9B-MLX model card",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 34,
+      "url": "https://huggingface.co/api/resolve-cache/models/Xylolabs/Qwen3.5-9B-MLX-3bit/00c5ac012bf1d514ada3fc350e2a20b60cabb6d0/BENCHMARKS.md?download=true&etag=%22fbb8538c68386cfe57092622e9593f547763ae9f%22",
+      "title": "Xylolabs Qwen3.5-9B MLX BENCHMARKS.md (KL vs BF16)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 35,
+      "url": "https://github.com/nace-ai/kapitsa/blob/main/bench/results/kquant-public-h2h-20261111.md",
+      "title": "nace-ai/kapitsa: KQuant vs public Q4-class packs (11 Nov 2026)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 36,
+      "url": "https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/LEARNED_QUANTS.md",
+      "title": "mlx-lm LEARNED_QUANTS.md (DWQ/AWQ/dynamic/GPTQ)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 37,
+      "url": "https://krakowiak.eu/quantization/mlx-dwq",
+      "title": "krakowiak.eu: MLX DWQ summary",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 38,
+      "url": "https://mlx-optiq.com/docs/qwen",
+      "title": "mlx-optiq docs: Qwen on Apple Silicon",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 39,
+      "url": "https://huggingface.co/mlx-community/Qwen3.5-9B-4bit",
+      "title": "HF: mlx-community/Qwen3.5-9B-4bit",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 40,
+      "url": "https://localbench.substack.com/p/qwen-3-5-9b-gguf-quality-benchmark",
+      "title": "localbench: Qwen 3.5 9B GGUF quality benchmark",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 41,
+      "url": "https://unsloth.ai/docs/models/qwen3.5/gguf-benchmarks",
+      "title": "Unsloth: Qwen3.5 GGUF benchmarks",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 42,
+      "url": "https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER.md",
+      "title": "mlx-lm SERVER.md",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 43,
+      "url": "https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/SERVER_V2.md",
+      "title": "mlx-lm SERVER_V2.md (experimental server)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 44,
+      "url": "https://dottxt-ai.github.io/outlines/latest/api_reference/models/mlxlm",
+      "title": "Outlines API reference: mlxlm model",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 45,
+      "url": "https://lmstudio.ai/docs/developer/openai-compat/structured-output?full=1",
+      "title": "LM Studio docs: Structured Output",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 46,
+      "url": "https://github.com/lmstudio-ai/mlx-engine",
+      "title": "lmstudio-ai/mlx-engine README",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 47,
+      "url": "https://github.com/Homebrew/homebrew-core/issues/302645",
+      "title": "Homebrew issue #302645: ollama MLX structured output broken (xgrammar dylib missing)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 48,
+      "url": "https://arxiv.org/html/2610.09139",
+      "title": "arXiv 2610.09139: Breaking the Space Barrier (constrained decoding on MLX)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 49,
+      "url": "https://github.com/jundot/omlx/issues/5776",
+      "title": "oMLX issue #5776: MTP disabled with response_format json_schema",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 50,
+      "url": "https://github.com/ddalcu/mlx-serve/issues/331",
+      "title": "mlx-serve issue #331: JSON schema output returned as reasoning with Qwen thinking",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 51,
+      "url": "https://github.com/Neywa-Labs/mlx-vlm/pull/1047",
+      "title": "mlx-vlm PR #1047: server json_schema response_format (llguidance)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 52,
+      "url": "https://github.com/Neywa-Labs/mlx-vlm/pull/1172",
+      "title": "mlx-vlm PR #1172: response_format json_object",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 53,
+      "url": "https://huggingface.co/Qwen/Qwen3.5-9B",
+      "title": "HF: Qwen/Qwen3.5-9B model card",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 54,
+      "url": "https://github.com/Blaizzy/mlx-vlm",
+      "title": "mlx-vlm README (Neywa-Labs)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 55,
+      "url": "https://docs.ollama.com/capabilities/thinking",
+      "title": "Ollama docs: Thinking",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 56,
+      "url": "https://github.com/ollama/ollama/pull/17566",
+      "title": "ollama PR #17566: bound thinking with a token budget",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 57,
+      "url": "https://arxiv.org/pdf/2611.02278",
+      "title": "arXiv 2611.02278: Concise-9B",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 58,
+      "url": "https://arxiv.org/html/2612.02436",
+      "title": "arXiv 2612.02436: When Budget Forcing Fails",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 59,
+      "url": "https://zenn.dev/seeda_yuto/articles/qwen35-small-benchmark",
+      "title": "Zenn: Qwen3.5 Small 18-task comparison (thinking-mode trap)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 60,
+      "url": "https://github.com/Neywa-Labs/mlx-vlm/issues/1294",
+      "title": "mlx-vlm issue #1294: json_schema + enable_thinking broken on 0.6.0/0.6.1",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 61,
+      "url": "https://github.com/Blaizzy/mlx-vlm/pull/1299/files",
+      "title": "mlx-vlm PR #1299: Fix structured output with thinking enabled",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 62,
+      "url": "https://github.com/ml-explore/mlx/issues/4955",
+      "title": "mlx issue #4955: No way to check from Python whether MLX can use NAX kernels",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 63,
+      "url": "https://github.com/ml-explore/mlx/issues/4525",
+      "title": "mlx issue #4525: macOS 26 wheel built for 26.2 tagged macosx_26_0",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 64,
+      "url": "https://github.com/ml-explore/mlx/issues/3821",
+      "title": "mlx issue #3821: source builds silently drop NAX kernels when deployment target < 26.2",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 65,
+      "url": "https://github.com/ml-explore/mlx/pull/3622",
+      "title": "mlx PR #3622: NAX requires MACOSX_DEPLOYMENT_TARGET=26.2",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 66,
+      "url": "https://github.com/ml-explore/mlx/pull/2772",
+      "title": "mlx PR #2772: Add Neural Accelerator Support",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 67,
+      "url": "https://github.com/ml-explore/mlx/pull/4956",
+      "title": "mlx PR #4956: Expose NAX kernel availability to Python",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 68,
+      "url": "https://github.com/ml-explore/mlx/releases/tag/v0.32.5",
+      "title": "mlx v0.32.5 release notes",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 69,
+      "url": "https://pypi.org/project/mlx-metal/0.32.5",
+      "title": "PyPI: mlx-metal 0.32.5 wheels",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 70,
+      "url": "https://developer.apple.com/videos/play/wwdc2026/232",
+      "title": "WWDC26 session 232: Run local agentic AI on the Mac using MLX",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 71,
+      "url": "https://omlx.ai/benchmarks/performance/9rpfw1t9",
+      "title": "oMLX benchmark: mlx-community Qwen3.5-9B-4bit on M5 (8c) 16GB, 4k",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 72,
+      "url": "https://omlx.ai/benchmarks/performance/turrtgqi",
+      "title": "oMLX benchmark: Qwen3.5-9B-MLX-4bit on M5 (10c) 16GB",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 73,
+      "url": "https://omlx.ai/benchmarks/performance/ywq7ye2n",
+      "title": "oMLX benchmark: Qwen3.5-4B-MLX-4bit on M5 (8c) 16GB",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 74,
+      "url": "https://llamaperf.com/report/841f288d-9dec-4c72-943d-8df639b19239",
+      "title": "llamaperf report: Qwen3.5 9B on M5 16GB 33-37 t/s with MTP",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 75,
+      "url": "https://github.com/mudler/LocalAI/issues/12451",
+      "title": "LocalAI issue #12451: prompt cache never reused for hybrid models",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 76,
+      "url": "https://github.com/ml-explore/mlx-lm/pull/1006",
+      "title": "mlx-lm PR #1006: Enable prefix cache reuse for hybrid models",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 77,
+      "url": "https://github.com/ml-explore/mlx-lm/pull/1019",
+      "title": "mlx-lm PR #1019: Refactor LRUPromptCache",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 78,
+      "url": "https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/cache_prompt.py",
+      "title": "mlx-lm cache_prompt.py",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 79,
+      "url": "https://github.com/ml-explore/mlx-lm/blob/main/mlx_lm/examples/chat.py",
+      "title": "mlx-lm examples/chat.py (prompt cache save/load)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 80,
+      "url": "https://brianpfeil.com/courses/mlx-lm/lessons/0006-chat-and-the-kv-cache.html",
+      "title": "mlx-lm course lesson 6: Chat & the KV cache",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 81,
+      "url": "https://github.com/sch0tten/mlx-mtp",
+      "title": "sch0tten/mlx-mtp: MTP + prefix cache patch for mlx-lm 0.32.2",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 82,
+      "url": "https://github.com/ml-explore/mlx-lm/issues/846",
+      "title": "mlx-lm issue #846: speculative decoding incorrect output with Qwen3 (open)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 83,
+      "url": "https://github.com/ml-explore/mlx-lm/issues/980",
+      "title": "mlx-lm issue #980: prefix cache reuse broken for hybrid models",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 84,
+      "url": "https://localai.co.kr/en/guides/prompt-cache-prefix-cache",
+      "title": "localai.co.kr: MLX-LM server cache guide",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 85,
+      "url": "https://dottxt-ai.github.io/outlines/latest/features/models/mlxlm",
+      "title": "Outlines docs: mlx-lm integration",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 86,
+      "url": "https://dottxt-ai.github.io/outlines/latest/features/advanced/backends",
+      "title": "Outlines docs: structured generation backends",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 87,
+      "url": "https://github.com/guidance-ai/llguidance/commit/c627a39689c9147fe7b072e5075960d16d43fc73",
+      "title": "llguidance commit: add llguidance.numpy and llguidance.mlx",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 88,
+      "url": "https://andrewroseit.com/posts/e23f-humaneval-thinking-vs-off-4b",
+      "title": "Andrew Rose: HumanEval thinking vs off, Qwen3.5-4B (Nov 2026)",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

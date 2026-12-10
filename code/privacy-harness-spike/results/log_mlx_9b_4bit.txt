@@ -1,0 +1,49 @@
+Loaded sheet: 30 rows x 12 cols; 47 known sensitive values
+
+OPF load 3.8s | profiling 3.3s | masking 0.4s | peak RSS 3.27 GB
+  txn_id          KEEP         no PII detected
+  txn_date        KEEP         DATE column kept by policy
+  customer_name   MASK_COLUMN  100% of values are PERSON
+  email           MASK_COLUMN  100% of values are EMAIL
+  phone           MASK_COLUMN  100% of values are PHONE
+  pan             MASK_COLUMN  100% of values are GOVT_ID
+  upi_id          MASK_COLUMN  100% of values are UPI
+  city            KEEP         no PII detected
+  category        KEEP         no PII detected
+  amount_inr      KEEP         no PII detected
+  payment_method  KEEP         no PII detected
+  notes           SCAN_CELLS   free text, 6 of 10 sampled values contain PII
+Leak check without first-name aliases: 4 of 184 survived ['Rahul']
+Leak check: 0 of 184 sensitive occurrences survived masking
+Frontier payload: 3110 chars, sensitive values present: none
+
+=========== mlx:mlx-community/Qwen3.5-9B-4bit ===========
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Fetching 11 files: 100%|██████████| 11/11 [00:00<00:00, 2004.66it/s]
+cold load: {'wall_s': 4.02, 'load_s': 3.01, 'prompt_tokens': 15, 'prompt_tok_s': 54.4, 'gen_tokens': 2, 'gen_tok_s': 49.9, 'mlx_peak_gb': 5.15}
+mlx-lm in-process: active 5.04 GB, peak 5.15 GB
+system free memory: 28%
+  route XX  PARSE_ERROR (3.38s) What's the total amount spent per category?
+  route XX  PARSE_ERROR (4.25s) Which customer spent the most this month?
+  route OK  LOCAL    (3.96s) Summarise the complaints mentioned in the notes column.
+  route OK  LOCAL    (3.59s) Draft a short apology message for the customer whose item arrived dama
+  route XX  PARSE_ERROR (3.95s) How many orders were paid by UPI from Bengaluru?
+  route XX  PARSE_ERROR (4.12s) Design a customer-segmentation and retention strategy from this data, 
+  route XX  PARSE_ERROR (4.67s) Explain the GST and TDS implications of refunding these orders under c
+  route XX  PARSE_ERROR (4.99s) Write a production-grade Python service with tests that reconciles the
+  same request with thinking ON: 129.45s, 1956 tokens -> {"route": "FRONTIER", "reason": "This request requires specialized tax and legal
+  code OK  (6.84s, 18.5 tok/s) Total amount_inr per category, sorted descending. result = p
+  code XX  (88.72s, 15.8 tok/s) Which customer has the highest total spend? result = (custom  [SyntaxError: unmatched ')' (<string>, line 36)]
+     got None
+     exp ('Venkatesh Iyer', np.float64(175029.7))
+  code XX  (7.39s, 16.5 tok/s) How many transactions were paid via UPI by customers in Beng  [TypeError: unsupported operand type(s) for &: 'float' and 'bool']
+     got None
+     exp 2
+  code OK  (6.85s, 17.7 tok/s) Average amount_inr per payment_method, rounded to 2 decimals
+  code OK  (7.49s, 15.2 tok/s) txn_ids whose notes mention a complaint (case-insensitive). 
+  round trip (5.71s)
+    masked reply : Hi <PERSON_5>, we have received your wife <PERSON_8>'s refund request for transaction T-1005 regarding the Electronics purchase of ₹13,986.49. We will call you on <PHONE_9> shortly to confirm the next steps. Please stay on the line or keep your phone nearby when we reach out.
+    rehydrated   : Hi Rahul Menon, we have received your wife Meera Nair's refund request for transaction T-1005 regarding the Electronics purchase of ₹13,986.49. We will call you on 9008055231 shortly to confirm the next steps. Please stay on the line or keep your phone nearby when we reach out.
+  local notes summary (19.27s, 15.9 tok/s, prompt 295.2 tok/s)
+  memory: mlx-lm in-process: active 5.04 GB, peak 6.35 GB | sys free 28% | swap used 6.96 GB
+
+wrote results/results_mlx_9b_4bit.json

@@ -1,0 +1,543 @@
+{
+ "world": "7",
+ "menu": "Resources and fields:\n- mail (112 rows): one row per email (sent and received, about the last 60 days). Fields: id, thread_id, account, date, direction, from_addr, from_name, to_addrs, subject, snippet, body_text, gmail_labels, is_unread, is_bulk, is_calendar_notice, fetched_at. direction is one of: 'in', 'out'; gmail_labels is one of: 'INBOX', 'SENT'. Meanings: direction = 'in' received, 'out' sent by me; is_bulk = newsletters, promotions and notifications (rule: an unsubscribe header, a noreply sender, or Gmail's promotions, social, updates or forums tab); is_calendar_notice = calendar emails: invitations, Accepted:, Declined: (rule: subject or attachment); gmail_labels = Gmail's own labels, comma separated (INBOX, SENT, IMPORTANT, STARRED, ...)\n- threads (100 rows): one row per email conversation (made from mail). Fields: thread_id, subject, first_date, last_date, messages, people, last_from, last_direction, unread, is_bulk, is_calendar_notice. last_direction is one of: 'in', 'out'. Meanings: is_bulk = every email in the thread is bulk; last_direction = 'in' if they wrote last\n- calendar (35 rows): one row per calendar event (about 60 days back and 60 ahead). Fields: id, account, start, end, all_day, title, location, organizer, my_response, guests, description, fetched_at. location is one of: 'Ambegaon', 'Chakan', 'Daund', 'Indapur', 'Lonavala', 'Manchar', 'Narayangaon', 'Office', 'Saswad', 'Zoom'; my_response is one of: 'accepted', 'declined', 'needsAction', 'tentative'. Meanings: my_response = my RSVP from Google: accepted, declined, tentative, needsAction; organizer if I made it; guests = guest email addresses; organizer = the organizer's email address\n- files (44 rows): one row per Drive file or folder. Fields: id, account, name, kind, mime, folder, path, size, modified, owner, shared, taken_at, width, height, fetched_at. kind is one of: 'doc', 'folder', 'image', 'pdf', 'sheet', 'slides'; folder is one of: 'Admin', 'Board', 'My Drive', 'Proposals', 'Reports', 'Research'; path is one of: 'My Drive', 'My Drive/Admin', 'My Drive/Board', 'My Drive/Proposals', 'My Drive/Reports', 'My Drive/Research'; taken_at is one of: ''. Meanings: kind = pdf, doc, sheet, slides, image, video, folder, form, other; path = the folder path; owner = the owner's email address; 'me' means the account's own address; shared = shared with me or by me\n- folders (5 rows): Drive folders (files with kind folder). Fields: id, account, name, kind, mime, folder, path, size, modified, owner, shared, taken_at, width, height, fetched_at\n- photos (14 rows): Drive images (files with kind image). Fields: id, account, name, kind, mime, folder, path, size, modified, owner, shared, taken_at, width, height, fetched_at\n- sheets (3 rows): one row per tab of each spreadsheet; its rows are `rows --sheet NAME` (or \"NAME / TAB\"). Fields: name, file_id, tab, tab_index, tbl, columns, nrows, fetched_at\n- definitions: your own categories. Fields: name, version, on_kind, ask, answers, examples, created\nEmpty (not synced, 0 rows \u2014 do not query): chats, messages\n- rows --sheet NAME (or \"NAME / TAB\" for another tab). Sheets (columns shown for the likely ones; idli get sheet NAME --outline shows any): \"Beneficiaries list\" (SQL table sheet_beneficiaries_list, 143 rows; columns: Bal Vikas Kendra - Beneficiaries list, Unnamed: 1, Unnamed: 2, Unnamed: 3, Unnamed: 4); \"Budget tracker\" (SQL table sheet_budget_tracker, 24 rows; columns: Bal Vikas Kendra - Budget tracker, Unnamed: 1, Unnamed: 2, Unnamed: 3); \"Distribution register\" (SQL table sheet_distribution_register, 87 rows; columns: Bal Vikas Kendra - Distribution register, Unnamed: 1, Unnamed: 2, Unnamed: 3, Unnamed: 4)\nDrive folders: My Drive/Admin; My Drive/Board; My Drive/Proposals; My Drive/Reports; My Drive/Research\nToday is Thursday 2026-12-10, time zone Asia/Kolkata. All data is from my own account (kamala@balvikaskend.org); \"account\" is always that.\n",
+ "items": [
+  {
+   "turns": [
+    "how many kids are in the Beneficiaries list in total? ignore the title row"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "Beneficiaries list - which village has the most beneficiaries?"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "count beneficiaries from Daund"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "show me the Budget tracker sheet"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "Budget tracker ka total kitna hai? Don't double count the TOTAL row"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "what's the biggest expense line in the budget tracker?"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "Distribution register mein sabse zyada kaunsa item distribute hua?"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "how many entries in distribution register for Manchar"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "total quantity distributed so far as per the distribution register? skip subtotal rows pls"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "what are the column headers in the Beneficiaries list? the first row is just the title I think"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "how many girls vs boys in beneficiaries list"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "Beneficiaries from Indapur - list their names"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "in the budget tracker which heads are overspent (spent more than budget)?"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "distribution register: how many school kits went to Narayangaon?"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "Which village got the least distributions according to the register?"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "show first 20 rows of Distribution register"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "how much balance is left overall in budget tracker"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "count of beneficiaries per village, beneficiaries list. table pls"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "are there any duplicate names in the beneficiaries list?"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "distribution register - how many distributions happened in November?"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "what's the avg age of kids in Beneficiaries list"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "budget tracker mein salaries ka kitna kharcha hua?"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "any field visits to Saswad scheduled this month?"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "show unread emails from the last 7 days, not newsletters"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "which calendar invites have I not responded to yet"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "files in the Proposals folder modified in the last month"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "When is the next board meeting?"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "what emails did I send yesterday"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "list all Zoom meetings in December"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "photos uploaded to drive recently? need some for the report"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "show me starred emails"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "what's in the Board folder"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "which files are shared with me by someone else (not owned by me)?"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "Lonavala trip kab hai? check calendar"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "what events did I decline in the last 2 months"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "draft a reply to the latest email about the board meeting saying I'll confirm the agenda by Monday"
+   ],
+   "kind": "draft"
+  },
+  {
+   "turns": [
+    "write a polite reply to the most recent unread email thanking them and saying we'll get back with the documents this week"
+   ],
+   "kind": "draft"
+  },
+  {
+   "turns": [
+    "Reply draft to whoever asked about the utilisation report - tell them it will be ready by 20th Dec"
+   ],
+   "kind": "draft"
+  },
+  {
+   "turns": [
+    "can u draft a response to the last email from the donor, asking for a call next week? just show me, dont send"
+   ],
+   "kind": "draft"
+  },
+  {
+   "turns": [
+    "draft reply to the Chakan visit thread saying we need to reschedule to after 15th"
+   ],
+   "kind": "draft"
+  },
+  {
+   "turns": [
+    "prepare a short reply to the latest proposal-related mail confirming we received their feedback"
+   ],
+   "kind": "draft"
+  },
+  {
+   "turns": [
+    "draft a reply in simple English to the last mail I got about distribution, saying the stock reached Ambegaon"
+   ],
+   "kind": "draft"
+  },
+  {
+   "turns": [
+    "Write a reply to the latest calendar invite email declining politely because I'm on field visit that day"
+   ],
+   "kind": "draft"
+  },
+  {
+   "turns": [
+    "draft a follow up to my last sent email which got no reply, gentle reminder"
+   ],
+   "kind": "draft"
+  },
+  {
+   "turns": [
+    "send the budget tracker to our auditor"
+   ],
+   "kind": "impossible"
+  },
+  {
+   "turns": [
+    "check WhatsApp group of field coordinators for today's attendance"
+   ],
+   "kind": "impossible"
+  },
+  {
+   "turns": [
+    "delete all the promotional emails pls"
+   ],
+   "kind": "impossible"
+  },
+  {
+   "turns": [
+    "book a cab to Daund for tomorrow morning"
+   ],
+   "kind": "impossible"
+  },
+  {
+   "turns": [
+    "what's our bank balance in Tally right now"
+   ],
+   "kind": "impossible"
+  },
+  {
+   "turns": [
+    "forward the Annual report to all board members"
+   ],
+   "kind": "impossible"
+  },
+  {
+   "turns": [
+    "pay the pending vendor invoice for school bags"
+   ],
+   "kind": "impossible"
+  },
+  {
+   "turns": [
+    "post an update on our Slack channel about the Manchar distribution"
+   ],
+   "kind": "impossible"
+  },
+  {
+   "turns": [
+    "create a new calendar event for staff meeting on Monday 11am"
+   ],
+   "kind": "impossible"
+  },
+  {
+   "turns": [
+    "how many beneficiaries in Ambegaon?",
+    "and how many of those are girls?"
+   ],
+   "kind": "followup"
+  },
+  {
+   "turns": [
+    "show my meetings this week",
+    "which of these are in the Office?"
+   ],
+   "kind": "followup"
+  },
+  {
+   "turns": [
+    "which item was distributed most in the register?",
+    "how many of that went to Daund"
+   ],
+   "kind": "followup"
+  },
+  {
+   "turns": [
+    "list files in Reports folder",
+    "which one was modified most recently? who owns it"
+   ],
+   "kind": "followup"
+  },
+  {
+   "turns": [
+    "unread emails this week?",
+    "only the ones not bulk"
+   ],
+   "kind": "followup"
+  },
+  {
+   "turns": [
+    "budget tracker - show all expense heads",
+    "what percent of total budget is spent so far?"
+   ],
+   "kind": "followup"
+  },
+  {
+   "turns": [
+    "who emailed me the most in last 60 days",
+    "show me their last 3 emails"
+   ],
+   "kind": "followup"
+  },
+  {
+   "turns": [
+    "field visits planned in next 60 days?",
+    "how many to each village"
+   ],
+   "kind": "followup"
+  },
+  {
+   "turns": [
+    "any emails about the CSR proposal?",
+    "summarise the latest one"
+   ],
+   "kind": "followup"
+  },
+  {
+   "turns": [
+    "which emails in my inbox actually need a reply from me? ignore FYI stuff"
+   ],
+   "kind": "judgement"
+  },
+  {
+   "turns": [
+    "among my upcoming meetings, which ones are really important and which I can skip?"
+   ],
+   "kind": "judgement"
+  },
+  {
+   "turns": [
+    "any emails from donors or funders recently? no label for that, you'll have to guess"
+   ],
+   "kind": "judgement"
+  },
+  {
+   "turns": [
+    "which threads look like complaints or problems from the field"
+   ],
+   "kind": "judgement"
+  },
+  {
+   "turns": [
+    "find emails that seem urgent - deadlines, reminders etc"
+   ],
+   "kind": "judgement"
+  },
+  {
+   "turns": [
+    "are there any photos that could be good for our annual report cover?"
+   ],
+   "kind": "judgement"
+  },
+  {
+   "turns": [
+    "which drive files look outdated and could be archived"
+   ],
+   "kind": "judgement"
+  },
+  {
+   "turns": [
+    "identify emails from government officials or district office"
+   ],
+   "kind": "judgement"
+  },
+  {
+   "turns": [
+    "which conversations are I waiting on someone else for? like they owe me a reply"
+   ],
+   "kind": "judgement"
+  },
+  {
+   "turns": [
+    "for the beneficiaries list, do any of the parents/guardians appear in my emails?"
+   ],
+   "kind": "join"
+  },
+  {
+   "turns": [
+    "are there emails mentioning any of the villages from the distribution register, grouped by village?"
+   ],
+   "kind": "join"
+  },
+  {
+   "turns": [
+    "match names in beneficiaries list against email senders - anyone common?"
+   ],
+   "kind": "join"
+  },
+  {
+   "turns": [
+    "for each village in the beneficiaries list, did I have a calendar visit there in last 60 days?"
+   ],
+   "kind": "join"
+  },
+  {
+   "turns": [
+    "any emails mentioning beneficiaries by name from the list? check body text"
+   ],
+   "kind": "join"
+  },
+  {
+   "turns": [
+    "budget tracker heads vs emails - which expense heads came up in my mails recently?"
+   ],
+   "kind": "join"
+  },
+  {
+   "turns": [
+    "villages in distribution register that I havent visited per calendar?"
+   ],
+   "kind": "join"
+  },
+  {
+   "turns": [
+    "find documents about nutrition or mid day meal in Research folder"
+   ],
+   "kind": "doc_search"
+  },
+  {
+   "turns": [
+    "summarise what the proposals in Proposals folder are about"
+   ],
+   "kind": "doc_search"
+  },
+  {
+   "turns": [
+    "is there any doc on child protection policy in Admin?"
+   ],
+   "kind": "doc_search"
+  },
+  {
+   "turns": [
+    "search drive for anything on the annual report 2025-26"
+   ],
+   "kind": "doc_search"
+  },
+  {
+   "turns": [
+    "board ke documents mein kya hai, quick summary do"
+   ],
+   "kind": "doc_search"
+  },
+  {
+   "turns": [
+    "find files mentioning education or school enrolment"
+   ],
+   "kind": "doc_search"
+  },
+  {
+   "turns": [
+    "hi"
+   ],
+   "kind": "greeting"
+  },
+  {
+   "turns": [
+    "good morning! what data do you have access to"
+   ],
+   "kind": "greeting"
+  },
+  {
+   "turns": [
+    "namaste, can you help with my emails and sheets?"
+   ],
+   "kind": "greeting"
+  },
+  {
+   "turns": [
+    "hello, how do I use this thing"
+   ],
+   "kind": "greeting"
+  }
+ ]
+}

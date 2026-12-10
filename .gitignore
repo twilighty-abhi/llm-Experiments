@@ -1,0 +1,12 @@
+# real data: never commit
+SENSITIVE_LOCAL_ONLY/*
+!SENSITIVE_LOCAL_ONLY/README.md
+# derived from the real workbook: keep out of any shared remote
+code/privacy-harness-spike/bench_irrigation/
+# environments and caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# secrets
+.env

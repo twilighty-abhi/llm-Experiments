@@ -1,0 +1,151 @@
+{
+ "n_rows": 30,
+ "schema": [
+  {
+   "column": "txn_id",
+   "dtype": "str",
+   "privacy": "KEEP"
+  },
+  {
+   "column": "txn_date",
+   "dtype": "str",
+   "privacy": "KEEP"
+  },
+  {
+   "column": "customer_name",
+   "dtype": "str",
+   "privacy": "MASK_COLUMN"
+  },
+  {
+   "column": "email",
+   "dtype": "str",
+   "privacy": "MASK_COLUMN"
+  },
+  {
+   "column": "phone",
+   "dtype": "str",
+   "privacy": "MASK_COLUMN"
+  },
+  {
+   "column": "pan",
+   "dtype": "str",
+   "privacy": "MASK_COLUMN"
+  },
+  {
+   "column": "upi_id",
+   "dtype": "str",
+   "privacy": "MASK_COLUMN"
+  },
+  {
+   "column": "city",
+   "dtype": "str",
+   "privacy": "KEEP"
+  },
+  {
+   "column": "category",
+   "dtype": "str",
+   "privacy": "KEEP"
+  },
+  {
+   "column": "amount_inr",
+   "dtype": "float64",
+   "privacy": "KEEP"
+  },
+  {
+   "column": "payment_method",
+   "dtype": "str",
+   "privacy": "KEEP"
+  },
+  {
+   "column": "notes",
+   "dtype": "str",
+   "privacy": "SCAN_CELLS"
+  }
+ ],
+ "sample_rows_masked": [
+  {
+   "txn_id": "T-1001",
+   "txn_date": "2026-11-13",
+   "customer_name": "<PERSON_1>",
+   "email": "<EMAIL_1>",
+   "phone": "<PHONE_1>",
+   "pan": "<GOVT_ID_1>",
+   "upi_id": "<UPI_1>",
+   "city": "Kochi",
+   "category": "Groceries",
+   "amount_inr": 3588.25,
+   "payment_method": "UPI",
+   "notes": "Customer asked for GST invoice"
+  },
+  {
+   "txn_id": "T-1002",
+   "txn_date": "2026-11-02",
+   "customer_name": "<PERSON_1>",
+   "email": "<EMAIL_1>",
+   "phone": "<PHONE_1>",
+   "pan": "<GOVT_ID_1>",
+   "upi_id": "<UPI_1>",
+   "city": "Hyderabad",
+   "category": "Electronics",
+   "amount_inr": 1915.29,
+   "payment_method": "COD",
+   "notes": "Gift for <PERSON_9>, send to <EMAIL_9>"
+  },
+  {
+   "txn_id": "T-1003",
+   "txn_date": "2026-11-08",
+   "customer_name": "<PERSON_2>",
+   "email": "<EMAIL_2>",
+   "phone": "<PHONE_2>",
+   "pan": "<GOVT_ID_2>",
+   "upi_id": "<UPI_2>",
+   "city": "Bengaluru",
+   "category": "Pharmacy",
+   "amount_inr": 20445.98,
+   "payment_method": "UPI",
+   "notes": "Regular order"
+  },
+  {
+   "txn_id": "T-1004",
+   "txn_date": "2026-11-21",
+   "customer_name": "<PERSON_3>",
+   "email": "<EMAIL_3>",
+   "phone": "<PHONE_3>",
+   "pan": "<GOVT_ID_3>",
+   "upi_id": "<UPI_3>",
+   "city": "Hyderabad",
+   "category": "Groceries",
+   "amount_inr": 27751.69,
+   "payment_method": "COD",
+   "notes": "Late delivery complaint, offered 10% coupon"
+  },
+  {
+   "txn_id": "T-1005",
+   "txn_date": "2026-11-02",
+   "customer_name": "<PERSON_4>",
+   "email": "<EMAIL_4>",
+   "phone": "<PHONE_4>",
+   "pan": "<GOVT_ID_4>",
+   "upi_id": "<UPI_4>",
+   "city": "Hyderabad",
+   "category": "Electronics",
+   "amount_inr": 13986.49,
+   "payment_method": "Card",
+   "notes": "Refund requested by <PERSON_5>'s wife <PERSON_8>, call her on <PHONE_9>"
+  },
+  {
+   "txn_id": "T-1006",
+   "txn_date": "2026-11-10",
+   "customer_name": "<PERSON_5>",
+   "email": "<EMAIL_5>",
+   "phone": "<PHONE_5>",
+   "pan": "<GOVT_ID_5>",
+   "upi_id": "<UPI_5>",
+   "city": "Hyderabad",
+   "category": "Apparel",
+   "amount_inr": 8773.18,
+   "payment_method": "Card",
+   "notes": "Gift for <PERSON_9>, send to <EMAIL_9>"
+  }
+ ]
+}

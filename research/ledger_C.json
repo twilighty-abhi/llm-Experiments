@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://openai.com/index/introducing-openai-privacy-filter",
+      "title": "Introducing OpenAI Privacy Filter",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "url": "https://arxiv.org/html/2608.02616",
+      "title": "OpenAI Privacy Filter: A Cross-Lingual, Cross-Domain PII Evaluation Across 32 Benchmarks",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "url": "https://arxiv.org/html/2606.19881",
+      "title": "A Systematically Controlled Multilingual Benchmark for Personal Information Detection",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "url": "https://fastino.ai/blog/gliner2-pii-open-source-privacy-filtering-with-pii-detection",
+      "title": "GLiNER2-PII: Open Source Privacy Filtering with PII Detection",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "url": "https://huggingface.co/nvidia/gliner-PII",
+      "title": "nvidia/gliner-PII \\u00b7 Hugging Face",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "url": "https://github.com/crp4222/privaite-bench",
+      "title": "GitHub - crp4222/privaite-bench: Benchmark suite for PrivAiTe PII detection",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "url": "https://github.com/lBroth/nullpii",
+      "title": "lBroth/nullpii: Mask personal data and secrets before they reach an LLM, and put them back on the wa",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "url": "https://github.com/crp4222/PrivAiTe",
+      "title": "crp4222/PrivAiTe: Self-hosted PII redaction proxy for LLM APIs and agent CLIs. Scrubs names, emails",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "url": "https://dev.to/sodanisomya/out-of-the-box-presidio-doesnt-catch-aadhaar-numbers-we-measured-3o46",
+      "title": "Out of the box, Presidio doesn't catch Aadhaar numbers. We measured.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "url": "https://huggingface.co/LatentAILabs/chitragupta-pii-indic",
+      "title": "LatentAILabs/chitragupta-pii-indic \\u00b7 Hugging Face",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "url": "https://huggingface.co/datasets/CobuildX-AI/IndicPIIDetX",
+      "title": "CobuildX-AI/IndicPIIDetX \\u00b7 Datasets at Hugging Face",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "url": "https://github.com/nishajas291-crypto/Cross-Locale-PII-Detection-Benchmark",
+      "title": "GitHub - nishajas291-crypto/Cross-Locale-PII-Detection-Benchmark: Benchmark of Microsoft Presidio vs",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "url": "https://github.com/neretj/pii-firewall",
+      "title": "GitHub - neretj/pii-firewall: Open-source PII firewall for LLM apps. Detect, anonymize and rehydrate",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "url": "https://nature.com/articles/s41467-019-10933-3",
+      "title": "Estimating the success of re-identifications in incomplete datasets using generative models",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "url": "https://arxiv.org/abs/2602.16800",
+      "title": "Large-scale online deanonymization with LLMs",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "url": "https://arxiv.org/html/2605.16630",
+      "title": "PrivScope: Task-scoped Disclosure Control for Hybrid Agentic Systems",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "url": "https://arxiv.org/html/2511.11933v1",
+      "title": "InData: Towards Secure Multi-Step, Tool-Based Data Analysis",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "url": "https://arxiv.org/html/2509.23459v2",
+      "title": "MaskSQL: Safeguarding Privacy for LLM-Based Text-to-SQL via Abstraction",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 19,
+      "url": "https://utrechtuniversity.github.io/dataprivacyhandbook/k-l-t-anonymity.html",
+      "title": "K-anonymity, l-diversity and t-closeness | Data Privacy Handbook",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 20,
+      "url": "https://arxiv.org/html/2507.17066",
+      "title": "Risk In Context: Benchmarking Privacy Leakage of Foundation Models in Synthetic Tabular Data Generat",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 21,
+      "url": "https://arxiv.org/html/2610.21333",
+      "title": "QuasiLeak-Bench: Evaluating LLM-Based Privacy Detectors on Policy-Conditioned Quasi-Evidence Group R",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 22,
+      "url": "https://github.com/achalp/hermetic",
+      "title": "achalp/hermetic",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 23,
+      "url": "https://pandasai-docs.readthedocs.io",
+      "title": "PANDASAI documentation",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 24,
+      "url": "https://egazette.gov.in/WriteReadData/2023/248045.pdf",
+      "title": "The Digital Personal Data Protection Act, 2023 (No. 22 of 2023), Gazette of India",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 25,
+      "url": "https://dpdpa.in/dpdpa_rules_2025/Rule_15.htm",
+      "title": "Digital Personal Data Protection Act 2022/23 of India",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 26,
+      "url": "https://dpdpr.in/deadlines",
+      "title": "DPDP Act deadlines: 13 May 2027 and earlier dates",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 27,
+      "url": "https://www.trayambic.com/resources/articles/dpdp-act-anonymisation-pseudonymisation",
+      "title": "Anonymisation and Pseudonymisation Under the DPDP Act",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 28,
+      "url": "https://www.meity.gov.in/static/uploads/2025/11/c56ceae6c383460ca69577428d36828b.pdf",
+      "title": "MeitY Gazette notification 13 Nov 2025: DPDP Act commencement (G.S.R. 843(E)) and DPDP Rules 2025",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 29,
+      "url": "https://dpbi.in/assets/pdf/DPDP_Rules_2025.pdf",
+      "title": "24 MINISTRY OF ELECTRONICS AND INFORMATION TECHNOLOGY",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 30,
+      "url": "https://www.dpdpa.in/dpdpa_rules_2025/Rule_6.htm",
+      "title": "Digital Personal Data Protection Act 2022/23 of India",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 31,
+      "url": "https://edpb.europa.eu/system/files/2025-02/edpb_summary_202501_pseudonymisation_en.pdf",
+      "title": "Pseudonymisation",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 32,
+      "url": "https://curia.europa.eu/jcms/upload/docs/application/pdf/2025-09/cp250107en.pdf",
+      "title": "The Court of Justice clarifies the scope of the concept of personal data in the context of a transfe",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 33,
+      "url": "https://www.iapp.org/news/a/one-year-on-digital-omnibus-may-face-delays",
+      "title": "One year on, Digital Omnibus may face delays | IAPP",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 34,
+      "url": "https://privacy.anthropic.com/en/articles/7996866-how-long-do-you-store-personal-data",
+      "title": "How long do you store my organization\\u2019s data?",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 35,
+      "url": "https://docs.anthropic.com/en/build-with-claude/zero-data-retention",
+      "title": "API and data retention",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 36,
+      "url": "https://docs.anthropic.com/en/manage-claude/data-residency",
+      "title": "Data residency",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 37,
+      "url": "https://docs.anthropic.com/en/docs/claude-code/data-usage",
+      "title": "Data usage",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 38,
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-bedrock-expands-claude-model-availability-to-india-cross-region-inference",
+      "title": "Amazon Bedrock expands Claude model availability to in-country inferencing in India | Amazon Web Ser",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 39,
+      "url": "https://developers.openai.com/api/docs/guides/your-data",
+      "title": "Data controls in the OpenAI platform",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 40,
+      "url": "https://developers.openai.com/api/docs/guides/data-residency",
+      "title": "Data residency",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 41,
+      "url": "https://www.business-standard.com/technology/artificial-intelligence/openai-to-process-api-data-run-ai-inference-locally-for-indian-companies-126111201464_1.html",
+      "title": "OpenAI to process API data, run AI inference locally for Indian companies | Artificial Intelligence",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 42,
+      "url": "https://ai.google.dev/gemini-api/terms",
+      "title": "Docs - Gemini API | Google AI Studio",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 43,
+      "url": "https://ai.google.dev/gemini-api/docs/zdr",
+      "title": "Zero data retention in the Gemini Developer API \\u00a0|\\u00a0 Gemini API \\u00a0|\\u00a0 Google AI for Developers",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 44,
+      "url": "https://ai.google.dev/gemini-api/terms?format=md",
+      "title": "",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 45,
+      "url": "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/vertex-ai-zero-data-retention",
+      "title": "Gemini Enterprise Agent Platform and zero data retention",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 46,
+      "url": "https://pmkisan.gov.in/Rpt_BeneficiaryStatus_pub.aspx",
+      "title": "\\n\\tPM-Kisan Samman Nidhi\\n",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 47,
+      "url": "https://clawlaw.in/blog/madhya-pradesh-land-records-online-mp-bhulekh-how-to-check-khasra-2026",
+      "title": "Madhya Pradesh Land Records Online (MP Bhulekh): How to Check Khasra (2026)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 48,
+      "url": "https://aclanthology.org/2025.naacl-long.173",
+      "title": "PAPILLON: Privacy Preservation from Internet-based and Local Language Model Ensembles",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 49,
+      "url": "https://ai.google.dev/gemini-api/docs/usage-policies?hl=en",
+      "title": "Abuse monitoring {% id=\\u201cabuse-monitoring\\u201d %}",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 50,
+      "url": "https://arxiv.org/html/2610.09981",
+      "title": "Sensitive-Topic Leakage Through LLM Routing Metadata: Measurement and Mitigation",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 51,
+      "url": "https://arxiv.org/html/2606.29567v1",
+      "title": "SurrogateShield: Beyond Redaction for High-Utility, Privacy-Preserving LLM Interactions",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 52,
+      "url": "https://arxiv.org/abs/2601.05918",
+      "title": "Agentic LLMs as Powerful Deanonymizers: Re-identification of Participants in the Anthropic Interview",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 53,
+      "url": "https://cdn.openai.com/pdf/c66281ed-b638-456a-8ce1-97e9f5264a90/OpenAI-Privacy-Filter-Model-Card.pdf",
+      "title": "Model Card for OpenAI Privacy Filter",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 54,
+      "url": "https://csrc.nist.gov/pubs/sp/800/226/final",
+      "title": "SP 800-226, Guidelines for Evaluating Differential Privacy Guarantees | CSRC",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 55,
+      "url": "https://arxiv.org/abs/2310.07298",
+      "title": "Beyond Memorization: Violating Privacy Via Inference with Large Language Models",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 56,
+      "url": "https://ons.gov.uk/peoplepopulationandcommunity/populationandmigration/populationestimates/methodologies/comparisonofposttabularstatisticaldisclosurecontrolmethods",
+      "title": "Comparison of post-tabular statistical disclosure control methods",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 57,
+      "url": "https://www.linklaters.com/insights/blogs/digilinks/2023/august/india-the-digital-personal-data-protection-act",
+      "title": "India \\u2013 The Digital Personal Data Protection Act, 2023 finally arrives",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 58,
+      "url": "https://www.hsfkramer.com/notes/data/2023-10/indias-new-data-protection-law-how-does-it-differ-from-gdpr-and-what-does-that-mean-for-international-businesses",
+      "title": "India's new data protection law: How does it differ from GDPR and what does that mean for internatio",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

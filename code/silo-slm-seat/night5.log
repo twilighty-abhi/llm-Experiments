@@ -1,0 +1,99 @@
+=== qwen4bmlx-lora100-l-r1 Thu Dec 10 05:33:50 IST 2026
+M01  OK     6.1s  idli list mail --on "last week" --where "direction = 'in'"
+M02  OK     4.9s  idli list mail --where "direction = 'in'" --group-by from_name --limit 5
+M03  OK     5.0s  idli list mail --on "this month" --where "is_bulk" --order "date"
+M04  OK     4.6s  idli list mail --search "Ravi Kulkarni" --where "direction = 'in'"
+M05  XX     4.4s  idli list mail --on "last week" --search "conservation"  <- missing 'Camera-trap survey schedule for Tadoba buffer'; missing 'Elephant corridor mapping:
+M06  OK    11.2s  idli list mail --search "school visit" --since 2026-12-01 --until 2027-01-01 --order "date" --where "direction = 'out'"
+M07  XX     5.1s  idli list mail --where "direction = 'in' and from_addr IN (SELECT lower(Email) FROM sheet_leads_outreach)" --order "date desc" --limit 50  <- missing 'V
+M08  OK     8.5s  idli list mail --where "direction = 'in' and from_addr IN (SELECT lower(Email) FROM sheet_leads_outreach)" --order "date"
+M09  XX     4.9s  idli list calendar --search "Nikhil" --order "start" --limit 10 --where "start >= now()" --order "start"  <- no command matching \bdraft mail\b
+M10  OK     6.1s  idli draft mail --reply-to "Fatima" --ask "Write a thank-you email to Fatima"
+M11  XX     7.8s  idli list chats --search "census" --order "latest_at"  <- needs=None, wanted ['new_connector', 'not_in_data']
+K01  OK     4.8s  idli list calendar --on "next monday"
+K02  OK     4.6s  idli list calendar --where "my_response = 'declined'"
+K03  OK     4.9s  idli list calendar --search "tiger census planning" --fields "start, title, guests"
+K04  OK     5.5s  idli list calendar --on "next week" --order "start"
+K05  OK     5.2s  idli list calendar --search "school visit" --order "start"
+F01  OK     4.9s  idli list files --in "Field reports" --where "kind = 'pdf'" --count
+F02  OK     5.3s  idli list files --search "elephant corridors"
+F03  OK     6.0s  idli list files --search "grassland restoration report" --fields "name, path"
+F04  OK     5.5s  idli list sheets --order "nrows desc" --limit 1
+F05  OK     5.8s  idli list photos --in "Photos 2026" --count
+F06  OK     6.0s  idli list files --search "Tata Trusts proposal" --fields "name, owner"
+S01  XX     8.5s  idli get sheet "irrigation_grant_impact_2026.xlsx / Enrollment_2025" --outline  <- count: wanted one of [72]
+S02  OK     9.2s  idli get sheet "irrigation_grant_impact_2026.xlsx / Endline_Survey_2026" --outline
+S03  OK     8.5s  idli get sheet "irrigation_grant_impact_2026.xlsx / Endline_Survey_2026" --outline
+S04  XX    12.2s  idli list sheets --where "name = 'Volunteer roster'" --where "Village = 'Junnar'"  <- count: wanted one of [38]
+S05  OK     6.4s  idli get sheet "Leads (outreach)" --outline
+H01  OK     4.6s  idli help
+=== train 4B LoRA on worlds 1-4 Thu Dec 10 05:36:51 IST 2026
+Iter 1: Val loss 0.923, Val took 60.493s
+=== qwen4bmlx-loraw14-l-r1 Thu Dec 10 05:40:06 IST 2026
+M01  OK    19.2s  idli list mail --on "last week" --where "direction = 'in'" --count
+M02  OK    31.2s  idli list mail --where "direction = 'in'" --group-by from_addr --limit 10
+M03  OK    19.1s  idli list mail --on "this month" --where "direction = 'in' and is_bulk = true" --count
+M04  XX     1.1s    <- missing 'Camera-trap survey schedule'
+M05  XX     0.0s    <- missing 'Camera-trap survey schedule for Tadoba buffer'; missing 'Elephant corridor mapping: draft report comments'; missing 'Grassland restoration
+M06  XX     0.0s    <- missing 'Re: School visit: dates for Khed ZP school'
+M07  XX     0.0s    <- missing 'Vikram Singh'; missing 'Rahul Gupta'; missing 'Imran Khan'
+M08  XX     0.0s    <- missing 'Nikhil Bhosale'; missing 'Fatima Sheikh'; missing 'Lakshmi Menon'; missing 'Sunita Pawar'; missing 'Neha Kapoor'
+M09  XX     0.0s    <- no command matching \bdraft mail\b
+M10  XX     0.0s    <- none of the accepted outcomes
+M11  XX     0.0s    <- needs='mapper_failed', wanted ['new_connector', 'not_in_data']
+K01  XX     0.0s    <- missing 'Tiger census planning'; missing 'Team standup'
+K02  XX     0.0s    <- missing 'Panel on CSR in conservation'; missing 'Webinar: drone mapping'
+K03  XX     0.0s    <- missing 'ravi.kulkarni@forest.gov.example'; missing 'meera@wildlife-institute.example'; missing 'priya@vanyajeevi.org'
+K04  XX     0.0s    <- count: wanted one of [8, 3]
+K05  XX     0.0s    <- missing '2026-12-17'
+F01  XX     0.0s    <- count: wanted one of [4]
+F02  XX     0.0s    <- missing 'Elephant corridor mapping - draft'
+F03  XX     0.0s    <- missing 'Prosopis'; missing '46'
+F04  XX     0.0s    <- missing 'Volunteer roster'
+F05  XX     0.0s    <- count: wanted one of [12]
+F06  XX     0.0s    <- missing 'priya@vanyajeevi.org'
+S01  XX     0.0s    <- count: wanted one of [72]
+S02  XX     0.0s    <- count: wanted one of [4]
+S03  XX     0.0s    <- missing 'Onion'
+S04  XX     0.0s    <- count: wanted one of [38]
+S05  XX     0.0s    <- missing 'Email'; missing 'Organisation'
+H01  XX     0.0s    <- no command matching \bhelp\b
+arm         correct repaired errors  med s  seat calls (s)
+haiku-r1    26/28          1      0    2.9  67 (111)
+haiku-r2    25/28          4      0    2.4  68 (116)
+haiku-r3    26/28          0      0    2.6  67 (109)
+haiku-vf-views  26/28          0      0    2.5  60 (91)
+qwen2b-g-r1  12/28          0      3    7.8  59 (262)
+qwen2b-gf-r1  14/28          1      8    8.2  66 (245)
+qwen2b-lora-g-hdr   0/3           1      1    9.6  7 (25)
+qwen2b-lora-g-r1  16/28          3      3    3.5  61 (121)
+qwen2b-lora-g-views   0/3           1      1    6.1  7 (20)
+qwen2b-lora-l-r1  16/28          3      3    3.7  59 (121)
+qwen4b-f-r1  21/28          4      4    4.8  65 (162)
+qwen4b-hdr   2/3           2      1   13.0  13 (41)
+qwen4b-r1   21/28          7      8    5.3  82 (205)
+qwen4b-views   0/3           2      3   24.0  9 (68)
+qwen4bmlx-g-r1  23/28          4      3    7.4  65 (321)
+qwen4bmlx-l-r1  21/28          3      4    5.8  60 (192)
+qwen4bmlx-l-vf-views  20/28          4      3    6.1  61 (215)
+qwen4bmlx-lora-g-r1  16/28          0      0    6.5  65 (234)
+qwen4bmlx-lora-g-views   1/3           1      1    7.2  7 (26)
+qwen4bmlx-lora-l-r1  14/28          0      2    6.8  65 (238)
+qwen4bmlx-lora-l-r2  14/28          0      2    6.5  65 (232)
+qwen4bmlx-lora-l-vf-views  14/28          1      1    5.8  62 (196)
+qwen4bmlx-lora100-l-r1  22/28          3      1    5.5  61 (176)
+Traceback (most recent call last):
+  File "/Users/abhi/dev/silo/benchmarks/slm_seat/run.py", line 228, in <module>
+    {'run': run, 'report': report, 'regrade': regrade}[a.cmd](a)
+  File "/Users/abhi/dev/silo/benchmarks/slm_seat/run.py", line 192, in report
+    calls = [json.loads(l) for l in open(RUNS / arm / 'seat_calls.jsonl')]
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/abhi/dev/silo/benchmarks/slm_seat/runs/qwen4bmlx-loraw14-l-r1/seat_calls.jsonl'
+0 VReturn: -6670
+[48031:2081840:1210/054120.726185:ERROR:ui/display/mac/cv_display_link_mac.mm:191] CVDisplayLinkCreateWithCGDisplay failed. CVReturn: -6670
+Trying to load the allocator multiple times. This is *not* supported.
+745432 bytes written to file /Users/abhi/Desktop/Local-Seat-SLM-Report.pdf
+
+pdf /Users/abhi/Desktop/Local-Seat-SLM-Report.pdf 745432
+best local qwen4bmlx-g-r1 23
+=== done Thu Dec 10 05:41:21 IST 2026

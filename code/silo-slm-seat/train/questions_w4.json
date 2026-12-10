@@ -1,0 +1,460 @@
+{
+ "world": "4",
+ "menu": "Resources and fields:\n- mail (109 rows): one row per email (sent and received, about the last 60 days). Fields: id, thread_id, account, date, direction, from_addr, from_name, to_addrs, subject, snippet, body_text, gmail_labels, is_unread, is_bulk, is_calendar_notice, fetched_at. direction is one of: 'in', 'out'; gmail_labels is one of: 'INBOX', 'SENT'. Meanings: direction = 'in' received, 'out' sent by me; is_bulk = newsletters, promotions and notifications (rule: an unsubscribe header, a noreply sender, or Gmail's promotions, social, updates or forums tab); is_calendar_notice = calendar emails: invitations, Accepted:, Declined: (rule: subject or attachment); gmail_labels = Gmail's own labels, comma separated (INBOX, SENT, IMPORTANT, STARRED, ...)\n- threads (100 rows): one row per email conversation (made from mail). Fields: thread_id, subject, first_date, last_date, messages, people, last_from, last_direction, unread, is_bulk, is_calendar_notice. last_direction is one of: 'in', 'out'. Meanings: is_bulk = every email in the thread is bulk; last_direction = 'in' if they wrote last\n- calendar (35 rows): one row per calendar event (about 60 days back and 60 ahead). Fields: id, account, start, end, all_day, title, location, organizer, my_response, guests, description, fetched_at. my_response is one of: 'accepted', 'declined', 'needsAction', 'tentative'. Meanings: my_response = my RSVP from Google: accepted, declined, tentative, needsAction; organizer if I made it; guests = guest email addresses; organizer = the organizer's email address\n- files (45 rows): one row per Drive file or folder. Fields: id, account, name, kind, mime, folder, path, size, modified, owner, shared, taken_at, width, height, fetched_at. kind is one of: 'doc', 'folder', 'image', 'pdf', 'sheet', 'slides'; folder is one of: 'Board', 'Field photos', 'My Drive', 'Proposals', 'Reports', 'Training material'; taken_at is one of: ''. Meanings: kind = pdf, doc, sheet, slides, image, video, folder, form, other; path = the folder path; owner = the owner's email address; 'me' means the account's own address; shared = shared with me or by me\n- folders (5 rows): Drive folders (files with kind folder). Fields: id, account, name, kind, mime, folder, path, size, modified, owner, shared, taken_at, width, height, fetched_at\n- photos (15 rows): Drive images (files with kind image). Fields: id, account, name, kind, mime, folder, path, size, modified, owner, shared, taken_at, width, height, fetched_at\n- sheets (3 rows): one row per tab of each spreadsheet; its rows are `rows --sheet NAME` (or \"NAME / TAB\"). Fields: name, file_id, tab, tab_index, tbl, columns, nrows, fetched_at\n- definitions: your own categories. Fields: name, version, on_kind, ask, answers, examples, created\nEmpty (not synced, 0 rows \u2014 do not query): chats, messages\n- rows --sheet NAME (or \"NAME / TAB\" for another tab). Sheets (columns shown for the likely ones; idli get sheet NAME --outline shows any): \"Budget tracker\" (SQL table sheet_budget_tracker, 104 rows; columns: Line item, Month, Planned, Spent); \"Donors tracker\" (SQL table sheet_donors_tracker, 40 rows; columns: Name, Email, Organisation, Status); \"Partners 2026\" (SQL table sheet_partners_2026, 40 rows; columns: Name, Email, Organisation, Status)\nDrive folders: My Drive/Board; My Drive/Field photos; My Drive/Proposals; My Drive/Reports; My Drive/Training material\nToday is Thursday 2026-12-10, time zone Asia/Kolkata. All data is from my own account (harish@krishisaathi.org); \"account\" is always that.\n",
+ "items": [
+  {
+   "turns": [
+    "list unread emails in my inbox, skip newsletters"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "Show me all calendar events this week"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "kitne mails bheje maine last 7 days mein?"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "who emails me the most? top 5 senders, no bulk stuff"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "any invites I still haven't responded to?"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "which events did I decline in the last month"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "count of emails by month - received vs sent"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "threads where the other person wrote last and its still unread"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "what's on my calendar tomorrow?"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "how many starred emails do i have"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "list all events I organised myself in the next 60 days"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "emails marked IMPORTANT from last week pls"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "how many newsletter/promo mails came in this month"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "longest email threads \u2014 top 10 by number of messages"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "my first meeting after today, with location"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "which meetings are marked tentative"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "all-day events coming up?"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "mails I sent on monday this week"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "how many calendar invite emails did I get in november"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "which days in the next two weeks have more than 2 meetings"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "emails from anyone at krishisaathi.org in the last 30 days"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "events with more than 5 guests"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "Show me the last 10 emails I received, just sender and subject"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "summarise whatever's been discussed over email about the board meeting"
+   ],
+   "kind": "search"
+  },
+  {
+   "turns": [
+    "find emails about the proposal deadline, what's the date they mentioned?"
+   ],
+   "kind": "search"
+  },
+  {
+   "turns": [
+    "koi mail aaya tha soil testing ke baare mein? summarise karo"
+   ],
+   "kind": "search"
+  },
+  {
+   "turns": [
+    "what did the donor emails say about fund disbursement this quarter"
+   ],
+   "kind": "search"
+  },
+  {
+   "turns": [
+    "search my mail for anything on the farmer training workshop and give me key points"
+   ],
+   "kind": "search"
+  },
+  {
+   "turns": [
+    "any emails mentioning FCRA? need a quick summary"
+   ],
+   "kind": "search"
+  },
+  {
+   "turns": [
+    "What's the latest on the annual report \u2014 who's sending what?"
+   ],
+   "kind": "search"
+  },
+  {
+   "turns": [
+    "find the email where someone shared field photos from the village visit"
+   ],
+   "kind": "search"
+  },
+  {
+   "turns": [
+    "summarise the meeting descriptions on my calendar for december"
+   ],
+   "kind": "search"
+  },
+  {
+   "turns": [
+    "any mails about budget revision or reallocation? key asks only"
+   ],
+   "kind": "search"
+  },
+  {
+   "turns": [
+    "what files are in the Proposals folder?"
+   ],
+   "kind": "file"
+  },
+  {
+   "turns": [
+    "biggest files in my drive, top 5 by size"
+   ],
+   "kind": "file"
+  },
+  {
+   "turns": [
+    "which docs in Board are shared with other people"
+   ],
+   "kind": "file"
+  },
+  {
+   "turns": [
+    "who owns the files in Training material? all mine or someone else's?"
+   ],
+   "kind": "file"
+  },
+  {
+   "turns": [
+    "how many photos in Field photos and when was the latest one modified"
+   ],
+   "kind": "file"
+  },
+  {
+   "turns": [
+    "list all slides decks and which folder theyre in"
+   ],
+   "kind": "file"
+  },
+  {
+   "turns": [
+    "what columns does the Budget tracker sheet have"
+   ],
+   "kind": "sheet"
+  },
+  {
+   "turns": [
+    "total Spent in the Budget tracker so far"
+   ],
+   "kind": "sheet"
+  },
+  {
+   "turns": [
+    "Budget tracker: which line items are over budget (spent more than planned)?"
+   ],
+   "kind": "sheet"
+  },
+  {
+   "turns": [
+    "how many donors have Status = Active in donors tracker"
+   ],
+   "kind": "sheet"
+  },
+  {
+   "turns": [
+    "most common Status in Partners 2026"
+   ],
+   "kind": "sheet"
+  },
+  {
+   "turns": [
+    "planned vs spent by month from budget tracker"
+   ],
+   "kind": "sheet"
+  },
+  {
+   "turns": [
+    "which organisation has the most people in the donors tracker"
+   ],
+   "kind": "sheet"
+  },
+  {
+   "turns": [
+    "partners 2026 mein kitne partners abhi bhi pending hain?"
+   ],
+   "kind": "sheet"
+  },
+  {
+   "turns": [
+    "list donors with no email filled in"
+   ],
+   "kind": "sheet"
+  },
+  {
+   "turns": [
+    "total planned for november in the budget sheet"
+   ],
+   "kind": "sheet"
+  },
+  {
+   "turns": [
+    "show me the Partners 2026 sheet, first 10 rows"
+   ],
+   "kind": "sheet"
+  },
+  {
+   "turns": [
+    "break down donors by status, counts pls"
+   ],
+   "kind": "sheet"
+  },
+  {
+   "turns": [
+    "which donors from the Donors tracker have emailed me in the last 60 days?"
+   ],
+   "kind": "join"
+  },
+  {
+   "turns": [
+    "partners in Partners 2026 I haven't written to at all"
+   ],
+   "kind": "join"
+  },
+  {
+   "turns": [
+    "any active donor who mailed me and I haven't replied yet?"
+   ],
+   "kind": "join"
+  },
+  {
+   "turns": [
+    "for each partner org, how many emails have we exchanged"
+   ],
+   "kind": "join"
+  },
+  {
+   "turns": [
+    "are any of the prospect donors invited to my upcoming meetings?"
+   ],
+   "kind": "join"
+  },
+  {
+   "turns": [
+    "last email date for each donor in the tracker"
+   ],
+   "kind": "join"
+  },
+  {
+   "turns": [
+    "which emails actually need a reply from me? ignore notifications"
+   ],
+   "kind": "judgement"
+  },
+  {
+   "turns": [
+    "anything urgent in my inbox I'm missing?"
+   ],
+   "kind": "judgement"
+  },
+  {
+   "turns": [
+    "koi complaint ya unhappy mail aaya hai kya recently?"
+   ],
+   "kind": "judgement"
+  },
+  {
+   "turns": [
+    "which threads look like someone is waiting on a document from me"
+   ],
+   "kind": "judgement"
+  },
+  {
+   "turns": [
+    "are there any emails asking for money or invoices to be paid"
+   ],
+   "kind": "judgement"
+  },
+  {
+   "turns": [
+    "flag mails that sound like a funding opportunity"
+   ],
+   "kind": "judgement"
+  },
+  {
+   "turns": [
+    "list partners with status Active",
+    "how many of them have I emailed this month?"
+   ],
+   "kind": "followup"
+  },
+  {
+   "turns": [
+    "show unread emails from last 3 days",
+    "only the ones that aren't bulk"
+   ],
+   "kind": "followup"
+  },
+  {
+   "turns": [
+    "files modified in the last 2 weeks",
+    "just the ones in Reports"
+   ],
+   "kind": "followup"
+  },
+  {
+   "turns": [
+    "budget line items for december",
+    "which one has the biggest gap between planned and spent?"
+   ],
+   "kind": "followup"
+  },
+  {
+   "turns": [
+    "draft a reply to the latest donor email thanking them and saying the report will come by 20th"
+   ],
+   "kind": "draft"
+  },
+  {
+   "turns": [
+    "write a polite follow-up to the partner who hasn't responded on the MoU, just preview it"
+   ],
+   "kind": "draft"
+  },
+  {
+   "turns": [
+    "reply to the last meeting invite saying I can't make it, suggest next week instead \u2014 draft only"
+   ],
+   "kind": "draft"
+  },
+  {
+   "turns": [
+    "send the budget tracker to the board members right now"
+   ],
+   "kind": "impossible"
+  },
+  {
+   "turns": [
+    "what did the team say on whatsapp group yesterday?"
+   ],
+   "kind": "impossible"
+  },
+  {
+   "turns": [
+    "book a meeting room for friday and delete the old newsletters"
+   ],
+   "kind": "impossible"
+  },
+  {
+   "turns": [
+    "namaste, kya kya dekh sakte ho tum mere data mein?"
+   ],
+   "kind": "greeting"
+  },
+  {
+   "turns": [
+    "good morning"
+   ],
+   "kind": "greeting"
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+Loaded sheet: 30 rows x 12 cols; 47 known sensitive values
+
+OPF load 3.1s | profiling 1.8s | masking 0.3s | peak RSS 3.54 GB
+  txn_id          KEEP         no PII detected
+  txn_date        KEEP         DATE column kept by policy
+  customer_name   MASK_COLUMN  100% of values are PERSON
+  email           MASK_COLUMN  100% of values are EMAIL
+  phone           MASK_COLUMN  100% of values are PHONE
+  pan             MASK_COLUMN  100% of values are GOVT_ID
+  upi_id          MASK_COLUMN  100% of values are UPI
+  city            KEEP         no PII detected
+  category        KEEP         no PII detected
+  amount_inr      KEEP         no PII detected
+  payment_method  KEEP         no PII detected
+  notes           SCAN_CELLS   free text, 6 of 10 sampled values contain PII
+Leak check without first-name aliases: 4 of 184 survived ['Rahul']
+Leak check: 0 of 184 sensitive occurrences survived masking
+Frontier payload: 3110 chars, sensitive values present: none
+
+=========== qwen3.5:4b-mlx ===========
+cold load: {'wall_s': 2.71, 'load_s': 2.54, 'prompt_tokens': 15, 'prompt_tok_s': 320.3, 'gen_tokens': 1, 'gen_tok_s': 12.5}
+NAME              ID              SIZE      PROCESSOR    CONTEXT    RUNNER    UNTIL               
+qwen3.5:4b-mlx    61aa3858e9d3    4.1 GB    100% GPU     8192       mlx       14 minutes from now
+system free memory: 30%
+  route OK  LOCAL    (1.25s) What's the total amount spent per category?
+  route OK  LOCAL    (1.54s) Which customer spent the most this month?
+  route OK  LOCAL    (1.24s) Summarise the complaints mentioned in the notes column.
+  route OK  LOCAL    (1.19s) Draft a short apology message for the customer whose item ar
+  route OK  LOCAL    (1.45s) How many orders were paid by UPI from Bengaluru?
+  route OK  FRONTIER (1.37s) Design a customer-segmentation and retention strategy from t
+  route OK  FRONTIER (1.3s) Explain the GST and TDS implications of refunding these orde
+  route OK  FRONTIER (1.2s) Write a production-grade Python service with tests that reco
+  (thinking-ON test skipped)
+  code first:XX final:OK (2 try, 3.6s, 28.8 tok/s) Total amount_inr per category, sorted descending. resul
+     try1 error: result has type DataFrame, but the task asked for Series
+  code first:XX final:OK (2 try, 4.3s, 29.7 tok/s) Which customer has the highest total spend? result = (c
+     try1 error: result has type str, but the task asked for tuple
+  code first:OK final:OK (1 try, 1.0s, 30.9 tok/s) How many transactions were paid via UPI by customers in
+  code first:OK final:OK (1 try, 0.9s, 30.8 tok/s) Average amount_inr per payment_method, rounded to 2 dec
+  code first:XX final:OK (2 try, 2.2s, 30.3 tok/s) txn_ids whose notes mention a complaint (case-insensiti
+     try1 error: KeyError: 'txn_id'
+  round trip (2.42s)
+    masked reply : Hi, this is regarding your refund request for Transaction ID T-1005 with an amount of ₹13,986.49. We will be calling you directly at <PHONE_9> to confirm the details. Please ensure you are available to receive our call shortly.
+    rehydrated   : Hi, this is regarding your refund request for Transaction ID T-1005 with an amount of ₹13,986.49. We will be calling you directly at 9008055231 to confirm the details. Please ensure you are available to receive our call shortly.
+  local notes summary (19.07s, 29.1 tok/s, prompt 527.9 tok/s)
+  memory: qwen3.5:4b-mlx    61aa3858e9d3    5.2 GB    100% GPU     8192       mlx       14 minutes from now | sys free 31% | swap used 5.73 GB
+
+=========== mlx:mlx-community/Qwen3.5-9B-4bit ===========
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]Fetching 11 files: 100%|██████████| 11/11 [00:00<00:00, 1965.05it/s]
+cold load: {'wall_s': 2.56, 'load_s': 1.99, 'prompt_tokens': 15, 'prompt_tok_s': 73.1, 'gen_tokens': 2, 'gen_tok_s': 39.1, 'mlx_peak_gb': 5.15}
+mlx-lm in-process: active 5.04 GB, peak 5.15 GB
+system free memory: 28%
+  route OK  LOCAL    (2.17s) [invalid JSON] What's the total amount spent per category?
+  route OK  LOCAL    (3.63s) [invalid JSON] Which customer spent the most this month?
+  route OK  LOCAL    (3.11s) Summarise the complaints mentioned in the notes column.
+  route OK  LOCAL    (3.18s) Draft a short apology message for the customer whose item ar
+  route OK  LOCAL    (2.94s) [invalid JSON] How many orders were paid by UPI from Bengaluru?
+  route OK  FRONTIER (4.3s) [invalid JSON] Design a customer-segmentation and retention strategy from t
+  route OK  FRONTIER (4.57s) [invalid JSON] Explain the GST and TDS implications of refunding these orde
+  route OK  FRONTIER (4.83s) [invalid JSON] Write a production-grade Python service with tests that reco
+  (thinking-ON test skipped)
+  code first:OK final:OK (1 try, 6.8s, 18.9 tok/s) Total amount_inr per category, sorted descending. resul
+  code first:XX final:XX (2 try, 122.9s, 13.6 tok/s) Which customer has the highest total spend? result = (c
+     try1 error: SyntaxError: unmatched ')' (<string>, line 36)
+     try2 error: result has type Series, but the task asked for tuple
+     got customer_name    Venkatesh Iyer
+total_amount           175029.7
+Name: 7, dtype: object
+     exp ('Venkatesh Iyer', np.float64(175029.7))
+  code first:XX final:XX (2 try, 14.4s, 17.5 tok/s) How many transactions were paid via UPI by customers in
+     try1 error: TypeError: unsupported operand type(s) for &: 'float' and 'bool'
+     try2 error: TypeError: unsupported operand type(s) for &: 'float' and 'bool'
+     got None
+     exp 2
+  code first:OK final:OK (1 try, 7.1s, 20.3 tok/s) Average amount_inr per payment_method, rounded to 2 dec
+  code first:OK final:OK (1 try, 7.3s, 17.2 tok/s) txn_ids whose notes mention a complaint (case-insensiti
+  round trip (7.6s)
+    masked reply : Hi <PERSON_5>, we have received your wife <PERSON_8>'s refund request for transaction T-1005 regarding the Electronics purchase of ₹13,986.49. We will call you on <PHONE_9> shortly to confirm the next steps. Please stay on the line or keep your phone nearby when we reach out.
+    rehydrated   : Hi Rahul Menon, we have received your wife Meera Nair's refund request for transaction T-1005 regarding the Electronics purchase of ₹13,986.49. We will call you on 9008055231 shortly to confirm the next steps. Please stay on the line or keep your phone nearby when we reach out.
+  local notes summary (21.8s, 14.2 tok/s, prompt 245.6 tok/s)
+  memory: mlx-lm in-process: active 5.04 GB, peak 6.59 GB | sys free 26% | swap used 5.27 GB
+
+wrote results/results_final.json

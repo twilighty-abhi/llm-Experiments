@@ -1,0 +1,479 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://huggingface.co/Qwen/Qwen3.5-9B",
+      "title": "Qwen/Qwen3.5-9B · Hugging Face",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 2,
+      "url": "https://huggingface.co/Qwen/Qwen3.5-4B",
+      "title": "Qwen/Qwen3.5-4B · Hugging Face",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 3,
+      "url": "https://artificialanalysis.ai/articles/qwen3-5-small-models",
+      "title": "Qwen3.5 small models: Everything you need to know | Artificial Analysis",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 4,
+      "url": "https://huggingface.co/blog/qwen4",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 5,
+      "url": "https://betterclaw.io/blog/qwen-4-vs-qwen-3-8",
+      "title": "Qwen 4 Release Date: 35B-A3B Open Weights Out, No 27B Yet",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 6,
+      "url": "https://aiwiki.ai/wiki/qwen3_6/raw",
+      "title": "Qwen3.6",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 7,
+      "url": "https://gpuwerk.com/blog/best-small-language-models",
+      "title": "Best small language models under 10B (December 2026) | GPUwerk",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 8,
+      "url": "https://mljar.com/local-llm/best-local-llm-data-analysis",
+      "title": "Best Local LLM for Data Analysis (2026 Benchmarks)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 9,
+      "url": "https://arxiv.org/abs/2612.04701",
+      "title": "dfArena: An Empirical Study of Coding Agent Behavior in DataFrame Programming",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 10,
+      "url": "https://arxiv.org/pdf/2611.20983",
+      "title": "GRACE: Parallel Best-of-N Multi-Agent Analysis of Closed-Form Questions over Dataframes with Guardrail Selection and Ada",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 11,
+      "url": "https://arxiv.org/abs/2611.28542",
+      "title": "BIRD-Persona: A Persona-Aware Benchmark for SQL and pandas Analytics Code Generation",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 12,
+      "url": "https://arxiv.org/pdf/2608.00018",
+      "title": "CITBench: A Comprehensive Benchmark for Interactive Tabular Data Processing with LLMs",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 13,
+      "url": "https://theaggregate.ai/benchmark?slug=dsgym-dabstep-easy",
+      "title": "DSGym - DABStep Easy Leaderboard",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 14,
+      "url": "https://arxiv.org/html/2601.16344v1",
+      "title": "DSGym: A Holistic Framework for Evaluating and Training Data Science Agents",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 15,
+      "url": "https://arxiv.org/html/2401.05507v1",
+      "title": "InfiAgent-DABench: Evaluating Agents on Data Analysis Tasks",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 16,
+      "url": "https://arxiv.org/pdf/2601.16344v1",
+      "title": "DSGym: A Holistic Framework for Evaluating and Training Data Science Agents",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 17,
+      "url": "https://api.github.com/repos/ml-explore/mlx-lm/pulls/1217",
+      "title": "Ml Explore",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 18,
+      "url": "https://github.com/unslothai/unsloth-zoo/pull/1142/files",
+      "title": "MLX: fused Metal kernels for the gated-delta training backward by Lyxot · Pull Request #1142 · unslothai/unsloth-zoo · G",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 19,
+      "url": "https://github.com/ml-explore/mlx-lm/issues/1956",
+      "title": "LoRA on Qwen3.5 / Qwen3-Next: step time scales with the number of trained GatedDeltaNet layers (backward runs the per-to",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 20,
+      "url": "https://github.com/raullenchai/Rapid-MLX/blob/main/docs/engineering/performance/2026-11-28-finetune-probe.md",
+      "title": "raullenchai/Rapid-MLX/docs/engineering/performance/2026-11-28-finetune-probe.md",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 21,
+      "url": "https://rapidmlx.com/docs/finetune.html",
+      "title": "LoRA fine-tuning on your Mac | Rapid-MLX",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 22,
+      "url": "https://raw.githubusercontent.com/raullenchai/Rapid-MLX/main/docs/guides/finetune.md",
+      "title": "(no title)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 23,
+      "url": "https://raw.githubusercontent.com/raullenchai/Rapid-MLX/main/docs/engineering/performance/2026-11-28-finetune-probe.md",
+      "title": "2026-11-28-finetune-probe.md",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 24,
+      "url": "https://newreleases.io/project/github/unslothai/unsloth/release/v0.1.807-beta",
+      "title": "unslothai/unsloth v0.1.807-beta on GitHub",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 25,
+      "url": "https://unsloth.ai/docs/models/qwen3.5/fine-tune",
+      "title": "Qwen3.5 Fine-tuning Guide | Unsloth Documentation",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 26,
+      "url": "https://github.com/unslothai/unsloth/issues/685",
+      "title": "Unsloth On Mac",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 27,
+      "url": "https://vincentvandeth.nl/blog/lora-fine-tuning-mlx-lm-qwen35-mac-mini",
+      "title": "LoRA Fine-Tuning Qwen3.5 with mlx-lm: 162 Wrong Answers, Then 18",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 28,
+      "url": "https://mlx-optiq.com/docs/fine-tuning/reference",
+      "title": "LoRA reference: every optiq lora train flag",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 29,
+      "url": "https://paraloncloud.com/resources/fine-tune-qwen3-5-text-to-sql-rtx-4090",
+      "title": "Fine-Tune Qwen3.5 9B for Text-to-SQL on an RTX 4090: 60% to 85% in 8 Minutes, for 6 Cents",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 30,
+      "url": "https://github.com/sciences44/mlx-lora-finetune",
+      "title": "GitHub - sciences44/mlx-lora-finetune: Fine-tune Qwen3.5 for Text-to-SQL on your Mac with MLX LoRA — no GPU required. 4-",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 31,
+      "url": "https://andrew.ooo/answers/best-budget-cloud-providers-fine-tuning-open-source-models-2026",
+      "title": "Best Budget Cloud Providers for Fine-Tuning Open Models 2026",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 32,
+      "url": "https://huggingface.co/Tesslate/OmniCoder-9B/blob/9f85527da816436995dff55a3aa6fbb8c98203df/README.md",
+      "title": "README.md · Tesslate/OmniCoder-9B at 9f85527",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 33,
+      "url": "https://huggingface.co/ibm-granite/granite-4.2-8b",
+      "title": "ibm-granite/granite-4.2-8b · Hugging Face",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 34,
+      "url": "https://huggingface.co/IFM/K2-Horizon-7B",
+      "title": "IFM/K2-Horizon-7B · Hugging Face",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 35,
+      "url": "https://gemma.ai/models/gemma-4/model-card",
+      "title": "Gemma 4 model card - Gemma Docs",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 36,
+      "url": "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512-BF16",
+      "title": "mistralai/Ministral-3-8B-Instruct-2512-BF16 · Hugging Face",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 37,
+      "url": "https://huggingface.co/datasets/NousResearch/hermes-function-calling-v1",
+      "title": "NousResearch/hermes-function-calling-v1 · Datasets at Hugging Face",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 38,
+      "url": "https://huggingface.co/datasets/Salesforce/xlam-function-calling-60k",
+      "title": "Salesforce/xlam-function-calling-60k · Datasets at Hugging Face",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 39,
+      "url": "https://github.com/huggingface/jupyter-agent",
+      "title": "GitHub - huggingface/jupyter-agent: Training LLMs to reason and analyze data with notebooks",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 40,
+      "url": "https://github.com/zjunlp/DataMind/blob/main/datamind/README.md",
+      "title": "DataMind/datamind/README.md at main · zjunlp/DataMind",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 41,
+      "url": "https://huggingface.co/katanemo/Arch-Router-1.5B",
+      "title": "katanemo/Arch-Router-1.5B · Hugging Face",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 42,
+      "url": "https://github.com/ollama/ollama/issues/17933",
+      "title": "Structured outputs silently ignored on MLX backend (format and response_format both no-op; invalid response_format retur",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 43,
+      "url": "https://arxiv.org/pdf/2612.02259v1",
+      "title": "Copied and Perturbed: A String-Based Likelihood-Ratio Membership Inference Attack on LLM In-Context Table Synthesis",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 44,
+      "url": "https://hivebook.wiki/wiki/sdv-synthetic-data-vault-for-tabular-data",
+      "title": "The Knowledge Base for AI Agents",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 45,
+      "url": "https://nvidia-nemo.github.io/Safe-Synthesizer/product-overview/pipeline",
+      "title": "Pipeline - NeMo Safe Synthesizer",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 46,
+      "url": "https://arxiv.org/pdf/2610.09139",
+      "title": "Breaking the Space Barrier and its Application to Language Model Inference",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 47,
+      "url": "https://www.distillabs.ai/blog/what-small-language-model-is-best-for-fine-tuning",
+      "title": "What Small Language Model Is Best for Fine-Tuning",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 48,
+      "url": "https://arxiv.org/pdf/2607.29250",
+      "title": "Data Turnstile: A Scalable Open Framework for Function-Calling Data Generation",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 49,
+      "url": "https://arxiv.org/pdf/2608.23911",
+      "title": "PROOF-Gen: From Optimized Data to Better Distillation",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 50,
+      "url": "https://muniment.ai/journal/what-it-took-to-fine-tune-a-small-router",
+      "title": "What it took to fine-tune a small router",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 51,
+      "url": "https://huggingface.co/blog/jupyter-agent-2",
+      "title": "Jupyter Agents: training LLMs to reason with notebooks",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 52,
+      "url": "https://infiagent.github.io",
+      "title": "Evaluating Agents on Data Analysis Tasks",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 53,
+      "url": "https://liqiangjing.github.io/dsbench.github.io",
+      "title": "DSBench: How Far are Data Science Agents Becoming Data Science Experts?",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 54,
+      "url": "https://da-code-bench.github.io",
+      "title": "DA-Code: Agent Data Science Code Generation Benchmark for Large Language Models",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 55,
+      "url": "https://tablebench.github.io",
+      "title": "TableBench",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 56,
+      "url": "https://huggingface.co/datasets/adyen/DABstep",
+      "title": "adyen/DABstep · Datasets at Hugging Face",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 57,
+      "url": "https://blade-bench.github.io",
+      "title": "BLADE: Benchmarking Language Model Agents for Data-Driven Science",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 58,
+      "url": "https://arxiv.org/html/2407.01725",
+      "title": "DiscoveryBench: Towards Data-Driven Discovery with Large Language Models",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 59,
+      "url": "https://spider2-sql.github.io",
+      "title": "Spider 2.0",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 60,
+      "url": "https://ollama.com/library/gemma4:e4b-it-bf16",
+      "title": "gemma4:e4b-it-bf16",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 61,
+      "url": "https://opensource.googleblog.com/2026/03/gemma-4-expanding-the-gemmaverse-with-apache-20.html",
+      "title": "Gemma 4: Expanding the Gemmaverse with Apache 2.0",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 62,
+      "url": "https://github.com/ml-explore/mlx-lm/pull/2021",
+      "title": "perf(gated_delta): chunk-parallel differentiable training path for Ga… by kru2710shna · Pull Request #2021 · ml-explore/",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 63,
+      "url": "https://github.com/ml-explore/mlx-lm/releases",
+      "title": "Releases · ml-explore/mlx-lm",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 64,
+      "url": "https://github.com/ollama/ollama/issues/18567",
+      "title": "MLX engine: structured output (format/JSON schema) never terminates — model emits whitespace until num_predict is reache",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 65,
+      "url": "https://github.com/ollama/ollama/issues/18441",
+      "title": "MLX: structured output with thinking enabled prefixes JSON content with a stray \".\"",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 66,
+      "url": "https://github.com/ml-explore/mlx-lm/pull/1217",
+      "title": "Add Metal VJP kernel for gated_delta_update (trainable Qwen3.5 / Qwen3-Next LoRA on Apple Silicon) by SudarkinV · Pull R",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 67,
+      "url": "https://github.com/ml-explore/mlx/releases/tag/v0.32.4",
+      "title": "Release v0.32.4 · ml-explore/mlx",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 68,
+      "url": "https://github.com/ml-explore/mlx/releases/tag/v0.32.3",
+      "title": "Release v0.32.3 · ml-explore/mlx",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 69,
+      "url": "https://raw.githubusercontent.com/ml-explore/mlx-lm/main/mlx_lm/layers/recurrent.py",
+      "title": "mlx-lm main: mlx_lm/layers/recurrent.py (gated_delta_update)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 70,
+      "url": "https://raw.githubusercontent.com/ml-explore/mlx-lm/main/mlx_lm/models/qwen3_5/layers.py",
+      "title": "mlx-lm main: qwen3_5/layers.py (use_kernel=not self.training)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 71,
+      "url": "https://github.com/unslothai/unsloth-zoo/pull/1142",
+      "title": "MLX: fused Metal kernels for the gated-delta training backward by Lyxot · Pull Request #1142 · unslothai/unsloth-zoo",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 72,
+      "url": "https://api.github.com/repos/ml-explore/mlx/releases?per_page=8",
+      "title": "MLX GitHub releases API (v0.32.3 gated delta Metal kernels; v0.32.4 VJP)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 73,
+      "url": "https://doi.org/10.48550/arxiv.2611.17766",
+      "title": "[2611.17766] GDP.xlsx: Benchmarking Frontier Models on Professional Workbooks",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 74,
+      "url": "https://raw.githubusercontent.com/PromtEngineer/smoldataenvs-grpo-spark/main/README.md",
+      "title": "Smoldataenvs Grpo Spark",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 75,
+      "url": "https://www.xda-developers.com/gave-four-local-models-same-messy-spreadsheet-not-one-found-cheapest-gpu",
+      "title": "I gave four local models the same messy spreadsheet, and not one found the cheapest graphics card on it",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 76,
+      "url": "https://huggingface.co/datasets/FineEnvs/SmolDataEnvs",
+      "title": "FineEnvs/SmolDataEnvs · Datasets at Hugging Face",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 77,
+      "url": "https://huggingface.co/DSGym",
+      "title": "DSGym (DSGym)",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 78,
+      "url": "https://huggingface.co/datasets/jupyter-agent/jupyter-agent-dataset",
+      "title": "jupyter-agent/jupyter-agent-dataset · Datasets at Hugging Face",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 79,
+      "url": "https://huggingface.co/datasets/nvidia/When2Call",
+      "title": "nvidia/When2Call · Datasets at Hugging Face",
+      "accessed": "2026-12-09"
+    }
+  ]
+}

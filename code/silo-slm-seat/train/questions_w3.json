@@ -1,0 +1,474 @@
+{
+ "world": "3",
+ "menu": "Resources and fields:\n- mail (113 rows): one row per email (sent and received, about the last 60 days). Fields: id, thread_id, account, date, direction, from_addr, from_name, to_addrs, subject, snippet, body_text, gmail_labels, is_unread, is_bulk, is_calendar_notice, fetched_at. direction is one of: 'in', 'out'; gmail_labels is one of: 'INBOX', 'SENT'. Meanings: direction = 'in' received, 'out' sent by me; is_bulk = newsletters, promotions and notifications (rule: an unsubscribe header, a noreply sender, or Gmail's promotions, social, updates or forums tab); is_calendar_notice = calendar emails: invitations, Accepted:, Declined: (rule: subject or attachment); gmail_labels = Gmail's own labels, comma separated (INBOX, SENT, IMPORTANT, STARRED, ...)\n- threads (100 rows): one row per email conversation (made from mail). Fields: thread_id, subject, first_date, last_date, messages, people, last_from, last_direction, unread, is_bulk, is_calendar_notice. last_direction is one of: 'in', 'out'. Meanings: is_bulk = every email in the thread is bulk; last_direction = 'in' if they wrote last\n- calendar (35 rows): one row per calendar event (about 60 days back and 60 ahead). Fields: id, account, start, end, all_day, title, location, organizer, my_response, guests, description, fetched_at. my_response is one of: 'accepted', 'declined', 'needsAction', 'tentative'. Meanings: my_response = my RSVP from Google: accepted, declined, tentative, needsAction; organizer if I made it; guests = guest email addresses; organizer = the organizer's email address\n- files (39 rows): one row per Drive file or folder. Fields: id, account, name, kind, mime, folder, path, size, modified, owner, shared, taken_at, width, height, fetched_at. kind is one of: 'doc', 'folder', 'image', 'pdf', 'sheet', 'slides'; folder is one of: 'Field photos', 'Finance', 'My Drive', 'Reports', 'Research', 'Training material'; taken_at is one of: ''. Meanings: kind = pdf, doc, sheet, slides, image, video, folder, form, other; path = the folder path; owner = the owner's email address; 'me' means the account's own address; shared = shared with me or by me\n- folders (5 rows): Drive folders (files with kind folder). Fields: id, account, name, kind, mime, folder, path, size, modified, owner, shared, taken_at, width, height, fetched_at\n- photos (9 rows): Drive images (files with kind image). Fields: id, account, name, kind, mime, folder, path, size, modified, owner, shared, taken_at, width, height, fetched_at\n- sheets (3 rows): one row per tab of each spreadsheet; its rows are `rows --sheet NAME` (or \"NAME / TAB\"). Fields: name, file_id, tab, tab_index, tbl, columns, nrows, fetched_at\n- definitions: your own categories. Fields: name, version, on_kind, ask, answers, examples, created\nEmpty (not synced, 0 rows \u2014 do not query): chats, messages\n- rows --sheet NAME (or \"NAME / TAB\" for another tab). Sheets (columns shown for the likely ones; idli get sheet NAME --outline shows any): \"Attendance register\" (SQL table sheet_attendance_register, 136 rows; columns: Name, Village, Gender, Age, Sessions); \"Beneficiaries list\" (SQL table sheet_beneficiaries_list, 42 rows; columns: Name, Village, Gender, Age, Scheme); \"Budget tracker\" (SQL table sheet_budget_tracker, 36 rows; columns: Line item, Month, Planned, Spent)\nDrive folders: My Drive/Field photos; My Drive/Finance; My Drive/Reports; My Drive/Research; My Drive/Training material\nToday is Thursday 2026-12-10, time zone Asia/Kolkata. All data is from my own account (harish@vanrakshatru.org); \"account\" is always that.\n",
+ "items": [
+  {
+   "turns": [
+    "How many unread emails do I have right now?"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "list emails i got yesterday"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "Kitne emails bheje maine last week?"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "Show me all calendar events this month where I haven't responded yet"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "who sends me the most email? top 5 senders pls"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "How many threads where the other person wrote last and it's not bulk?"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "Any events I declined in the last 60 days?"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "what's on my calendar tomorrow"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "Count of emails received per week for the last month"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "List the starred emails"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "How many newsletters/promo mails came in the past 7 days?"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "Which events next week have a location set? show title and place"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "meetings i organised myself in november?"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "Show calendar invites that came by email this month"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "Which threads have the most messages? top 10"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "emails marked IMPORTANT that are still unread"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "How many events am I tentative for?"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "Last 5 emails I sent, with subject and who to"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "Any all-day events coming up in the next 30 days?"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "Breakdown of my calendar events by my response status"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "mails from today?"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "How many emails did I get in October vs November?"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "Which day of the week do I get the most email?"
+   ],
+   "kind": "lookup"
+  },
+  {
+   "turns": [
+    "Summarise what's been discussed over email about the budget recently"
+   ],
+   "kind": "search"
+  },
+  {
+   "turns": [
+    "Find emails mentioning training sessions or workshops"
+   ],
+   "kind": "search"
+  },
+  {
+   "turns": [
+    "koi email aaya tha field visit ke baare mein? summarise kar do"
+   ],
+   "kind": "search"
+  },
+  {
+   "turns": [
+    "What did the funder say in their last email about the report deadline?"
+   ],
+   "kind": "search"
+  },
+  {
+   "turns": [
+    "Search my mail for anything about beneficiary scheme enrolment"
+   ],
+   "kind": "search"
+  },
+  {
+   "turns": [
+    "give me a quick summary of all non-bulk emails from this week"
+   ],
+   "kind": "search"
+  },
+  {
+   "turns": [
+    "Is there any email about tree plantation or saplings? what was decided"
+   ],
+   "kind": "search"
+  },
+  {
+   "turns": [
+    "Find the descriptions of upcoming meetings that mention an agenda"
+   ],
+   "kind": "search"
+  },
+  {
+   "turns": [
+    "Summarize the longest email thread I have"
+   ],
+   "kind": "search"
+  },
+  {
+   "turns": [
+    "anything in email about the attendance register or volunteers? short summary pls"
+   ],
+   "kind": "search"
+  },
+  {
+   "turns": [
+    "What files are in the Finance folder?"
+   ],
+   "kind": "file_facts"
+  },
+  {
+   "turns": [
+    "Who owns the files in Research? are any not mine?"
+   ],
+   "kind": "file_facts"
+  },
+  {
+   "turns": [
+    "Biggest files in my Drive, top 5 by size"
+   ],
+   "kind": "file_facts"
+  },
+  {
+   "turns": [
+    "which files were modified in the last 2 weeks"
+   ],
+   "kind": "file_facts"
+  },
+  {
+   "turns": [
+    "Show me the slides in Training material and when they were last edited"
+   ],
+   "kind": "file_facts"
+  },
+  {
+   "turns": [
+    "How many people in the attendance register?"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "Which village has the most beneficiaries?"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "What columns does the Budget tracker have?"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "Total planned vs total spent in budget tracker"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "beneficiaries list mein kitni women hai?"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "Which scheme is most common in the beneficiaries list?"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "Average age of people in attendance register, by gender"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "Which line items are overspent (Spent more than Planned)?"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "Who attended the most sessions? top 10"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "How much did we spend month by month?"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "count of attendees per village"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "How many beneficiaries are above 60?"
+   ],
+   "kind": "spreadsheet"
+  },
+  {
+   "turns": [
+    "Has anyone from the Beneficiaries list emailed me?"
+   ],
+   "kind": "join"
+  },
+  {
+   "turns": [
+    "Match names in the attendance register with people I've exchanged email with"
+   ],
+   "kind": "join"
+  },
+  {
+   "turns": [
+    "Are any of my calendar guests also in the attendance register? check by name"
+   ],
+   "kind": "join"
+  },
+  {
+   "turns": [
+    "beneficiaries jinko maine mail kiya ho last 2 months mein, list do"
+   ],
+   "kind": "join"
+  },
+  {
+   "turns": [
+    "For people in both the attendance register and beneficiaries list, did any of them write to me?"
+   ],
+   "kind": "join"
+  },
+  {
+   "turns": [
+    "Which villages from the beneficiaries list come up in my emails?"
+   ],
+   "kind": "join"
+  },
+  {
+   "turns": [
+    "Which emails still need a reply from me?"
+   ],
+   "kind": "judgement"
+  },
+  {
+   "turns": [
+    "anything urgent in my inbox i'm missing?"
+   ],
+   "kind": "judgement"
+  },
+  {
+   "turns": [
+    "Are there any complaints or unhappy emails from partners or villagers?"
+   ],
+   "kind": "judgement"
+  },
+  {
+   "turns": [
+    "Which emails are actually asking me for money or a payment?"
+   ],
+   "kind": "judgement"
+  },
+  {
+   "turns": [
+    "Find emails where someone is waiting on a document from me"
+   ],
+   "kind": "judgement"
+  },
+  {
+   "turns": [
+    "kaunse mails sirf FYI hai aur kaunse action wale? sort kar do"
+   ],
+   "kind": "judgement"
+  },
+  {
+   "turns": [
+    "List my upcoming meetings for next week",
+    "which of those have external guests, not vanrakshatru.org?"
+   ],
+   "kind": "followup"
+  },
+  {
+   "turns": [
+    "Show the budget tracker line items for this month",
+    "ok which one has the biggest gap between planned and spent?"
+   ],
+   "kind": "followup"
+  },
+  {
+   "turns": [
+    "who emailed me the most in november",
+    "show me their last 3 emails"
+   ],
+   "kind": "followup"
+  },
+  {
+   "turns": [
+    "How many beneficiaries per village?",
+    "now split the top village by gender"
+   ],
+   "kind": "followup"
+  },
+  {
+   "turns": [
+    "what files are in Reports",
+    "which of these are shared with someone?"
+   ],
+   "kind": "followup"
+  },
+  {
+   "turns": [
+    "Unread threads from last week",
+    "just the ones that aren't newsletters"
+   ],
+   "kind": "followup"
+  },
+  {
+   "turns": [
+    "Draft a reply to the latest email about the budget saying I'll send the updated tracker by Monday"
+   ],
+   "kind": "draft"
+  },
+  {
+   "turns": [
+    "write a polite reply declining the most recent meeting invite, mention a field visit clash"
+   ],
+   "kind": "draft"
+  },
+  {
+   "turns": [
+    "Draft a short thank-you reply to the last person who sent me field photos"
+   ],
+   "kind": "draft"
+  },
+  {
+   "turns": [
+    "Send the Budget tracker to our accountant on email"
+   ],
+   "kind": "impossible"
+  },
+  {
+   "turns": [
+    "Check my WhatsApp messages from the field team"
+   ],
+   "kind": "impossible"
+  },
+  {
+   "turns": [
+    "Book a meeting room for Friday and delete the old invites"
+   ],
+   "kind": "impossible"
+  },
+  {
+   "turns": [
+    "hi"
+   ],
+   "kind": "greeting"
+  },
+  {
+   "turns": [
+    "Good morning! what kind of things can you look up?"
+   ],
+   "kind": "greeting"
+  },
+  {
+   "turns": [
+    "namaste, kya kya dekh sakte ho mere data mein?"
+   ],
+   "kind": "greeting"
+  }
+ ]
+}

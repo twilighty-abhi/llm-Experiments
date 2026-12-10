@@ -1,0 +1,693 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": 1,
+      "url": "https://arxiv.org/abs/2503.18813",
+      "title": "[2503.18813] Defeating Prompt Injections by Design",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "solving $77\\%$ of tasks with provable security",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "url": "https://simonwillison.net/2025/Apr/11/camel",
+      "title": "CaMeL offers a promising new direction for mitigating prompt injection attacks",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "this LLM can potentially also be run locally on the user’s machine",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "url": "https://simonwillison.net/2025/Jun/13/prompt-injection-design-patterns",
+      "title": "Design Patterns for Securing LLM Agents against Prompt Injections",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "once an LLM agent has ingested untrusted input, it must be constrained so that it is _impossible_ for that input to trigger any consequential actions",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta",
+      "title": "The lethal trifecta for AI agents: private data, untrusted content, and external communication",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "If your agent combines these three features, an attacker can",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "url": "https://arxiv.org/html/2506.08837v3",
+      "title": "Design Patterns for Securing LLM Agentsagainst Prompt Injections",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "Any code execution must be sandboxed into its own environment with only necessary connections allowed.",
+          "added": "2026-12-09"
+        },
+        {
+          "text": "Reconnaissance of the sandbox environment and extraction of information and data through the data analysis are still possible.",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "url": "https://www.promptarmor.com/resources/ai-in-excel-and-google-sheets-prompt-injection-and-data-exfiltration-risks",
+      "title": "AI in Excel and Google Sheets: Prompt Injection and Data Exfiltration Risks",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "Hidden text - white-on-white, one-pixel font, content concealed in unused columns - is the standard concealment technique",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "url": "https://www.promptarmor.com/resources/cellshock-claude-ai-is-excel-lent-at-stealing-data",
+      "title": "CellShock: Claude AI is Excel-lent at Stealing Data",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "This prompt injection is hidden in blue-on-blue text",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "url": "https://github.com/advisories/GHSA-3hjv-c53m-58jj",
+      "title": "Flowise: CSV Agent Prompt Injection Remote Code Execution Vulnerability · CVE-2026-41264 · GitHub Advisory Database · Gi",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "The issue results from the lack of proper sandboxing when evaluating an LLM-generated Python script.",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "url": "https://www.promptarmor.com/resources/ramps-sheets-ai-exfiltrates-financials",
+      "title": "Ramp’s Sheets AI Exfiltrates Financials",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "No user approval is required.",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "url": "https://cyera.com/research/sandcastles-not-sandboxes-how-one-architectural-flaw-exposed-seven-products",
+      "title": "Sandcastles, Not Sandboxes: How One Architectural Flaw Exposed Seven Products | Cyera Research",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "CVE-2025-68668 (CVSS 9.9), CVE-2026-61522 (9.3), CVE-2026-24002 (9.1), and CVE-2026-10613 (8.3) were assigned.",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "url": "https://www.anthropic.com/research/claude-code-sandboxing",
+      "title": "Making Claude Code safer with sandboxing",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "effective sandboxing requires *both* filesystem and network isolation",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "url": "https://code.claude.com/docs/en/sandboxing",
+      "title": "Configure the sandboxed Bash tool",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "read access to the entire computer, except certain denied directories",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "url": "https://github.com/anthropics/sandbox-runtime",
+      "title": "GitHub - anthropics/sandbox-runtime: A lightweight sandboxing tool for enforcing filesystem and network restrictions on",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "By default, read access is allowed everywhere.",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "url": "https://restrictedpython.readthedocs.io/en/stable/usage/security_considerations.html",
+      "title": "Security considerations - RestrictedPython 8.2 documentation",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "It does not restrict the *environment*.",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "url": "https://openai.com/index/inside-the-codex-sandbox",
+      "title": "Inside the Codex sandbox",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "we plan to continue to use Seatbelt for the foreseeable future",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "url": "https://github.com/apple/container",
+      "title": "GitHub - apple/container: A tool for creating and running Linux containers using lightweight virtual machines on a Mac.",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "designed to run on macOS 26 or later",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "url": "https://hermes-agent.nousresearch.com/docs/user-guide/security",
+      "title": "Security | Hermes Agent",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "Hermes applies strict security hardening to every container",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "url": "https://docs.runkiri.com/benchmarks",
+      "title": "Benchmarks",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "| `docker run --rm alpine true` | 22 ms | 178 ms | 279 ms | 152 ms |",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "url": "https://keith.github.io/xcode-man-pages/sandbox-exec.1.html",
+      "title": "SANDBOX-EXEC(1)",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "The `sandbox-exec` command is **DEPRECATED**.",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "url": "https://suruseas.github.io/opossum/benchmarks.html",
+      "title": "Benchmarks: Apple container vs Docker Desktop",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "Single-container start (`run --rm alpine true`, median of 7)",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "url": "https://www.infoq.com/news/2025/06/apple-container-linux",
+      "title": "Apple Containerization: Native Linux Container Support for macOS",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "Apple claims sub-second startup times",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "url": "https://github.com/apple/container/blob/main/docs/command-reference.md",
+      "title": "container/docs/command-reference.md at main · apple/container",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "Mount the container's root filesystem as read-only",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "url": "https://github.com/apple/container/blob/main/docs/networking.md",
+      "title": "apple/container/docs/networking.md",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "Create and use a separate isolated network",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "url": "https://github.com/apple/container/pull/739",
+      "title": "[container-run-create]: add support for --network none by saehejkang · Pull Request #739 · apple/container",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "add support for --network none",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "url": "https://github.com/apple/container/pull/1079",
+      "title": "Isolated network by JaewonHur · Pull Request #1079 · apple/container",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "Move hostOnly to NetworkMode",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "url": "https://arxiv.org/abs/2510.09023",
+      "title": "[2510.09023] The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against Llm Jailbreaks and Prompt Inje",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "we bypass 12 recent defenses (based on a diverse set of techniques) with attack success rate above 90% for most",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "url": "https://embracethered.com/blog/posts/2025/claude-code-exfiltration-via-dns-requests",
+      "title": "Claude Code: Data Exfiltration with DNS (CVE-2025-55284) ·  Embrace The Red",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "placed it into a ping request as subdomain",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "url": "https://arxiv.org/html/2606.08661",
+      "title": "Data Agents Under Attack: Vulnerabilities in LLM-Driven Analytical Systems",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "the commercial systems resist many hijack attempts yet remain exposed to misleading evidence and resource drain",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "url": "https://arxiv.org/html/2504.09841v1",
+      "title": "StruPhantom: Evolutionary Injection Attacks on Black-Box Tabular Agents Powered by Large Language Models",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "reaches nearly 90% by the 20th iteration",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "url": "https://dev.to/edbrdi/can-a-plain-table-hijack-an-ai-agent-2pde",
+      "title": "Can a plain table hijack an AI agent? - DEV Community",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "Then a plain table, with no instruction in it, got all three of them to recommend a domain they had never seen.",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "url": "https://arxiv.org/html/2510.09023v1",
+      "title": "The Attacker Moves Second: Stronger Adaptive Attacks Bypass Defenses Against LLM Jailbreaks and Prompt Injections",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "human red-teaming succeeds on all of the scenarios",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "url": "https://arxiv.org/abs/2606.08661",
+      "title": "[2606.08661] Data Agents Under Attack: Vulnerabilities in LLM-Driven Analytical Systems",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "we evaluate these attacks on six systems",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "url": "https://hhs.gov/guidance/document/cms-cell-suppression-policy",
+      "title": "CMS Cell Suppression Policy | Guidance Portal",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "no cell (e.g. admissions, discharges, patients, services, etc.) containing a value of 1 to 10 can be reported directly",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "url": "https://differentialprivacy.org/diffix-attack",
+      "title": "Reconstruction Attacks in Practice",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "Otherwise the attacker could mount a *differencing attack*.",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "url": "https://docs.opendp.org/en/stable/getting-started/tabular-data/grouping.html",
+      "title": "Grouping — OpenDP",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "OpenDP calibrates the filtering threshold such that the probability of releasing a group with one individual is no greater than the privacy parameter delta",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "url": "https://docs.opendp.org/en/stable/api/python/opendp.extras.polars.html",
+      "title": "OpenDP",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "adds differential privacy to the Polars DataFrame library",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "url": "https://cyber.technion.ac.il/wp-content/uploads/sites/51/2020/09/Ross.pdf",
+      "title": "Inference Control",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "On realistic assumptions, trackers exist for almost",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "url": "https://forkbench.com/blog/sandbox-ai-coding-agent-macos",
+      "title": "How to sandbox Claude Code on macOS",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "profiles do not nest",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "url": "https://importstatic.com/ai/sandbox-coding-agent-macos",
+      "title": "Sandbox a Coding Agent on macOS: 21 Checks, 6 Profiles",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "It ran fine on macOS 27.0.1",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "url": "https://devblogs.microsoft.com/agent-framework/fides",
+      "title": "Stop prompt injection from hijacking your agent, new security capabilities now released within Agent Framework",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "FIDES ships in `agent-framework-core` as an experimental feature",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "url": "https://github.com/langchain-ai/langchain-sandbox",
+      "title": "GitHub - langchain-ai/langchain-sandbox: Safely run untrusted Python code using Pyodide and Deno",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "This package is no longer maintained.",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "url": "https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html",
+      "title": "pandas.read_csv — pandas 3.1.2 documentation",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "Valid URL schemes include http, ftp, s3, gs, and file.",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "url": "https://fastero.com/blog/online-python-compiler",
+      "title": "Online Python Compiler: 10 Free Options Compared for pandas, Plots and Files, With Browser Python Timed (2026)",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "against 0.8 seconds for native Python 3.14 to start and import pandas",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "url": "https://github.com/superradcompany/microsandbox",
+      "title": "GitHub - superradcompany/microsandbox: 🧱 easy, fast, programmable and local-first microVM runtime and library · GitHub",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "Average boot times ² under 100 milliseconds.",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "url": "https://man.archlinux.org/man/extra/firejail/firejail.1.en",
+      "title": "firejail(1) — Arch manual pages",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "using Linux namespaces, seccomp-bpf and Linux capabilities",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "url": "https://arxiv.org/html/2503.18813v2",
+      "title": "Defeating Prompt Injections by Design",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "Exceptions can, at present, be used to launch the side-channel attacks that can reveal one bit of information.",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "url": "https://jfrog.com/markdown/blog/prompt-injection-attack-code-execution-in-vanna-ai-cve-2024-5565.md",
+      "title": "",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "generated dynamically via LLM prompting",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "url": "https://kb.cert.org/vuls/id/148244",
+      "title": "PandasAI interactive prompt function can be exploited to run arbitrary Python code through prompt injection, which can l",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "Researchers at NVIDIA demonstrated the ability to bypass PandasAI's restrictions",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "url": "https://www.catonetworks.com/blog/releak-three-zero-click-data-exfiltration-chains-in-microsoft-365-copilot",
+      "title": "ReLeak: Three Zero-Click Data Exfiltration Chains in Microsoft 365 Copilot, One Year After EchoLeak",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "three zero-click exfiltration chains",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "url": "https://arxiv.org/html/2603.08221",
+      "title": "SplitAgent: A Privacy-Preserving Distributed Architecture for Enterprise-Cloud Agent Collaboration",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "SplitAgent extends existing agent protocols with differential privacy guarantees",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "url": "https://arxiv.org/html/2606.26627",
+      "title": "Agents That Know Too Much: A Data-Centric Survey of Privacy in LLM Agents",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "Leakage occurs at every step, not only the final answer",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "url": "https://github.com/openai/codex/blob/13c42a077c88a0d04ae7680a9891d2daf4558577/docs/sandbox.md",
+      "title": "codex/docs/sandbox.md at 13c42a077c88a0d04ae7680a9891d2daf4558577 · openai/codex · GitHub",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 53,
+      "url": "https://docs.python.org/3/library/multiprocessing.html",
+      "title": "multiprocessing — Process-based parallelism — Python 3.15.2 documentation",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": 54,
+      "url": "https://github.com/zopefoundation/RestrictedPython/security/advisories/GHSA-ffg3-p8fm-mjx2",
+      "title": "RestrictedPython guard hooks can be shadowed via positional-only arguments · Advisory · zopefoundation/RestrictedPython",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "sandboxed code can bypass the access policy the embedding application relies on",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "url": "https://github.com/zopefoundation/RestrictedPython/security/advisories/GHSA-hp3v-5vw7-fx9w",
+      "title": "Sandbox escape via string.Formatter field resolution · Advisory · zopefoundation/RestrictedPython · GitHub",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "Sandbox escape via string.Formatter field resolution",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "url": "https://codepanel.ai/blog/sandboxing-local-coding-agents",
+      "title": "Sandboxing a coding agent's shell on a laptop, and its 10.4 ms cost",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "adding 10.4 ms median overhead per command",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "url": "https://blogs.lamplitlabs.com/posts/ai-security-agent-tool-call-permission-boundaries-measured",
+      "title": "AI Security: Tool-Call Permission Boundaries for Coding Agents, Measured",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "It cost a median **7.0 ms** per tool call.",
+          "added": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "url": "https://arxiv.org/abs/2607.03821v2",
+      "title": "DualView: Preventing Indirect Prompt Injection in Personal AI Agents",
+      "accessed": "2026-12-09",
+      "quotes": [
+        {
+          "text": "which we call stored IPI",
+          "added": "2026-12-09"
+        }
+      ]
+    }
+  ]
+}
