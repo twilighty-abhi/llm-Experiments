@@ -18,6 +18,7 @@ Why typed: in the 2026-12-11 test the local 4B's misses were invented flags, wro
 """
 import datetime as dt
 import json
+import os
 import re
 
 from . import store
@@ -182,8 +183,16 @@ def action_schemas(cat):
     return out
 
 
+def allowed_actions():
+    """LOCALSILO_ACTIONS=sql,look,read limits what the model may use (for ablations); unset = all."""
+    v = os.environ.get('LOCALSILO_ACTIONS', '').strip()
+    return {x.strip() for x in v.split(',') if x.strip()} or None
+
+
 def plan_schema(cat, first=False, final=False):
-    acts = {'type': 'array', 'items': {'anyOf': action_schemas(cat)}, 'minItems': 1, 'maxItems': 4}
+    only = allowed_actions()
+    schemas = [s for s in action_schemas(cat) if only is None or s['properties']['do']['enum'][0] in only]
+    acts = {'type': 'array', 'items': {'anyOf': schemas}, 'minItems': 1, 'maxItems': 4}
     cannot = _obj({'cannot': {'type': 'string'}, 'needs': {'type': 'string', 'enum': NEEDS}}, ['cannot', 'needs'])
     answer = _obj({'answer': {'type': 'string'}}, ['answer'])
     if final:

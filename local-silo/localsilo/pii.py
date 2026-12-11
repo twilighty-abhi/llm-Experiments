@@ -46,7 +46,7 @@ PATTERNS = [
     ('ifsc', re.compile(r'\b[A-Z]{4}0[A-Z0-9]{6}\b'), None),
     ('email', re.compile(r'\b[\w.+-]+@[\w-]+(?:\.[\w-]+)+\b'), None),
     ('phone', re.compile(r'(?<![\d\w])(?:\+?91[ \-]?)?[6-9]\d{4}[ \-]?\d{5}(?!\d)'), None),
-    ('bank_account', re.compile(r'(?i)(?:a/?c|account|acct)\.?\s*(?:no\.?|number|#)?\s*[:\-]?\s*(\d{9,18})'), None),
+    ('bank_account', re.compile(r'(?i)\b(?:a/?c|account|acct)\b[^\d\n]{0,24}?(\d{9,18})(?!\d)'), None),
 ]
 
 

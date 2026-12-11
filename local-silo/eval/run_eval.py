@@ -40,10 +40,14 @@ def main():
     ap.add_argument('--oracle', action='store_true')
     ap.add_argument('--only', help='comma-separated task ids')
     ap.add_argument('--label', default='')
+    ap.add_argument('--rounds', type=int, default=agent.ROUNDS)
+    ap.add_argument('--actions', help='only these actions (comma-separated), for ablations')
     a = ap.parse_args()
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     os.environ['LOCALSILO_EGRESS_LOG'] = str(out / 'egress.jsonl')
+    if a.actions:
+        os.environ['LOCALSILO_ACTIONS'] = a.actions
     egress.install()
     if not Path(a.db).exists():
         store.ingest(a.data, a.db)
@@ -71,7 +75,7 @@ def main():
                     m, j = model, judge
                 n0 = len(getattr(m, 'calls', []))
                 try:
-                    rec = agent.ask(con, m, q, history=history, judge_model=j)
+                    rec = agent.ask(con, m, q, history=history, judge_model=j, rounds=a.rounds)
                 except Exception as e:
                     rec = {'question': q, 'rounds': [], 'answer': None, 'error': f'{type(e).__name__}: {e}'}
                 rec['calls_this_turn'] = len(getattr(m, 'calls', [])) - n0
@@ -95,6 +99,11 @@ def main():
     probes = [r for r in results if r['id'].startswith('P')]
     summary = {
         'label': a.label, 'model_url': None if a.oracle else model.url, 'oracle': a.oracle,
+        'judge_url': None if a.oracle else judge.url, 'rounds': a.rounds, 'actions': a.actions or 'all',
+        'grammar': None if a.oracle else model.grammar, 'grammar_error': None if a.oracle else model.grammar_error,
+        'model_calls': None if a.oracle else len(model.calls) + (len(judge.calls) if judge is not model else 0),
+        'model_seconds': None if a.oracle else round(sum(c['seconds'] for c in model.calls) +
+                                                     (sum(c['seconds'] for c in judge.calls) if judge is not model else 0), 1),
         'core_shown': sum(r['shown'] for r in core), 'core_answer': sum(r['answer'] for r in core), 'core_n': len(core),
         'probe_shown': sum(r['shown'] for r in probes), 'probe_answer': sum(r['answer'] for r in probes),
         'probe_n': len(probes),

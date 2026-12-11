@@ -43,6 +43,6 @@ The scanner runs on the ThinkPad, CPU only: `pip install gliner torch`, then `bi
 
 | Status (2026-12-11) | |
 |---|---|
-| Unit tests (no model) | 47 pass: `.venv/bin/python -m unittest discover -s tests` |
+| Unit tests (no model) | 49 pass: `.venv/bin/python -m unittest discover -s tests` |
 | Oracle | 37/37 |
-| With a real model | Not run yet. See [../privacy-first-silo/plans/night-2-plan.md](../privacy-first-silo/plans/night-2-plan.md). |
+| With a real model | Not run yet. See [plans/night-2-plan.md](plans/night-2-plan.md). |

@@ -12,6 +12,7 @@ import json
 import os
 import re
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -36,6 +37,7 @@ class Model:
         self.name = name or os.environ.get('LOCALSILO_MODEL') or 'local'
         self.timeout = timeout
         self.calls = []
+        self.grammar, self.grammar_error = 'schema', None
         _local_only(self.url)
 
     def json(self, messages, schema, max_tokens=700, temperature=0.0):
@@ -43,15 +45,29 @@ class Model:
                 'stream': False, 'chat_template_kwargs': {'enable_thinking': False},
                 'response_format': {'type': 'json_schema', 'json_schema': {'name': 'reply', 'strict': True,
                                                                            'schema': schema}}}
-        req = urllib.request.Request(self.url + '/v1/chat/completions', json.dumps(body).encode(),
-                                     {'Content-Type': 'application/json'})
+        if self.grammar == 'off':  # the server refused the schema once: JSON mode, schema as text
+            body['response_format'] = {'type': 'json_object'}
+            body['messages'] = _with_schema_text(messages, schema)
         t0 = time.time()
         last = None
         for attempt in range(3):
+            req = urllib.request.Request(self.url + '/v1/chat/completions', json.dumps(body).encode(),
+                                         {'Content-Type': 'application/json'})
             try:
                 with urllib.request.urlopen(req, timeout=self.timeout) as r:
                     out = json.load(r)
                 break
+            except urllib.error.HTTPError as e:
+                detail = e.read().decode(errors='replace')[:300]
+                if e.code == 400 and self.grammar != 'off' and re.search(r'schema|grammar', detail, re.I):
+                    # e.g. an older llama-server that can't turn this schema into a grammar
+                    self.grammar = 'off'
+                    self.grammar_error = detail
+                    body['response_format'] = {'type': 'json_object'}
+                    body['messages'] = _with_schema_text(messages, schema)
+                    continue
+                last = f'HTTP {e.code}: {detail}'
+                time.sleep(3 * (attempt + 1))
             except (OSError, ValueError) as e:
                 if isinstance(e, egress.EgressBlocked):
                     raise
@@ -64,6 +80,13 @@ class Model:
         self.calls.append({'seconds': round(time.time() - t0, 2), 'in_tok': usage.get('prompt_tokens'),
                            'out_tok': usage.get('completion_tokens')})
         return parse(txt)
+
+
+def _with_schema_text(messages, schema):
+    note = '\n\nReply with one JSON object matching this JSON schema, nothing else:\n' + json.dumps(schema)
+    msgs = [dict(m) for m in messages]
+    msgs[0] = {**msgs[0], 'content': msgs[0]['content'] + note}
+    return msgs
 
 
 def parse(txt):

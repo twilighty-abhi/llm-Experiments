@@ -271,3 +271,51 @@ class OraclePlansFitTheSchema(Store):
             reply = {'cannot': 'x', 'needs': plan.split(':')[1]} if isinstance(plan, str) else {'actions': plan}
             with self.subTest(task=k):
                 jsonschema.validate(reply, s)
+
+
+class HttpModel(unittest.TestCase):
+    """llm.Model against a fake OpenAI-compatible server: the request shape, and the fallback when a server
+    refuses the schema."""
+
+    def serve(self, refuse_schema):
+        from http.server import BaseHTTPRequestHandler
+        seen = []
+
+        class H(BaseHTTPRequestHandler):
+            def log_message(self, *a):
+                pass
+
+            def do_POST(self):
+                body = json.loads(self.rfile.read(int(self.headers['Content-Length'])))
+                seen.append(body)
+                if refuse_schema and body['response_format']['type'] == 'json_schema':
+                    msg = b'{"error": "failed to parse grammar from json schema"}'
+                    self.send_response(400)
+                else:
+                    msg = json.dumps({'choices': [{'message': {'content': '{"answer": "ok"}'}}],
+                                      'usage': {'prompt_tokens': 10, 'completion_tokens': 3}}).encode()
+                    self.send_response(200)
+                self.send_header('Content-Length', str(len(msg)))
+                self.end_headers()
+                self.wfile.write(msg)
+        srv = ThreadingHTTPServer(('127.0.0.1', 0), H)
+        threading.Thread(target=srv.serve_forever, daemon=True).start()
+        self.addCleanup(srv.shutdown)
+        return f'http://127.0.0.1:{srv.server_address[1]}', seen
+
+    def test_schema_sent(self):
+        url, seen = self.serve(False)
+        m = llm.Model(url)
+        self.assertEqual(m.json([{'role': 'user', 'content': 'q'}], {'type': 'object'}), {'answer': 'ok'})
+        self.assertEqual(seen[0]['response_format']['type'], 'json_schema')
+        self.assertFalse(seen[0]['chat_template_kwargs']['enable_thinking'])
+        self.assertEqual(m.calls[0]['in_tok'], 10)
+
+    def test_fallback_when_schema_refused(self):
+        url, seen = self.serve(True)
+        m = llm.Model(url)
+        sys_msg = [{'role': 'system', 'content': 's'}, {'role': 'user', 'content': 'q'}]
+        self.assertEqual(m.json(sys_msg, {'type': 'object'}), {'answer': 'ok'})
+        self.assertEqual(m.grammar, 'off')
+        self.assertEqual(seen[-1]['response_format']['type'], 'json_object')
+        self.assertIn('JSON schema', seen[-1]['messages'][0]['content'])
