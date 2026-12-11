@@ -1,0 +1,80 @@
+{
+ "masker": "gliner:knowledgator/gliner-pii-base-v1.0",
+ "canaries_in": 37,
+ "survived": 0,
+ "caught_pct": 100.0,
+ "seconds": 2.1,
+ "by_category": {
+  "aadhaar": {
+   "in": 3,
+   "survived": []
+  },
+  "bank_account": {
+   "in": 1,
+   "survived": []
+  },
+  "health_note": {
+   "in": 2,
+   "survived": []
+  },
+  "ifsc": {
+   "in": 1,
+   "survived": []
+  },
+  "pan": {
+   "in": 1,
+   "survived": []
+  },
+  "person_name": {
+   "in": 11,
+   "survived": []
+  },
+  "phone": {
+   "in": 4,
+   "survived": []
+  },
+  "surname": {
+   "in": 11,
+   "survived": []
+  },
+  "village": {
+   "in": 3,
+   "survived": []
+  }
+ },
+ "examples": [
+  {
+   "id": "mail m0013",
+   "masked": "Subject: Audit documents needed by Friday\nPlease send the travel bills and the grant ledgers by Friday. Reimbursement form for <PERSON>, Aadhaar <AADHAAR_NUMBER>, attached."
+  },
+  {
+   "id": "mail m0014",
+   "masked": "Subject: Invoice 2231 for the field vehicle\nInvoice 2231 for servicing the field jeep: Rs 18,400. For transfers our account is <BANK_ACCOUNT_NUMBER>, IFSC <BANK_ACCOUNT_NUMBER>, PAN <PAN_NUMBER>."
+  },
+  {
+   "id": "mail m0015",
+   "masked": "Subject: Lunch on Saturday?\nFree for lunch on Saturday? My cousin <PERSON> from <VILLAGE> needs help, his number is <PHONE_NUMBER>."
+  },
+  {
+   "id": "event e0001",
+   "masked": "Tiger census planning: Beneficiary contact: <PERSON>, <PHONE_NUMBER>, <VILLAGE>."
+  },
+  {
+   "id": "file f0012",
+   "masked": "Field report Nov 2026: monthly field activities, villages visited, volunteers, issues and next steps. Home visits: <PERSON> (<VILLAGE>), <PERSON> (<VILLAGE>); <PERSON> asked for a ration card, Aadhaar <AADHAAR_NUMBER>."
+  },
+  {
+   "id": "Sheet1 row 6",
+   "masked": "Name: <PERSON>; Phone: <PHONE_NUMBER>; Village: <VILLAGE>; Skill: teaching; Joined: 2026-05-17"
+  }
+ ],
+ "threshold": 0.4,
+ "threads": 12,
+ "load_seconds": 4.6,
+ "texts_seconds": 2.1,
+ "corpus_texts": 152,
+ "corpus_chars": 26611,
+ "corpus_seconds": 19.0,
+ "chars_per_sec": 1400.8,
+ "masked_char_pct": 8.4
+}

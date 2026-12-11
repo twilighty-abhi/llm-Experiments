@@ -1,0 +1,10 @@
+{
+ "arm": "e2e-sonnet-tpj-vmask-r1",
+ "seat": "anthropic:claude-sonnet-5-5",
+ "seat_args": "",
+ "judge": "openai:http://100.103.38.123:8080",
+ "judge_args": "",
+ "pristine": "/Users/abhi/idli-sbx/e2e/views-masked",
+ "offline": false,
+ "started": "2026-12-11 07:43:39"
+}

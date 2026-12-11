@@ -1,0 +1,10 @@
+<div class="box"><p><b>Bottom line.</b> A fully private idli works today: every offline arm (4B or 9B seat on the Mac, judge on
+the Mac or the ThinkPad, raw data or masked views) sent <b>0 canaries and made 0 remote calls</b>; the main private setups score
+20–23/28 on the normal tasks (weaker variants: 2B 13, schema-only 4B 16–18, 8-bit 4B on raw data 16). Claude in the seat scores 25–27/28 but ships 15–23 distinct pieces of personal data per run
+(Aadhaar numbers, an HIV note, bank details, names, villages).</p>
+<p><b>What is left is accuracy, not privacy.</b> The best private setups are the 9B on masked views (23/28, 5/9 probes,
+~25 s per question) and the 4B as a GGUF through llama.cpp (22/28, 5/9). The same 4B swings between 16 and 22 depending
+only on quantisation, decoding and the "views first" note: a brittle interface, which points to typed actions next.</p>
+<p><b>Two privacy fixes are ready:</b> (1) build views from a <i>masked</i> outline: 0 canaries sent, identical 72-row
+views in three independent builds; (2) replace the remote scanner with a <i>local</i> GLiNER: 94.6–100% of canaries caught on a
+laptop CPU, vs 86.5% for silo's remote scanner (which receives the raw text) and 24% when it falls back to regex.</p></div>

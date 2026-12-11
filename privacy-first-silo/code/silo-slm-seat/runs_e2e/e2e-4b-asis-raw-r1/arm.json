@@ -1,0 +1,10 @@
+{
+ "arm": "e2e-4b-asis-raw-r1",
+ "seat": "mlx:mlx-community/Qwen3.5-4B-4bit",
+ "seat_args": "--grammar --strict-plan --lark",
+ "judge": "anthropic:claude-haiku-5-5",
+ "judge_args": "",
+ "pristine": "/Users/abhi/idli-sbx/e2e/canary",
+ "offline": false,
+ "started": "2026-12-11 01:53:55"
+}

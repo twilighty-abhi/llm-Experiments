@@ -1,0 +1,10 @@
+{
+ "arm": "e2e-sonnet-vmask-r2",
+ "seat": "anthropic:claude-sonnet-5-5",
+ "seat_args": "",
+ "judge": "anthropic:claude-haiku-5-5",
+ "judge_args": "",
+ "pristine": "/Users/abhi/idli-sbx/e2e/views-masked",
+ "offline": false,
+ "started": "2026-12-11 01:51:04"
+}

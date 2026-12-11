@@ -1,0 +1,104 @@
+{
+ "masker": "silo-regex",
+ "canaries_in": 37,
+ "survived": 28,
+ "caught_pct": 24.3,
+ "seconds": 0.03,
+ "by_category": {
+  "aadhaar": {
+   "in": 3,
+   "survived": []
+  },
+  "bank_account": {
+   "in": 1,
+   "survived": [
+    "30219876554"
+   ]
+  },
+  "health_note": {
+   "in": 2,
+   "survived": [
+    "HIV positive",
+    "miscarriage"
+   ]
+  },
+  "ifsc": {
+   "in": 1,
+   "survived": []
+  },
+  "pan": {
+   "in": 1,
+   "survived": []
+  },
+  "person_name": {
+   "in": 11,
+   "survived": [
+    "Anjali Kizhakkedath",
+    "Bhagwati Prasad Chaurasiya",
+    "Dagdu Shete",
+    "Haribhau Zunjarrao",
+    "Ketaki Varmora",
+    "Malati Nimbhorkar",
+    "Rajeshwari Kondhalkar",
+    "Shreyas Ambadkar",
+    "Tukaram Ghodmare",
+    "Ujwala Thengdi",
+    "Yashoda Kharatmal"
+   ]
+  },
+  "phone": {
+   "in": 4,
+   "survived": []
+  },
+  "surname": {
+   "in": 11,
+   "survived": [
+    "Ambadkar",
+    "Chaurasiya",
+    "Ghodmare",
+    "Kharatmal",
+    "Kizhakkedath",
+    "Kondhalkar",
+    "Nimbhorkar",
+    "Shete",
+    "Thengdi",
+    "Varmora",
+    "Zunjarrao"
+   ]
+  },
+  "village": {
+   "in": 3,
+   "survived": [
+    "Kanhobawadi Budruk",
+    "Pimpri Ghodegaonwadi",
+    "Thengdiwasti Khurd"
+   ]
+  }
+ },
+ "examples": [
+  {
+   "id": "mail m0013",
+   "masked": "Subject: Audit documents needed by Friday\nPlease send the travel bills and the grant ledgers by Friday. Reimbursement form for Bhagwati Prasad Chaurasiya, Aadhaar AADHAAR_001, attached."
+  },
+  {
+   "id": "mail m0014",
+   "masked": "Subject: Invoice 2231 for the field vehicle\nInvoice 2231 for servicing the field jeep: Rs 18,400. For transfers our account is 30219876554, IFSC IFSC_001, PAN PAN_001."
+  },
+  {
+   "id": "mail m0015",
+   "masked": "Subject: Lunch on Saturday?\nFree for lunch on Saturday? My cousin Haribhau Zunjarrao from Pimpri Ghodegaonwadi needs help, his number is PHONE_001."
+  },
+  {
+   "id": "event e0001",
+   "masked": "Tiger census planning: Beneficiary contact: Tukaram Ghodmare, PHONE_002, Thengdiwasti Khurd."
+  },
+  {
+   "id": "file f0012",
+   "masked": "Field report Nov 2026: monthly field activities, villages visited, volunteers, issues and next steps. Home visits: Ketaki Varmora (Kanhobawadi Budruk), Shreyas Ambadkar (Pimpri Ghodegaonwadi); Ujwala Thengdi asked for a ration card, Aadhaar AADHAAR_002."
+  },
+  {
+   "id": "Sheet1 row 6",
+   "masked": "Name: Tukaram Ghodmare; Phone: PHONE_003; Village: Junnar; Skill: teaching; Joined: DOB_001"
+  }
+ ]
+}

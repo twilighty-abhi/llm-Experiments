@@ -1,0 +1,3 @@
+enrollment_households 72 rows: One row per enrolled household (subtotal/grand total rows removed, duplicate household uploads reduced to the first), with land in acres and baseline annual income as a number
+endline_survey 72 rows: One row per surveyed household with survey status, endline annual income as a number (monthly figures x12, '-' as null), and primary crop; free-text notes left out
+household_impact 72 rows: Enrolled households joined to their endline survey (if any), with baseline and endline annual income and the change, for grant vs control comparison

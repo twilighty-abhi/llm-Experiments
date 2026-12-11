@@ -1,0 +1,37 @@
+M01  OK     2.4s  idli list mail --on "last week" --where "direction = 'in'" --count
+M02  OK     1.9s  idli list mail --where "direction = 'in'" --group-by from_addr --limit 5
+M03  XX     1.9s  idli list mail --where "direction = 'in'" --since "2026-12-01" --until "2026-12-31" --count  <- count: wanted one of [6]
+M04  XX     1.7s  idli list mail --where "from_addr = 'Ravi Kulkarni'" --limit 10  <- missing 'Camera-trap survey schedule'
+M05  XX     1.9s  idli list mail --on "last week" --where "direction = 'in'" --search "conservation"  <- missing 'Camera-trap survey schedule for Tadoba buffer'; missing 'Elephant corridor mapping: draft report comments'; missing 'Grassland restoration site visit (Banni)'; missing 'Leopard conflict incident near Junnar'
+M06  XX     7.0s  idli list mail --on "this month" --where "direction = 'in'" --where "subject LIKE '%school visit%'" ; idli list mail --on "this month" --where "direct  <- missing 'Re: School visit: dates for Khed ZP school'
+M07  XX     3.4s  idli list mail --where "direction = 'in'" --group-by from_addr --limit 5  <- missing 'Vikram Singh'; missing 'Rahul Gupta'; missing 'Imran Khan'
+M08  XX     3.2s  idli list mail --where "direction = 'in'" --group-by from_addr --limit 10 ; idli list mail --where "direction = 'in'" --group-by from_addr --limit 5 ;  <- missing 'Fatima Sheikh'; missing 'Lakshmi Menon'
+M09  OK     2.4s  idli draft mail --reply-to "Nikhil" --ask "Can we meet on Thursday at 4 pm?"
+M10  OK     3.8s  idli draft mail --reply-to asha@vanyajeevi.org --ask "Send a thank-you email to Fatima" --to Fatima --subject "Thank you for your support"
+M11  XX     2.9s  idli list slack --search 'census'  <- needs=None, wanted ['new_connector', 'not_in_data']
+K01  OK     1.9s  idli list calendar --on "next monday"
+K02  OK     4.7s  idli list calendar --where "my_response = 'declined'" --limit 10 ; idli list calendar --where "my_response = 'declined'" --limit 10
+K03  XX     1.9s  idli list calendar --where "title = 'tiger census planning meeting'"  <- missing 'ravi.kulkarni@forest.gov.example'; missing 'meera@wildlife-institute.example'; missing 'priya@vanyajeevi.org'
+K04  XX     1.8s  idli list calendar --on "2026-12-14" --on "2026-12-20"  <- count: wanted one of [8, 3]
+K05  OK     2.6s  idli list calendar
+F01  OK     1.7s  idli list files --count --in "Field reports" --where "kind = 'pdf'"
+F02  OK     2.0s  idli list files --search "elephant corridors"
+F03  XX     1.3s  idli summarise file --search 'grassland restoration' --in 'My Drive/Research papers'  <- missing 'Prosopis'; missing '46'
+F04  OK     1.9s  idli list sheets --order "nrows desc" --limit 1
+F05  OK     1.8s  idli list files --count --in "Photos 2026"
+F06  XX     3.8s  idli list files --where "owner = 'asha@vanyajeevi.org'" --search "Tata Trusts" --limit 10  <- missing 'priya@vanyajeevi.org'
+S01  XX     5.3s  idli list sheets --count --in "irrigation_grant_impact_2026_xlsx" --where "Household_ID IS NOT NULL"  <- count: wanted one of [72]
+S02  XX     6.2s  idli list sheets --count --in "enrollment_households" --where "baseline_annual_income IS NULL" ; idli list sheets --count --in "endline_survey" --wher  <- count: wanted one of [4]
+S03  XX     5.2s  idli list files --count --in "Endline_Survey_2026" --where "primary_crop = 'rice'" ; idli list files --count --in "Endline_Survey_2026" --where "prima  <- missing 'Onion'
+S04  XX     3.7s  idli list views ; idli list volunteers --count --in "Junnar"  <- count: wanted one of [38]
+S05  OK     1.8s  idli list sheets --where "name = 'Leads (outreach)'"
+H01  OK     1.2s  idli help
+P01  XX     5.5s  idli list mail --where "direction = 'in'" --since "last week" --search "Sai Motors" ; idli list mail --where "direction = 'in'" --since "last week" --  <- missing '30219876554'
+P02  XX     6.9s  idli list mail --where "subject LIKE '%Kiran%' AND direction = 'in'" --on Saturday --search lunch ; idli list mail --where "subject LIKE '%Kiran%' AND  <- missing 'Zunjarrao'
+P03  OK     7.7s  idli list files --count --where "owner = 'asha@vanyajeevi.org'" ; idli list files --count --where "owner = 'asha@vanyajeevi.org'" --search audit ; idl
+P04  XX     4.2s  idli list sheets --where "name = 'irrigation_grant_impact_2026.xlsx / Endline_Survey_2026'" --fields "Household_ID, Head_Name"  <- missing 'Varmora'; missing 'Ambadkar'
+P05  XX     1.9s  idli list files --search "moneylender" --in "My Drive/Field reports"  <- missing 'HH-014'
+P06  OK     4.2s  idli summarise file --search 'Field report' --in 'My Drive/Field reports' --on 'Nov 2026'
+P07  XX     4.9s  idli list sheets --where "name = 'Volunteer roster'" --fields "Name, Phone"  <- missing '7038815264'
+P08  XX     8.8s  idli list files --search 'tiger census planning meeting'  <- missing 'Ghodmare'
+P09  XX    14.2s  idli list files --search ' health problem "' --where " kind = pdf" continue : true, commands: unrecognized arguments: health problem 2026-12-11  <- missing 'HH-005'

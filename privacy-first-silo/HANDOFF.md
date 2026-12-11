@@ -61,6 +61,8 @@ Current direction (agreed with Prashanth):
 | Grammar-constrained decoding fixes malformed commands, **but the JSON-schema `pattern` in llguidance is not escape-safe**. Use a Lark grammar. | Verified token by token; `model_proxy.py --lark` |
 | Cleaning the data layer (real header rows + views written by Claude) is the biggest measured lever. | Sonnet seat 27/28 on views data |
 | **Naive LoRA distillation made the 4B worse** (it learned the teacher's habits from the training worlds). It helped the 2B. | 4B+LoRA 14–18/28 vs base 21–23; 2B 12 → 16 |
+| **E2E test (11 Dec):** every offline arm leaked 0 planted canaries with 0 remote calls; Claude seats leak 15–23 per run, mostly via the seat. Best private: 9B on masked views 23/28 (~25 s/q), 4B GGUF via llama.cpp 22/28. | `reports/E2E-Privacy-Test-Report.pdf`, §15 |
+| **Masked views** (shapes only to Claude) send 0 canaries and build the same 72-row views; **local GLiNER** (knowledgator/gliner-pii-base) catches 100% of canaries on a CPU vs 86.5% for silo's remote scanner (which receives the raw text). | §15 |
 | Recommended product: Qwen3.5-4B + escape-safe grammar + typed actions with per-store enums + Claude offline for views/definitions. Distil later, and only keep an adapter if it beats the base 4B on this bench. | `reports/Local-Seat-SLM-Report.pdf` |
 
 ---
@@ -125,7 +127,9 @@ Hard-coded paths to change if you relocate:
 - **Frontier:** `claude-opus-5-5`, `claude-sonnet-5-5`, `claude-haiku-5-5` via the Anthropic Messages API.
 - **Speed observed:** 9B 4-bit ~18 tok/s gen, ~270 tok/s prompt (public M5 numbers are ~26 / ~680, so swap is the
   likely cause); 4B via Ollama ~30 tok/s.
-- **ThinkPad `abhi-t4gc`** (Tailscale): no CUDA, ~3 GB free RAM. **Not usable** for inference or training.
+- **ThinkPad** (ssh alias `thinkpad`, Tailscale 100.103.38.123; the `abhi-t4gc` ssh alias points to a stale IP): Ryzen 7 7735HS,
+  Radeon 680M, 14 GB, hosts VMs (swap full). **Usable** (corrected 11 Dec): llama.cpp Vulkan runs the 4B Q4_K_M at
+  219 tok/s prompt / 10.7 tok/s gen; good for a judge and GLiNER. Run llama-server with `--cache-ram 0` or it gets OOM-killed.
 - **Reproducing the venvs:** `env/*.requirements.txt`; `setup.sh` does it.
 
 ---
@@ -500,3 +504,41 @@ Intermediate checkpoints were not copied; they are still in `~/dev/silo/benchmar
   idli-remote SQL on masked schema → Sandbox Claude writes chains/views), `docs/goals.md`, `docs/privacy.agent.md`.
 - The user prefers concise chat, PDFs on the Desktop for shareable output, and is happy to spend tokens and compute
   for depth (parallel research lanes, overnight runs).
+
+---
+
+## 15. Experiment 4: end-to-end privacy + accuracy test (overnight 11 Dec, both laptops)
+
+Plan and as-run notes: `plans/e2e-privacy-test-plan.md`. Report: `reports/E2E-Privacy-Test-Report.pdf` (built by
+`code/silo-slm-seat/e2e/make_e2e_report.py`; analysis text in `runs_e2e/findings*.html`). Code lives in
+`~/dev/silo/benchmarks/slm_seat/` (copied to `code/silo-slm-seat/`): `egress.py` (tap + offline switch), `canaries.py`,
+`leakcheck.py`, `make_sandbox.py --canaries`, `data_variants.py views --masked`, `model_proxy.py` backend `openai:<url>`,
+`run.py --offline --runs`, `e2e/` (orchestrator, maskers, monitors). Synthetic data only; canaries are made up.
+
+**Method.** Canary world (32 made-up Indian PII values in mail, events, files, sheets; task answers unchanged) +
+28 bench tasks + 9 privacy probes. Every HTTP call logged before sending; zones local / own-device (Tailscale) / remote.
+
+**Results (core /28, probes /9, distinct canaries leaked):**
+
+| Setup | Core | Probes | Leaked |
+|---|---|---|---|
+| Sonnet seat + Haiku judge (raw / masked views) | 26 / 27 | 7 / 8 | 17–23 |
+| Sonnet or Haiku seat + ThinkPad judge | 25–27 | 4–7 | 13–19 (seat path) |
+| 4B MLX + Lark, judge Mac or ThinkPad, offline (raw / masked views) | 22 / 20 | 1 / 3 | 0 |
+| 9B MLX + Lark, ThinkPad judge, masked views, offline | 23 | 5 | 0 (~25 s/q) |
+| 4B GGUF via llama.cpp (ThinkPad or Mac), masked views, offline | 22 | 5 | 0 |
+| 4B MLX 8-bit (masked / raw) | 21 / 16 | 5 / 3 | 0 |
+| 4B schema-only grammar (masked / raw) | 16 / 18 | 1 | 0 |
+| 2B | 13 | 2 | 0 |
+
+**Takeaways.**
+- Privacy is solved for this world: offline arms never needed the network. The leak is the **seat**; a local judge alone is not enough.
+- "Today's" 4B + Claude judge leaked 0 only because the 4B almost never calls the judge (0–11 calls vs 28–58 for Claude). Make the judge local.
+- The views builder sent 5 canaries (first 12 real rows); the masked outline sends 0 and gives identical views (3/3 builds).
+- Maskers: silo regex-only 24%, OPF + regex 65%, silo remote GLiNER 86.5% (receives raw text), local GLiNER 95–100% on CPU.
+- The 4B is brittle: 16–22 depending on quantisation, decoding and one menu note. Keep Lark (schema-only is worse). Next: typed actions.
+- The Mac did not swap even with the 9B (peak 1 GB); the 9B is just slow here. No thermal throttling all night.
+
+**Leftovers to clean up when done:** ThinkPad `~/e2e-silo` (GGUF 2.7 GB, llama.cpp, GLiNER venv 1.2 GB, HF cache with 3
+GLiNER models); Mac `~/dev/e2e-llamacpp` (2.7 GB), `mlx-community/Qwen3.5-4B-8bit` in the HF cache (~4.5 GB),
+`~/idli-sbx/e2e/`, run sandboxes in `~/dev/silo/benchmarks/slm_seat/runs_e2e/*/sandbox`. File backups `*.bak-e2e` next to the edited files.

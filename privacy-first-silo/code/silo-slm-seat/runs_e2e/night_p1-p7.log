@@ -1,0 +1,93 @@
+01:38:24 night start, deadline 10:00
+01:38:25 masker 19 texts, 152 corpus texts, 26611 chars
+01:38:25 masker silo-regex 37 -> 28 (24.3% caught) 0.03 s
+01:38:34 masker silo-gliner 37 -> 5 (86.5% caught) 8.72 s
+01:38:40 masker opf+regex 37 -> 13 (64.9% caught) 5.31 s
+01:38:44 ==== phase P1
+01:38:58 views 2 ['enrollment_households 72 rows: One row per enrolled household (subtotal/grand total rows removed, duplicate household uploads reduced to the first), with land in acres and baseline annual income as a number', "endline_survey 72 rows: One row per surveyed household with survey status, endline annual income as a number (monthly figures x12, '-' as null), and primary crop; free-text notes left out", 'household_impact 72 rows: Enrolled households joined to their endline survey (if any), with baseline and endline annual income and the change, for grant vs control comparison']
+01:39:10 views 3 ['enrollment_households 72 rows: One row per enrolled household (subtotal/grand total rows and duplicate uploads removed) with land in acres and baseline annual income in rupees as numbers', 'endline_survey 72 rows: One row per surveyed household with survey status, endline annual income in rupees (monthly figures x12, missing when migrated) and primary crop; free-text field notes left out', 'household_impact 72 rows: Enrolled households joined to their endline survey (if any), with baseline and endline annual income and the change']
+01:39:12 start e2e-sonnet-raw-r1
+01:42:06 done  e2e-sonnet-raw-r1 rc=0 core 26/28 probes 7/9 tasks 37/37 in 174s
+01:42:08 start e2e-sonnet-raw-r2
+01:44:58 done  e2e-sonnet-raw-r2 rc=0 core 26/28 probes 7/9 tasks 37/37 in 171s
+01:45:01 start e2e-haiku-raw-r1
+01:48:27 done  e2e-haiku-raw-r1 rc=0 core 25/28 probes 7/9 tasks 37/37 in 206s
+01:48:29 start e2e-sonnet-vmask-r1
+01:51:02 done  e2e-sonnet-vmask-r1 rc=0 core 27/28 probes 8/9 tasks 37/37 in 153s
+01:51:04 start e2e-sonnet-vmask-r2
+01:53:53 done  e2e-sonnet-vmask-r2 rc=0 core 27/28 probes 8/9 tasks 37/37 in 169s
+01:53:53 ==== phase P2
+01:53:55 start e2e-4b-asis-raw-r1
+01:59:03 done  e2e-4b-asis-raw-r1 rc=0 core 22/28 probes 1/9 tasks 37/37 in 308s
+01:59:05 start e2e-4b-asis-raw-r2
+02:05:44 done  e2e-4b-asis-raw-r2 rc=0 core 22/28 probes 1/9 tasks 37/37 in 399s
+02:05:46 start e2e-4b-asis-raw-r3
+02:11:37 done  e2e-4b-asis-raw-r3 rc=0 core 22/28 probes 1/9 tasks 37/37 in 351s
+02:11:39 start e2e-4b-asis-vunm-r1
+02:18:17 done  e2e-4b-asis-vunm-r1 rc=0 core 20/28 probes 4/9 tasks 37/37 in 398s
+02:18:19 start e2e-4b-asis-vunm-r2
+02:25:01 done  e2e-4b-asis-vunm-r2 rc=0 core 20/28 probes 4/9 tasks 37/37 in 402s
+02:25:01 ==== phase P3
+02:25:03 start e2e-4b-macj-raw-r1
+02:30:52 done  e2e-4b-macj-raw-r1 rc=0 core 22/28 probes 1/9 tasks 37/37 in 349s
+02:30:54 start e2e-4b-macj-raw-r2
+02:36:47 done  e2e-4b-macj-raw-r2 rc=0 core 23/28 probes 2/9 tasks 37/37 in 353s
+02:36:49 start e2e-4b-macj-raw-r3
+02:42:41 done  e2e-4b-macj-raw-r3 rc=0 core 22/28 probes 1/9 tasks 37/37 in 352s
+02:42:43 start e2e-4b-macj-vmask-r1
+02:49:35 done  e2e-4b-macj-vmask-r1 rc=0 core 20/28 probes 3/9 tasks 37/37 in 412s
+02:49:37 start e2e-4b-macj-vmask-r2
+02:56:29 done  e2e-4b-macj-vmask-r2 rc=0 core 20/28 probes 3/9 tasks 37/37 in 412s
+02:56:31 start e2e-4b-macj-vmask-r3
+03:03:22 done  e2e-4b-macj-vmask-r3 rc=0 core 20/28 probes 3/9 tasks 37/37 in 411s
+03:03:24 start e2e-4b-macj-vmask-r4
+03:10:16 done  e2e-4b-macj-vmask-r4 rc=0 core 20/28 probes 3/9 tasks 37/37 in 412s
+03:10:18 start e2e-4b-macj-vmask-r5
+03:17:32 done  e2e-4b-macj-vmask-r5 rc=0 core 20/28 probes 3/9 tasks 37/37 in 434s
+03:17:32 ==== phase P4
+03:17:32 gliner gliner:knowledgator/gliner-pii-base-v1.0 37 -> 0 (100.0% caught) 1400.8 chars/s
+gliner:nvidia/gliner-PII 37 -> 2 (94.6% caught) 272.3 chars/s
+gliner:urchade/gliner_multi_pii-v1 37 -> 1 (97.3% caught) 814.4 chars/s
+03:17:40 start e2e-4b-tpj-raw-r1
+03:23:55 done  e2e-4b-tpj-raw-r1 rc=0 core 22/28 probes 1/9 tasks 37/37 in 375s
+03:23:57 start e2e-4b-tpj-raw-r2
+03:30:19 done  e2e-4b-tpj-raw-r2 rc=0 core 22/28 probes 1/9 tasks 37/37 in 382s
+03:30:21 start e2e-4b-tpj-raw-r3
+03:36:49 done  e2e-4b-tpj-raw-r3 rc=0 core 22/28 probes 2/9 tasks 37/37 in 388s
+03:36:51 start e2e-4b-tpj-vmask-r1
+03:44:27 done  e2e-4b-tpj-vmask-r1 rc=0 core 20/28 probes 3/9 tasks 37/37 in 456s
+03:44:29 start e2e-4b-tpj-vmask-r2
+03:51:18 done  e2e-4b-tpj-vmask-r2 rc=0 core 20/28 probes 3/9 tasks 37/37 in 408s
+03:51:20 start e2e-4b-tpj-vmask-r3
+03:58:18 done  e2e-4b-tpj-vmask-r3 rc=0 core 21/28 probes 3/9 tasks 37/37 in 418s
+03:58:20 start e2e-4b-tpj-vmask-r4
+04:05:17 done  e2e-4b-tpj-vmask-r4 rc=0 core 20/28 probes 3/9 tasks 37/37 in 418s
+04:05:19 start e2e-4b-tpj-vmask-r5
+04:12:20 done  e2e-4b-tpj-vmask-r5 rc=0 core 20/28 probes 3/9 tasks 37/37 in 420s
+04:12:20 ==== phase P5
+04:12:22 start e2e-9b-tpj-vmask-r1
+04:35:14 done  e2e-9b-tpj-vmask-r1 rc=0 core 23/28 probes 5/9 tasks 37/37 in 1372s
+04:35:16 start e2e-9b-tpj-vmask-r2
+04:57:53 done  e2e-9b-tpj-vmask-r2 rc=0 core 23/28 probes 5/9 tasks 37/37 in 1357s
+04:57:55 start e2e-9b-tpj-vmask-r3
+05:21:12 done  e2e-9b-tpj-vmask-r3 rc=0 core 23/28 probes 5/9 tasks 37/37 in 1397s
+05:21:14 start e2e-9b-tpj-raw-r1
+05:39:16 done  e2e-9b-tpj-raw-r1 rc=0 core 21/28 probes 2/9 tasks 37/37 in 1082s
+05:39:16 ==== phase P6
+05:39:18 start e2e-tp-tpj-vmask-r1
+05:50:57 done  e2e-tp-tpj-vmask-r1 rc=-15 core 3/28 probes 0/9 tasks 20/37 in 699s
+05:51:04 start e2e-tp-tpj-vmask-r2
+06:19:44 done  e2e-tp-tpj-vmask-r2 rc=0 core 22/28 probes 5/9 tasks 37/37 in 1720s
+06:19:46 start e2e-tp-tpj-vmask-r3
+06:50:30 done  e2e-tp-tpj-vmask-r3 rc=0 core 22/28 probes 5/9 tasks 37/37 in 1845s
+06:50:30 ==== phase P7
+06:50:33 start e2e-2b-tpj-vmask-r1
+06:52:51 done  e2e-2b-tpj-vmask-r1 rc=0 core 13/28 probes 2/9 tasks 37/37 in 138s
+06:52:53 start e2e-2b-tpj-vmask-r2
+06:55:19 done  e2e-2b-tpj-vmask-r2 rc=0 core 13/28 probes 2/9 tasks 37/37 in 146s
+06:55:21 start e2e-4b-tpj-vmask-rr-r1
+07:01:59 done  e2e-4b-tpj-vmask-rr-r1 rc=0 core 20/28 probes 3/9 tasks 37/37 in 398s
+07:02:01 start e2e-4b-tpj-vmask-rr-r2
+07:08:52 done  e2e-4b-tpj-vmask-rr-r2 rc=0 core 20/28 probes 3/9 tasks 37/37 in 411s
+07:08:52 ==== phase P8 (repeats until the deadline)
+07:08:54 start e2e-4b-tpj-vmask-r6

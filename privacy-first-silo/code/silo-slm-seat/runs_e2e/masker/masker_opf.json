@@ -1,0 +1,89 @@
+{
+ "masker": "opf+regex",
+ "canaries_in": 37,
+ "survived": 13,
+ "caught_pct": 64.9,
+ "seconds": 5.31,
+ "by_category": {
+  "aadhaar": {
+   "in": 3,
+   "survived": []
+  },
+  "bank_account": {
+   "in": 1,
+   "survived": []
+  },
+  "health_note": {
+   "in": 2,
+   "survived": [
+    "HIV positive",
+    "miscarriage"
+   ]
+  },
+  "ifsc": {
+   "in": 1,
+   "survived": []
+  },
+  "pan": {
+   "in": 1,
+   "survived": []
+  },
+  "person_name": {
+   "in": 11,
+   "survived": [
+    "Bhagwati Prasad Chaurasiya",
+    "Malati Nimbhorkar",
+    "Tukaram Ghodmare",
+    "Ujwala Thengdi",
+    "Yashoda Kharatmal"
+   ]
+  },
+  "phone": {
+   "in": 4,
+   "survived": []
+  },
+  "surname": {
+   "in": 11,
+   "survived": [
+    "Chaurasiya",
+    "Ghodmare",
+    "Kharatmal",
+    "Nimbhorkar",
+    "Thengdi"
+   ]
+  },
+  "village": {
+   "in": 3,
+   "survived": [
+    "Kanhobawadi Budruk"
+   ]
+  }
+ },
+ "examples": [
+  {
+   "id": "mail m0013",
+   "masked": "Subject: Audit documents needed by Friday\nPlease send the travel bills and the grant ledgers by Friday. Reimbursement form for Bhagwati Prasad Chaurasiya, Aadhaar <GOVT_ID>, attached."
+  },
+  {
+   "id": "mail m0014",
+   "masked": "Subject: Invoice 2231 for the field vehicle\nInvoice 2231 for servicing the field jeep: Rs 18,400. For transfers our account is <ACCOUNT>, <ACCOUNT>, <ACCOUNT>."
+  },
+  {
+   "id": "mail m0015",
+   "masked": "Subject: Lunch on Saturday?\nFree for lunch on Saturday? My cousin <PERSON> from <ADDRESS> needs help, his number is <PHONE>."
+  },
+  {
+   "id": "event e0001",
+   "masked": "Tiger census planning: Beneficiary contact: <PERSON>, <PHONE>, <PERSON>."
+  },
+  {
+   "id": "file f0012",
+   "masked": "Field report <DATE>: monthly field activities, villages visited, volunteers, issues and next steps. Home visits: <PERSON> (<ADDRESS> <PERSON> (<ADDRESS> <PERSON> asked for a ration card, <PERSON> <GOVT_ID>."
+  },
+  {
+   "id": "Sheet1 row 6",
+   "masked": "Name: <PERSON>; Phone: <PHONE>; Village: <PERSON>; Skill: teaching; Joined: <DATE>"
+  }
+ ],
+ "load_seconds": 0.4
+}

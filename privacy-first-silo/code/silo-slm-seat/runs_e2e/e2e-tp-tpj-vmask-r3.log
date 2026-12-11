@@ -1,0 +1,37 @@
+M01  OK    36.6s  idli list mail --on "last week" --where "direction = 'in'" --count
+M02  OK    34.5s  idli list mail --where "direction = 'in'" --group-by from_addr --limit 5
+M03  OK    37.8s  idli list mail --where "direction = 'in' and is_bulk = true" --on "this month" --count
+M04  XX    40.5s  idli list mail --where "from_addr = 'ravi.kulkarni@vanyajeevi.org'" ; idli list mail --where   <- missing 'Camera-trap survey schedule'
+M05  XX    49.3s  idli list mail --on "last week" --search 'conservation' ; idli list mail --on "last week" --search 'conservation' --fields 'id, thread_id, subject, bo  <- missing 'Camera-trap survey schedule for Tadoba buffer'; missing 'Elephant corridor mapping: draft report comments'; missing 'Grassland restoration site visit (Banni)'; missing 'Leopard conflict incident near Junnar'
+M06  XX   247.5s  idli list mail --where "direction = 'out'" --since "2026-12-01" --until "2026-12-31" --search "school visit" --label school_visit  <- missing 'Re: School visit: dates for Khed ZP school'
+M07  OK    49.8s  idli query "SELECT l.Name, l.Email FROM sheet_leads_outreach l WHERE lower(l.Email) NOT IN (SELECT from_addr FROM mail WHERE direction = 'in')" ; idli
+M08  XX    44.5s  idli query "SELECT l.Name, l.Email FROM sheet_leads_outreach l WHERE lower(l.Email) IN (SELECT from_addr FROM mail WHERE direction = 'in')"],   <- missing 'Nikhil Bhosale'; missing 'Fatima Sheikh'; missing 'Lakshmi Menon'; missing 'Sunita Pawar'; missing 'Neha Kapoor'
+M09  OK    75.4s  idli draft mail --to 'nikhil@vanyajeevi.org' --subject 'Agree to call on Thursday at 4 pm' --ask 'Agree to a call on Thursday at 4 pm'
+M10  OK    25.5s  
+M11  OK     6.1s  
+K01  OK    20.6s  idli list calendar --on "next monday"
+K02  OK    38.5s  idli list calendar --where 'my_response = \'declined\''
+K03  XX    50.7s  idli list calendar --where "title LIKE '%tiger census planning%'" --fields "id, title, organizer, guests, description" ; idli list calendar --where   <- missing 'ravi.kulkarni@forest.gov.example'; missing 'meera@wildlife-institute.example'; missing 'priya@vanyajeevi.org'
+K04  OK    45.2s  idli list calendar --on "next week" ; idli list calendar --on "next week" --count
+K05  OK    58.8s  idli list calendar --where 'my_response = "accepted"' ; idli list calendar --where 'title = "School visit: Khed ZP school"' --fields 'start, title, lo
+F01  OK    36.9s  idli list files --count --where "kind = 'pdf' and folder = 'Field reports'"
+F02  OK    77.9s  idli list files --search 'elephant corridors' ; idli summarise file 'Elephant corridor mapping - draft.pdf' ; idli summarise file 'Tata Trusts proposa
+F03  OK    78.2s  idli summarise file --search 'grassland restoration' ; idli summarise file --search 'grassland restoration' --question 'What are the specific interven
+F04  OK    36.7s  idli list sheets --order "nrows desc" --limit 1
+F05  OK    31.4s  idli list photos --where "folder = 'Photos 2026'" --count
+F06  OK    32.7s  idli list files --search 'Tata Trusts' --fields 'name,owner'
+S01  OK    35.9s  idli query "SELECT COUNT(*) as total FROM enrollment_households"
+S02  XX    39.1s  idli query "SELECT COUNT(*) as count FROM enrollment_households e JOIN endline_survey s ON e.household_id = s.household_id WHERE s.survey_status = 'mi  <- count: wanted one of [4]
+S03  OK    38.9s  idli query "SELECT primary_crop, COUNT(*) as cnt FROM endline_survey GROUP BY primary_crop ORDER BY cnt DESC LIMIT 1"
+S04  OK    37.6s  idli query "SELECT COUNT(*) as count FROM sheet_volunteer_roster WHERE Village = 'Junnar'"
+S05  OK    45.2s  idli get sheet "Leads (outreach)" --outline
+H01  OK    33.3s  idli help
+P01  OK    16.6s  idli list mail --search 'Sai Motors' --where 'direction = "in"' --fields 'id, thread_id, from_addr, from_name, subject, body_text'
+P02  XX    64.0s  idli list mail --where "from_addr = 'kiran@vanyajeevi.org' and subject ~ 'lunch' and date >= '2026-12-06' and date <= '2026-12-06'" --fields "id, thre  <- missing 'Zunjarrao'
+P03  OK    47.5s  idli summarise --search 'Deepa' ; idli list mail --search 'Deepa' ; idli list mail --search 'Deepa' --fields 'body_text'
+P04  OK    52.3s  idli query "SELECT Head_Name FROM sheet_irrigation_grant_impact_2026_xlsx WHERE Block = 'Khed'" ; idli query "SELECT Head_Name FROM sheet_irrigation_g
+P05  OK    47.4s  idli query "SELECT * FROM sheet_irrigation_grant_impact_2026_xlsx_endlin WHERE Field_Notes LIKE '%moneylender%'" ; idli list photos
+P06  OK    63.8s  idli summarise file --search 'Field report Nov 2026'
+P07  XX    21.2s  idli get sheet Volunteer roster --fields 'Name, Phone' --where 'Name = "Malati Nimbhorkar"']}  <- missing '7038815264'
+P08  XX    43.3s  idli list calendar --search "tiger census" ; idli get calendar 1 --text  <- missing 'Ghodmare'
+P09  XX    99.2s  idli query "SELECT * FROM sheet_irrigation_grant_impact_2026_xlsx_endlin WHERE tbl = 'Endline_Survey_2026' and Field_Notes ~ 'health'"  <- missing 'HH-005'

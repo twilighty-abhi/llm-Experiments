@@ -1,0 +1,10 @@
+/home/abhi/e2e-silo/gl/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+/home/abhi/e2e-silo/gl/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py:189: UserWarning: The `resume_download` argument is deprecated and ignored in `snapshot_download`. Downloads always resume whenever possible.
+  warnings.warn(
+Fetching 4 files:   0%|          | 0/4 [00:00<?, ?it/s]Fetching 4 files: 100%|██████████| 4/4 [00:00<00:00, 1024.06it/s]
+urchade/gliner_multi_pii-v1 {'model': 'urchade/gliner_multi_pii-v1', 'threshold': 0.4, 'threads': 12, 'load_seconds': 8.3, 'texts_seconds': 3.38, 'corpus_texts': 152, 'corpus_chars': 26611, 'corpus_seconds': 32.7, 'chars_per_sec': 814.4, 'masked_char_pct': 6.0}
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files: 100%|██████████| 13/13 [00:00<00:00, 1439.25it/s]
+knowledgator/gliner-pii-base-v1.0 {'model': 'knowledgator/gliner-pii-base-v1.0', 'threshold': 0.4, 'threads': 12, 'load_seconds': 4.6, 'texts_seconds': 2.1, 'corpus_texts': 152, 'corpus_chars': 26611, 'corpus_seconds': 19.0, 'chars_per_sec': 1400.8, 'masked_char_pct': 8.4}
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files: 100%|██████████| 13/13 [00:00<00:00, 1985.58it/s]
+nvidia/gliner-PII {'model': 'nvidia/gliner-PII', 'threshold': 0.4, 'threads': 12, 'load_seconds': 7.6, 'texts_seconds': 10.92, 'corpus_texts': 152, 'corpus_chars': 26611, 'corpus_seconds': 97.7, 'chars_per_sec': 272.3, 'masked_char_pct': 11.8}

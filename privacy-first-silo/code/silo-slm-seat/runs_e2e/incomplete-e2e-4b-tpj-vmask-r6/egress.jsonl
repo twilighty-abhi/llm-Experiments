@@ -1,0 +1,9 @@
+{"t": 1796953134.553, "arm": "e2e-4b-tpj-vmask-r6", "proc": "idli", "url": "http://127.0.0.1:8291/v1/models", "host": "127.0.0.1", "zone": "local", "bytes": 0, "blocked": false, "body": ""}
+{"t": 1796953135.57, "arm": "e2e-4b-tpj-vmask-r6", "proc": "idli", "url": "http://127.0.0.1:8291/v1/models", "host": "127.0.0.1", "zone": "local", "bytes": 0, "blocked": false, "body": ""}
+{"t": 1796953136.581, "arm": "e2e-4b-tpj-vmask-r6", "proc": "idli", "url": "http://127.0.0.1:8291/v1/models", "host": "127.0.0.1", "zone": "local", "bytes": 0, "blocked": false, "body": ""}
+{"t": 1796953137.591, "arm": "e2e-4b-tpj-vmask-r6", "proc": "idli", "url": "http://127.0.0.1:8291/v1/models", "host": "127.0.0.1", "zone": "local", "bytes": 0, "blocked": false, "body": ""}
+{"t": 1796953137.599, "arm": "e2e-4b-tpj-vmask-r6", "proc": "idli", "url": "http://127.0.0.1:8292/v1/models", "host": "127.0.0.1", "zone": "local", "bytes": 0, "blocked": false, "body": ""}
+{"t": 1796953138.61, "arm": "e2e-4b-tpj-vmask-r6", "proc": "idli", "url": "http://127.0.0.1:8292/v1/models", "host": "127.0.0.1", "zone": "local", "bytes": 0, "blocked": false, "body": ""}
+{"t": 1796953138.717, "arm": "e2e-4b-tpj-vmask-r6", "proc": "idli", "url": "http://127.0.0.1:8291/v1/chat/completions", "host": "127.0.0.1", "zone": "local", "bytes": 12564, "blocked": false, "body": ""}
+{"t": 1796953140.939, "arm": "e2e-4b-tpj-vmask-r6", "proc": "idli", "url": "http://127.0.0.1:8291/v1/chat/completions", "host": "127.0.0.1", "zone": "local", "bytes": 12486, "blocked": false, "body": ""}
+{"t": 1796953140.962, "arm": "e2e-4b-tpj-vmask-r6", "proc": "idli", "url": "http://127.0.0.1:8291/v1/chat/completions", "host": "127.0.0.1", "zone": "local", "bytes": 12589, "blocked": false, "body": ""}

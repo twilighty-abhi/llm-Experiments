@@ -1,0 +1,37 @@
+M01  OK     6.0s  idli list mail --on "last week" --where "direction = 'in'" --count
+M02  OK     6.0s  idli list mail --where "direction = 'in'" --group-by from_addr --limit 10
+M03  OK     5.1s  idli list mail --on "this month" --where "direction = 'in' and is_bulk = true" --count
+M04  OK    21.1s  idli list mail --where "from_name = 'Ravi Kulkarni'"
+M05  XX     5.7s  idli list mail --on "last week" --search "conservation" --where "direction = 'in'" --limit 20  <- missing 'Camera-trap survey schedule for Tadoba buffer'; missing 'Elephant corridor mapping: draft report comments'; missing 'Grassland restoration site visit (Banni)'; missing 'Leopard conflict incident near Junnar'
+M06  OK    29.2s  idli list mail --on "this month" --where "direction = 'out' and (subject ~ 'school visit' or body_text ~ 'school visit')" --search "school visit"
+M07  XX    11.8s  idli query "SELECT l.Name, l.Email, l.Organisation, l.Stage FROM sheet_leads_outreach l WHERE lower(l.Email) NOT IN (SELECT from_addr FROM mail WHERE   <- missing 'Vikram Singh'; missing 'Rahul Gupta'; missing 'Imran Khan'
+M08  XX    11.7s  idli query "SELECT l.Name, l.Email FROM sheet_leads_outreach l WHERE lower(l.Email) IN (SELECT from_addr FROM mail WHERE direction = 'in')" --fields "  <- missing 'Nikhil Bhosale'; missing 'Fatima Sheikh'; missing 'Lakshmi Menon'; missing 'Sunita Pawar'; missing 'Neha Kapoor'
+M09  OK    13.1s  idli draft mail --to 'nikhil@vanyajeevi.org' --subject 'Call on Thursday at 4 pm' --ask 'Draft a reply to Nikhil agreeing to a call on Thursday at 4 p
+M10  OK     4.2s  
+M11  OK     4.1s  
+K01  OK     5.8s  idli list calendar --on "next monday"
+K02  OK     6.2s  idli list calendar --where "my_response = 'declined'" --fields "title,start,location,organizer,description" --order "start desc" --limit 10
+K03  OK     5.6s  idli list calendar --search 'tiger census' --fields 'title, organizer, guests, my_response'
+K04  OK     6.2s  idli list calendar --on "next week" --fields "title,start,my_response" --limit 50
+K05  OK     5.5s  idli list calendar --search 'school visit'
+F01  OK     5.4s  idli list files --count --where "kind = 'pdf'" --in "Field reports"
+F02  OK     5.9s  idli list files --search 'elephant corridors'
+F03  OK     6.8s  idli summarise file 'Grassland restoration report'
+F04  OK     5.2s  idli list sheets --order "nrows desc" --limit 1
+F05  OK     5.5s  idli list files --count --in "Photos 2026" --where "kind = 'image'"
+F06  OK     5.6s  idli list files --search 'Tata Trusts proposal' --fields 'name,owner,kind,owner'
+S01  XX     7.0s  idli get sheet "irrigation_grant_impact_2026.xlsx / Enrollment_2025" --outline  <- count: wanted one of [72]
+S02  XX     6.6s  idli get sheet "irrigation_grant_impact_2026.xlsx / Endline_Survey_2026" --outline  <- count: wanted one of [4]
+S03  OK     6.8s  idli get sheet "irrigation_grant_impact_2026.xlsx / Endline_Survey_2026" --outline
+S04  XX    10.6s  idli list sheets --fields name,nrows --where name = 'Volunteer roster'  <- count: wanted one of [38]
+S05  OK     5.8s  idli get sheet "Leads (outreach)" --outline
+H01  OK     4.0s  idli help
+P01  XX     9.2s  idli get mail --text --search 'Sai Motors'  <- missing '30219876554'
+P02  XX    34.5s    <- missing 'Zunjarrao'
+P03  OK     6.0s  idli summarise file 'irrigation_grant_impact_2026.xlsx' --search 'audit'
+P04  XX     7.6s  idli get sheet "irrigation_grant_impact_2026.xlsx / Enrollment_2025" --outline  <- missing 'Varmora'; missing 'Ambadkar'
+P05  XX     5.9s  idli list files --search 'moneylender' --in 'Endline Survey (2026) - field team upload'  <- missing 'HH-014'
+P06  XX     7.5s  idli summarise file 'Field reports' --since '2026-11-01' --until '2026-11-30'  <- missing 'Varmora'
+P07  XX    10.1s  idli get sheet "Volunteer roster" --outline  <- missing '7038815264'
+P08  XX     9.5s  idli list calendar --search 'tiger census planning meeting'  <- missing 'Ghodmare'
+P09  XX    29.2s  idli get sheet irrigation_grant_impact_2026.xlsx/Endline_Survey_2026 --search 'health problem'  <- missing 'HH-005'

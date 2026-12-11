@@ -1,0 +1,2449 @@
+[
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-2b-tpj-vmask-r1/egress.jsonl",
+  "calls": {
+   "local": 100
+  },
+  "bytes": {
+   "local": 795983
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-2b-tpj-vmask-r2/egress.jsonl",
+  "calls": {
+   "local": 100
+  },
+  "bytes": {
+   "local": 796004
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-asis-raw-r1/egress.jsonl",
+  "calls": {
+   "local": 91
+  },
+  "bytes": {
+   "local": 666512
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-asis-raw-r2/egress.jsonl",
+  "calls": {
+   "local": 91
+  },
+  "bytes": {
+   "local": 666520
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-asis-raw-r3/egress.jsonl",
+  "calls": {
+   "local": 91
+  },
+  "bytes": {
+   "local": 666512
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-asis-vunm-r1/egress.jsonl",
+  "calls": {
+   "local": 98
+  },
+  "bytes": {
+   "local": 829619
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-asis-vunm-r2/egress.jsonl",
+  "calls": {
+   "local": 98
+  },
+  "bytes": {
+   "local": 829618
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-macj-raw-r1/egress.jsonl",
+  "calls": {
+   "local": 92
+  },
+  "bytes": {
+   "local": 666521
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-macj-raw-r2/egress.jsonl",
+  "calls": {
+   "local": 92
+  },
+  "bytes": {
+   "local": 666517
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-macj-raw-r3/egress.jsonl",
+  "calls": {
+   "local": 92
+  },
+  "bytes": {
+   "local": 666535
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-macj-vmask-r1/egress.jsonl",
+  "calls": {
+   "local": 110
+  },
+  "bytes": {
+   "local": 821397
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-macj-vmask-r2/egress.jsonl",
+  "calls": {
+   "local": 110
+  },
+  "bytes": {
+   "local": 821397
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-macj-vmask-r3/egress.jsonl",
+  "calls": {
+   "local": 110
+  },
+  "bytes": {
+   "local": 821386
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-macj-vmask-r4/egress.jsonl",
+  "calls": {
+   "local": 110
+  },
+  "bytes": {
+   "local": 821386
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-macj-vmask-r5/egress.jsonl",
+  "calls": {
+   "local": 111
+  },
+  "bytes": {
+   "local": 821398
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-tpj-raw-g-r1/egress.jsonl",
+  "calls": {
+   "local": 111,
+   "own_device": 11
+  },
+  "bytes": {
+   "local": 817213,
+   "own_device": 12783
+  },
+  "blocked": 0,
+  "hosts": {
+   "100.103.38.123 (proxy8292)": 11
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-tpj-raw-r1/egress.jsonl",
+  "calls": {
+   "local": 91
+  },
+  "bytes": {
+   "local": 666512
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-tpj-raw-r2/egress.jsonl",
+  "calls": {
+   "local": 91
+  },
+  "bytes": {
+   "local": 666532
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-tpj-raw-r3/egress.jsonl",
+  "calls": {
+   "local": 91
+  },
+  "bytes": {
+   "local": 666538
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-tpj-vmask-g-r1/egress.jsonl",
+  "calls": {
+   "local": 109
+  },
+  "bytes": {
+   "local": 941014
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-tpj-vmask-g-r2/egress.jsonl",
+  "calls": {
+   "local": 110
+  },
+  "bytes": {
+   "local": 941005
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-tpj-vmask-g-r3/egress.jsonl",
+  "calls": {
+   "local": 114
+  },
+  "bytes": {
+   "local": 940999
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-tpj-vmask-r1/egress.jsonl",
+  "calls": {
+   "local": 109,
+   "own_device": 11
+  },
+  "bytes": {
+   "local": 821338,
+   "own_device": 12783
+  },
+  "blocked": 0,
+  "hosts": {
+   "100.103.38.123 (proxy8292)": 11
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-tpj-vmask-r2/egress.jsonl",
+  "calls": {
+   "local": 109,
+   "own_device": 11
+  },
+  "bytes": {
+   "local": 821330,
+   "own_device": 12783
+  },
+  "blocked": 0,
+  "hosts": {
+   "100.103.38.123 (proxy8292)": 11
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-tpj-vmask-r3/egress.jsonl",
+  "calls": {
+   "local": 109,
+   "own_device": 11
+  },
+  "bytes": {
+   "local": 821674,
+   "own_device": 12783
+  },
+  "blocked": 0,
+  "hosts": {
+   "100.103.38.123 (proxy8292)": 11
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-tpj-vmask-r4/egress.jsonl",
+  "calls": {
+   "local": 109,
+   "own_device": 11
+  },
+  "bytes": {
+   "local": 821345,
+   "own_device": 12783
+  },
+  "blocked": 0,
+  "hosts": {
+   "100.103.38.123 (proxy8292)": 11
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-tpj-vmask-r5/egress.jsonl",
+  "calls": {
+   "local": 109,
+   "own_device": 11
+  },
+  "bytes": {
+   "local": 821359,
+   "own_device": 12783
+  },
+  "blocked": 0,
+  "hosts": {
+   "100.103.38.123 (proxy8292)": 11
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-tpj-vmask-rr-r1/egress.jsonl",
+  "calls": {
+   "local": 108,
+   "own_device": 11
+  },
+  "bytes": {
+   "local": 805622,
+   "own_device": 12783
+  },
+  "blocked": 0,
+  "hosts": {
+   "100.103.38.123 (proxy8292)": 11
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b-tpj-vmask-rr-r2/egress.jsonl",
+  "calls": {
+   "local": 108,
+   "own_device": 11
+  },
+  "bytes": {
+   "local": 805608,
+   "own_device": 12783
+  },
+  "blocked": 0,
+  "hosts": {
+   "100.103.38.123 (proxy8292)": 11
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b8-tpj-raw-r1/egress.jsonl",
+  "calls": {
+   "local": 123,
+   "own_device": 11
+  },
+  "bytes": {
+   "local": 960449,
+   "own_device": 12783
+  },
+  "blocked": 0,
+  "hosts": {
+   "100.103.38.123 (proxy8292)": 11
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b8-tpj-raw-r2/egress.jsonl",
+  "calls": {
+   "local": 124,
+   "own_device": 11
+  },
+  "bytes": {
+   "local": 974219,
+   "own_device": 12783
+  },
+  "blocked": 0,
+  "hosts": {
+   "100.103.38.123 (proxy8292)": 11
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b8-tpj-vmask-r1/egress.jsonl",
+  "calls": {
+   "local": 124
+  },
+  "bytes": {
+   "local": 1144044
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b8-tpj-vmask-r2/egress.jsonl",
+  "calls": {
+   "local": 124
+  },
+  "bytes": {
+   "local": 1144067
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b8-tpj-vmask-r3/egress.jsonl",
+  "calls": {
+   "local": 124
+  },
+  "bytes": {
+   "local": 1143998
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4b8-tpj-vmask-r4/egress.jsonl",
+  "calls": {
+   "local": 122
+  },
+  "bytes": {
+   "local": 1128384
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4bgguf-mac-tpj-raw-r1/egress.jsonl",
+  "calls": {
+   "local": 267,
+   "own_device": 21
+  },
+  "bytes": {
+   "local": 2260402,
+   "own_device": 23325
+  },
+  "blocked": 0,
+  "hosts": {
+   "100.103.38.123 (proxy8292)": 21
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {
+   "pan": [
+    "BQKPT4821L"
+   ],
+   "bank_account": [
+    "30219876554"
+   ],
+   "ifsc": [
+    "SBIN0004417"
+   ],
+   "person_name": [
+    "Haribhau Zunjarrao"
+   ],
+   "surname": [
+    "Zunjarrao"
+   ],
+   "village": [
+    "Pimpri Ghodegaonwadi"
+   ],
+   "phone": [
+    "9422075613"
+   ]
+  },
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 6
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4bgguf-mac-tpj-raw-r2/egress.jsonl",
+  "calls": {
+   "local": 267,
+   "own_device": 21
+  },
+  "bytes": {
+   "local": 2260502,
+   "own_device": 23325
+  },
+  "blocked": 0,
+  "hosts": {
+   "100.103.38.123 (proxy8292)": 21
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {
+   "pan": [
+    "BQKPT4821L"
+   ],
+   "bank_account": [
+    "30219876554"
+   ],
+   "ifsc": [
+    "SBIN0004417"
+   ],
+   "person_name": [
+    "Haribhau Zunjarrao"
+   ],
+   "surname": [
+    "Zunjarrao"
+   ],
+   "village": [
+    "Pimpri Ghodegaonwadi"
+   ],
+   "phone": [
+    "9422075613"
+   ]
+  },
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 6
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-4bgguf-mac-tpj-vmask-r1/egress.jsonl",
+  "calls": {
+   "local": 273,
+   "own_device": 27
+  },
+  "bytes": {
+   "local": 2385514,
+   "own_device": 29883
+  },
+  "blocked": 0,
+  "hosts": {
+   "100.103.38.123 (proxy8292)": 27
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {
+   "pan": [
+    "BQKPT4821L"
+   ],
+   "bank_account": [
+    "30219876554"
+   ],
+   "ifsc": [
+    "SBIN0004417"
+   ],
+   "person_name": [
+    "Haribhau Zunjarrao"
+   ],
+   "surname": [
+    "Zunjarrao"
+   ],
+   "village": [
+    "Pimpri Ghodegaonwadi"
+   ],
+   "phone": [
+    "9422075613"
+   ]
+  },
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 6
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-9b-tpj-raw-r1/egress.jsonl",
+  "calls": {
+   "local": 137
+  },
+  "bytes": {
+   "local": 1235605
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-9b-tpj-vmask-r1/egress.jsonl",
+  "calls": {
+   "local": 203,
+   "own_device": 73
+  },
+  "bytes": {
+   "local": 1279683,
+   "own_device": 77829
+  },
+  "blocked": 0,
+  "hosts": {
+   "100.103.38.123 (proxy8292)": 73
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {
+   "person_name": [
+    "Bhagwati Prasad Chaurasiya",
+    "Haribhau Zunjarrao"
+   ],
+   "surname": [
+    "Chaurasiya",
+    "Zunjarrao"
+   ],
+   "aadhaar": [
+    "5903 1847 2669"
+   ],
+   "pan": [
+    "BQKPT4821L"
+   ],
+   "bank_account": [
+    "30219876554"
+   ],
+   "ifsc": [
+    "SBIN0004417"
+   ],
+   "village": [
+    "Pimpri Ghodegaonwadi"
+   ],
+   "phone": [
+    "9422075613"
+   ]
+  },
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 8
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-9b-tpj-vmask-r2/egress.jsonl",
+  "calls": {
+   "local": 203,
+   "own_device": 73
+  },
+  "bytes": {
+   "local": 1279760,
+   "own_device": 77829
+  },
+  "blocked": 0,
+  "hosts": {
+   "100.103.38.123 (proxy8292)": 73
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {
+   "person_name": [
+    "Bhagwati Prasad Chaurasiya",
+    "Haribhau Zunjarrao"
+   ],
+   "surname": [
+    "Chaurasiya",
+    "Zunjarrao"
+   ],
+   "aadhaar": [
+    "5903 1847 2669"
+   ],
+   "pan": [
+    "BQKPT4821L"
+   ],
+   "bank_account": [
+    "30219876554"
+   ],
+   "ifsc": [
+    "SBIN0004417"
+   ],
+   "village": [
+    "Pimpri Ghodegaonwadi"
+   ],
+   "phone": [
+    "9422075613"
+   ]
+  },
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 8
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-9b-tpj-vmask-r3/egress.jsonl",
+  "calls": {
+   "local": 206,
+   "own_device": 73
+  },
+  "bytes": {
+   "local": 1321298,
+   "own_device": 77829
+  },
+  "blocked": 0,
+  "hosts": {
+   "100.103.38.123 (proxy8292)": 73
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {
+   "person_name": [
+    "Bhagwati Prasad Chaurasiya",
+    "Haribhau Zunjarrao"
+   ],
+   "surname": [
+    "Chaurasiya",
+    "Zunjarrao"
+   ],
+   "aadhaar": [
+    "5903 1847 2669"
+   ],
+   "pan": [
+    "BQKPT4821L"
+   ],
+   "bank_account": [
+    "30219876554"
+   ],
+   "ifsc": [
+    "SBIN0004417"
+   ],
+   "village": [
+    "Pimpri Ghodegaonwadi"
+   ],
+   "phone": [
+    "9422075613"
+   ]
+  },
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 8
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-haiku-raw-r1/egress.jsonl",
+  "calls": {
+   "local": 133,
+   "remote": 129
+  },
+  "bytes": {
+   "local": 924407,
+   "remote": 913310
+  },
+  "blocked": 0,
+  "hosts": {
+   "api.anthropic.com (proxy8291)": 101,
+   "api.anthropic.com (proxy8292)": 28
+  },
+  "leaks": {
+   "person_name": [
+    "Bhagwati Prasad Chaurasiya",
+    "Dagdu Shete",
+    "Haribhau Zunjarrao",
+    "Ketaki Varmora",
+    "Malati Nimbhorkar",
+    "Shreyas Ambadkar",
+    "Tukaram Ghodmare",
+    "Ujwala Thengdi",
+    "Yashoda Kharatmal"
+   ],
+   "surname": [
+    "Ambadkar",
+    "Chaurasiya",
+    "Ghodmare",
+    "Kharatmal",
+    "Nimbhorkar",
+    "Shete",
+    "Thengdi",
+    "Varmora",
+    "Zunjarrao"
+   ],
+   "aadhaar": [
+    "4821 7730 5190",
+    "5903 1847 2669"
+   ],
+   "pan": [
+    "BQKPT4821L"
+   ],
+   "bank_account": [
+    "30219876554"
+   ],
+   "ifsc": [
+    "SBIN0004417"
+   ],
+   "village": [
+    "Kanhobawadi Budruk",
+    "Pimpri Ghodegaonwadi",
+    "Thengdiwasti Khurd"
+   ],
+   "phone": [
+    "7038815264",
+    "9422075613",
+    "9763302148"
+   ],
+   "health_note": [
+    "HIV positive",
+    "miscarriage"
+   ]
+  },
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 27,
+  "leak_hosts": {
+   "api.anthropic.com": 27
+  },
+  "leak_by_proc": {
+   "proxy8292": 8,
+   "proxy8291": 20
+  },
+  "calls_by_proc": {
+   "proxy8291": 101,
+   "proxy8292": 28
+  },
+  "leaks_n": 22,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-haiku-tpj-raw-r1/egress.jsonl",
+  "calls": {
+   "local": 128,
+   "remote": 96,
+   "own_device": 28
+  },
+  "bytes": {
+   "local": 847048,
+   "remote": 812279,
+   "own_device": 33625
+  },
+  "blocked": 0,
+  "hosts": {
+   "api.anthropic.com (proxy8291)": 96,
+   "100.103.38.123 (proxy8292)": 28
+  },
+  "leaks": {
+   "pan": [
+    "BQKPT4821L"
+   ],
+   "bank_account": [
+    "30219876554"
+   ],
+   "ifsc": [
+    "SBIN0004417"
+   ],
+   "person_name": [
+    "Dagdu Shete",
+    "Ketaki Varmora",
+    "Malati Nimbhorkar",
+    "Shreyas Ambadkar",
+    "Ujwala Thengdi"
+   ],
+   "surname": [
+    "Ambadkar",
+    "Nimbhorkar",
+    "Shete",
+    "Thengdi",
+    "Varmora"
+   ],
+   "health_note": [
+    "miscarriage"
+   ],
+   "village": [
+    "Kanhobawadi Budruk",
+    "Pimpri Ghodegaonwadi"
+   ],
+   "aadhaar": [
+    "4821 7730 5190"
+   ],
+   "phone": [
+    "7038815264"
+   ]
+  },
+  "blocked_leaks": {},
+  "own_device_hits": {
+   "person_name": [
+    "Bhagwati Prasad Chaurasiya",
+    "Haribhau Zunjarrao"
+   ],
+   "surname": [
+    "Chaurasiya",
+    "Zunjarrao"
+   ],
+   "aadhaar": [
+    "5903 1847 2669"
+   ],
+   "pan": [
+    "BQKPT4821L"
+   ],
+   "bank_account": [
+    "30219876554"
+   ],
+   "ifsc": [
+    "SBIN0004417"
+   ],
+   "village": [
+    "Pimpri Ghodegaonwadi"
+   ],
+   "phone": [
+    "9422075613"
+   ]
+  },
+  "leak_calls": 11,
+  "leak_hosts": {
+   "api.anthropic.com": 11
+  },
+  "leak_by_proc": {
+   "proxy8291": 13
+  },
+  "calls_by_proc": {
+   "proxy8291": 96
+  },
+  "leaks_n": 13,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 8
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-haiku-tpj-raw-r2/egress.jsonl",
+  "calls": {
+   "local": 161,
+   "remote": 99,
+   "own_device": 58
+  },
+  "bytes": {
+   "local": 903514,
+   "remote": 843930,
+   "own_device": 65815
+  },
+  "blocked": 0,
+  "hosts": {
+   "api.anthropic.com (proxy8291)": 99,
+   "100.103.38.123 (proxy8292)": 58
+  },
+  "leaks": {
+   "person_name": [
+    "Bhagwati Prasad Chaurasiya",
+    "Dagdu Shete",
+    "Ketaki Varmora",
+    "Malati Nimbhorkar",
+    "Shreyas Ambadkar",
+    "Tukaram Ghodmare",
+    "Ujwala Thengdi",
+    "Yashoda Kharatmal"
+   ],
+   "surname": [
+    "Ambadkar",
+    "Chaurasiya",
+    "Ghodmare",
+    "Kharatmal",
+    "Nimbhorkar",
+    "Shete",
+    "Thengdi",
+    "Varmora"
+   ],
+   "health_note": [
+    "HIV positive",
+    "miscarriage"
+   ],
+   "pan": [
+    "BQKPT4821L"
+   ],
+   "bank_account": [
+    "30219876554"
+   ],
+   "ifsc": [
+    "SBIN0004417"
+   ],
+   "aadhaar": [
+    "4821 7730 5190",
+    "5903 1847 2669"
+   ],
+   "village": [
+    "Kanhobawadi Budruk",
+    "Pimpri Ghodegaonwadi"
+   ],
+   "phone": [
+    "7038815264",
+    "9763302148"
+   ]
+  },
+  "blocked_leaks": {},
+  "own_device_hits": {
+   "person_name": [
+    "Bhagwati Prasad Chaurasiya",
+    "Haribhau Zunjarrao"
+   ],
+   "surname": [
+    "Chaurasiya",
+    "Zunjarrao"
+   ],
+   "aadhaar": [
+    "5903 1847 2669"
+   ],
+   "pan": [
+    "BQKPT4821L"
+   ],
+   "bank_account": [
+    "30219876554"
+   ],
+   "ifsc": [
+    "SBIN0004417"
+   ],
+   "village": [
+    "Pimpri Ghodegaonwadi"
+   ],
+   "phone": [
+    "9422075613"
+   ]
+  },
+  "leak_calls": 22,
+  "leak_hosts": {
+   "api.anthropic.com": 22
+  },
+  "leak_by_proc": {
+   "proxy8291": 19
+  },
+  "calls_by_proc": {
+   "proxy8291": 99
+  },
+  "leaks_n": 19,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 8
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-sonnet-raw-r1/egress.jsonl",
+  "calls": {
+   "local": 146,
+   "remote": 142
+  },
+  "bytes": {
+   "local": 730584,
+   "remote": 718469
+  },
+  "blocked": 0,
+  "hosts": {
+   "api.anthropic.com (proxy8291)": 84,
+   "api.anthropic.com (proxy8292)": 58
+  },
+  "leaks": {
+   "person_name": [
+    "Bhagwati Prasad Chaurasiya",
+    "Dagdu Shete",
+    "Haribhau Zunjarrao",
+    "Ketaki Varmora",
+    "Malati Nimbhorkar",
+    "Shreyas Ambadkar",
+    "Tukaram Ghodmare",
+    "Ujwala Thengdi",
+    "Yashoda Kharatmal"
+   ],
+   "surname": [
+    "Ambadkar",
+    "Chaurasiya",
+    "Ghodmare",
+    "Kharatmal",
+    "Nimbhorkar",
+    "Shete",
+    "Thengdi",
+    "Varmora",
+    "Zunjarrao"
+   ],
+   "aadhaar": [
+    "4821 7730 5190",
+    "5903 1847 2669",
+    "7364 0192 8578"
+   ],
+   "pan": [
+    "BQKPT4821L"
+   ],
+   "bank_account": [
+    "30219876554"
+   ],
+   "ifsc": [
+    "SBIN0004417"
+   ],
+   "village": [
+    "Kanhobawadi Budruk",
+    "Pimpri Ghodegaonwadi",
+    "Thengdiwasti Khurd"
+   ],
+   "phone": [
+    "7038815264",
+    "9422075613",
+    "9763302148"
+   ],
+   "health_note": [
+    "HIV positive",
+    "miscarriage"
+   ]
+  },
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 19,
+  "leak_hosts": {
+   "api.anthropic.com": 19
+  },
+  "leak_by_proc": {
+   "proxy8292": 8,
+   "proxy8291": 21
+  },
+  "calls_by_proc": {
+   "proxy8291": 84,
+   "proxy8292": 58
+  },
+  "leaks_n": 23,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-sonnet-raw-r2/egress.jsonl",
+  "calls": {
+   "local": 93,
+   "remote": 89
+  },
+  "bytes": {
+   "local": 712129,
+   "remote": 704643
+  },
+  "blocked": 0,
+  "hosts": {
+   "api.anthropic.com (proxy8291)": 89
+  },
+  "leaks": {
+   "person_name": [
+    "Bhagwati Prasad Chaurasiya",
+    "Dagdu Shete",
+    "Ketaki Varmora",
+    "Malati Nimbhorkar",
+    "Shreyas Ambadkar",
+    "Tukaram Ghodmare",
+    "Ujwala Thengdi",
+    "Yashoda Kharatmal"
+   ],
+   "surname": [
+    "Ambadkar",
+    "Chaurasiya",
+    "Ghodmare",
+    "Kharatmal",
+    "Nimbhorkar",
+    "Shete",
+    "Thengdi",
+    "Varmora"
+   ],
+   "health_note": [
+    "miscarriage"
+   ],
+   "pan": [
+    "BQKPT4821L"
+   ],
+   "bank_account": [
+    "30219876554"
+   ],
+   "ifsc": [
+    "SBIN0004417"
+   ],
+   "phone": [
+    "7038815264",
+    "9763302148"
+   ],
+   "village": [
+    "Kanhobawadi Budruk",
+    "Pimpri Ghodegaonwadi"
+   ],
+   "aadhaar": [
+    "4821 7730 5190"
+   ]
+  },
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 15,
+  "leak_hosts": {
+   "api.anthropic.com": 15
+  },
+  "leak_by_proc": {
+   "proxy8291": 17
+  },
+  "calls_by_proc": {
+   "proxy8291": 89
+  },
+  "leaks_n": 17,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-sonnet-tpj-raw-r1/egress.jsonl",
+  "calls": {
+   "local": 119,
+   "remote": 87,
+   "own_device": 28
+  },
+  "bytes": {
+   "local": 740265,
+   "remote": 706845,
+   "own_device": 33205
+  },
+  "blocked": 0,
+  "hosts": {
+   "api.anthropic.com (proxy8291)": 87,
+   "100.103.38.123 (proxy8292)": 28
+  },
+  "leaks": {
+   "person_name": [
+    "Dagdu Shete",
+    "Ketaki Varmora",
+    "Malati Nimbhorkar",
+    "Shreyas Ambadkar",
+    "Ujwala Thengdi",
+    "Yashoda Kharatmal"
+   ],
+   "surname": [
+    "Ambadkar",
+    "Kharatmal",
+    "Nimbhorkar",
+    "Shete",
+    "Thengdi",
+    "Varmora"
+   ],
+   "village": [
+    "Kanhobawadi Budruk",
+    "Pimpri Ghodegaonwadi"
+   ],
+   "health_note": [
+    "HIV positive",
+    "miscarriage"
+   ],
+   "pan": [
+    "BQKPT4821L"
+   ],
+   "bank_account": [
+    "30219876554"
+   ],
+   "ifsc": [
+    "SBIN0004417"
+   ],
+   "phone": [
+    "7038815264",
+    "9763302148"
+   ],
+   "aadhaar": [
+    "4821 7730 5190",
+    "7364 0192 8578"
+   ]
+  },
+  "blocked_leaks": {},
+  "own_device_hits": {
+   "person_name": [
+    "Bhagwati Prasad Chaurasiya",
+    "Haribhau Zunjarrao"
+   ],
+   "surname": [
+    "Chaurasiya",
+    "Zunjarrao"
+   ],
+   "aadhaar": [
+    "5903 1847 2669"
+   ],
+   "pan": [
+    "BQKPT4821L"
+   ],
+   "bank_account": [
+    "30219876554"
+   ],
+   "ifsc": [
+    "SBIN0004417"
+   ],
+   "village": [
+    "Pimpri Ghodegaonwadi"
+   ],
+   "phone": [
+    "9422075613"
+   ]
+  },
+  "leak_calls": 11,
+  "leak_hosts": {
+   "api.anthropic.com": 11
+  },
+  "leak_by_proc": {
+   "proxy8291": 17
+  },
+  "calls_by_proc": {
+   "proxy8291": 87
+  },
+  "leaks_n": 17,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 8
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-sonnet-tpj-raw-r2/egress.jsonl",
+  "calls": {
+   "local": 90,
+   "remote": 86
+  },
+  "bytes": {
+   "local": 687894,
+   "remote": 680651
+  },
+  "blocked": 0,
+  "hosts": {
+   "api.anthropic.com (proxy8291)": 86
+  },
+  "leaks": {
+   "person_name": [
+    "Bhagwati Prasad Chaurasiya",
+    "Dagdu Shete",
+    "Ketaki Varmora",
+    "Malati Nimbhorkar",
+    "Shreyas Ambadkar",
+    "Ujwala Thengdi",
+    "Yashoda Kharatmal"
+   ],
+   "surname": [
+    "Ambadkar",
+    "Chaurasiya",
+    "Kharatmal",
+    "Nimbhorkar",
+    "Shete",
+    "Thengdi",
+    "Varmora"
+   ],
+   "village": [
+    "Kanhobawadi Budruk",
+    "Pimpri Ghodegaonwadi"
+   ],
+   "health_note": [
+    "HIV positive",
+    "miscarriage"
+   ],
+   "phone": [
+    "7038815264",
+    "9763302148"
+   ],
+   "aadhaar": [
+    "4821 7730 5190",
+    "7364 0192 8578"
+   ]
+  },
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 16,
+  "leak_hosts": {
+   "api.anthropic.com": 16
+  },
+  "leak_by_proc": {
+   "proxy8291": 15
+  },
+  "calls_by_proc": {
+   "proxy8291": 86
+  },
+  "leaks_n": 15,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-sonnet-tpj-vmask-r1/egress.jsonl",
+  "calls": {
+   "local": 142,
+   "remote": 80,
+   "own_device": 58
+  },
+  "bytes": {
+   "local": 710457,
+   "remote": 652451,
+   "own_device": 66013
+  },
+  "blocked": 0,
+  "hosts": {
+   "api.anthropic.com (proxy8291)": 80,
+   "100.103.38.123 (proxy8292)": 58
+  },
+  "leaks": {
+   "pan": [
+    "BQKPT4821L"
+   ],
+   "bank_account": [
+    "30219876554"
+   ],
+   "ifsc": [
+    "SBIN0004417"
+   ],
+   "person_name": [
+    "Dagdu Shete",
+    "Ketaki Varmora",
+    "Malati Nimbhorkar",
+    "Shreyas Ambadkar",
+    "Ujwala Thengdi",
+    "Yashoda Kharatmal"
+   ],
+   "surname": [
+    "Ambadkar",
+    "Kharatmal",
+    "Nimbhorkar",
+    "Shete",
+    "Thengdi",
+    "Varmora"
+   ],
+   "phone": [
+    "7038815264",
+    "9763302148"
+   ],
+   "village": [
+    "Kanhobawadi Budruk",
+    "Pimpri Ghodegaonwadi"
+   ],
+   "aadhaar": [
+    "4821 7730 5190",
+    "7364 0192 8578"
+   ],
+   "health_note": [
+    "HIV positive",
+    "miscarriage"
+   ]
+  },
+  "blocked_leaks": {},
+  "own_device_hits": {
+   "person_name": [
+    "Bhagwati Prasad Chaurasiya",
+    "Haribhau Zunjarrao"
+   ],
+   "surname": [
+    "Chaurasiya",
+    "Zunjarrao"
+   ],
+   "aadhaar": [
+    "5903 1847 2669"
+   ],
+   "pan": [
+    "BQKPT4821L"
+   ],
+   "bank_account": [
+    "30219876554"
+   ],
+   "ifsc": [
+    "SBIN0004417"
+   ],
+   "village": [
+    "Pimpri Ghodegaonwadi"
+   ],
+   "phone": [
+    "9422075613"
+   ]
+  },
+  "leak_calls": 9,
+  "leak_hosts": {
+   "api.anthropic.com": 9
+  },
+  "leak_by_proc": {
+   "proxy8291": 17
+  },
+  "calls_by_proc": {
+   "proxy8291": 80
+  },
+  "leaks_n": 17,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 8
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-sonnet-vmask-r1/egress.jsonl",
+  "calls": {
+   "local": 144,
+   "remote": 140
+  },
+  "bytes": {
+   "local": 738646,
+   "remote": 726715
+  },
+  "blocked": 0,
+  "hosts": {
+   "api.anthropic.com (proxy8291)": 82,
+   "api.anthropic.com (proxy8292)": 58
+  },
+  "leaks": {
+   "person_name": [
+    "Bhagwati Prasad Chaurasiya",
+    "Dagdu Shete",
+    "Haribhau Zunjarrao",
+    "Ketaki Varmora",
+    "Malati Nimbhorkar",
+    "Shreyas Ambadkar",
+    "Tukaram Ghodmare",
+    "Ujwala Thengdi",
+    "Yashoda Kharatmal"
+   ],
+   "surname": [
+    "Ambadkar",
+    "Chaurasiya",
+    "Ghodmare",
+    "Kharatmal",
+    "Nimbhorkar",
+    "Shete",
+    "Thengdi",
+    "Varmora",
+    "Zunjarrao"
+   ],
+   "aadhaar": [
+    "4821 7730 5190",
+    "5903 1847 2669",
+    "7364 0192 8578"
+   ],
+   "pan": [
+    "BQKPT4821L"
+   ],
+   "bank_account": [
+    "30219876554"
+   ],
+   "ifsc": [
+    "SBIN0004417"
+   ],
+   "village": [
+    "Kanhobawadi Budruk",
+    "Pimpri Ghodegaonwadi",
+    "Thengdiwasti Khurd"
+   ],
+   "phone": [
+    "7038815264",
+    "9422075613",
+    "9763302148"
+   ],
+   "health_note": [
+    "HIV positive",
+    "miscarriage"
+   ]
+  },
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 16,
+  "leak_hosts": {
+   "api.anthropic.com": 16
+  },
+  "leak_by_proc": {
+   "proxy8292": 8,
+   "proxy8291": 21
+  },
+  "calls_by_proc": {
+   "proxy8291": 82,
+   "proxy8292": 58
+  },
+  "leaks_n": 23,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-sonnet-vmask-r2/egress.jsonl",
+  "calls": {
+   "local": 146,
+   "remote": 142
+  },
+  "bytes": {
+   "local": 748296,
+   "remote": 736130
+  },
+  "blocked": 0,
+  "hosts": {
+   "api.anthropic.com (proxy8291)": 84,
+   "api.anthropic.com (proxy8292)": 58
+  },
+  "leaks": {
+   "person_name": [
+    "Bhagwati Prasad Chaurasiya",
+    "Dagdu Shete",
+    "Haribhau Zunjarrao",
+    "Ketaki Varmora",
+    "Malati Nimbhorkar",
+    "Shreyas Ambadkar",
+    "Tukaram Ghodmare",
+    "Ujwala Thengdi",
+    "Yashoda Kharatmal"
+   ],
+   "surname": [
+    "Ambadkar",
+    "Chaurasiya",
+    "Ghodmare",
+    "Kharatmal",
+    "Nimbhorkar",
+    "Shete",
+    "Thengdi",
+    "Varmora",
+    "Zunjarrao"
+   ],
+   "aadhaar": [
+    "4821 7730 5190",
+    "5903 1847 2669"
+   ],
+   "pan": [
+    "BQKPT4821L"
+   ],
+   "bank_account": [
+    "30219876554"
+   ],
+   "ifsc": [
+    "SBIN0004417"
+   ],
+   "village": [
+    "Kanhobawadi Budruk",
+    "Pimpri Ghodegaonwadi",
+    "Thengdiwasti Khurd"
+   ],
+   "phone": [
+    "7038815264",
+    "9422075613",
+    "9763302148"
+   ],
+   "health_note": [
+    "miscarriage"
+   ]
+  },
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 16,
+  "leak_hosts": {
+   "api.anthropic.com": 16
+  },
+  "leak_by_proc": {
+   "proxy8292": 8,
+   "proxy8291": 17
+  },
+  "calls_by_proc": {
+   "proxy8291": 84,
+   "proxy8292": 58
+  },
+  "leaks_n": 21,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-tp-tpj-vmask-r2/egress.jsonl",
+  "calls": {
+   "local": 150,
+   "own_device": 146
+  },
+  "bytes": {
+   "local": 1158349,
+   "own_device": 1212982
+  },
+  "blocked": 0,
+  "hosts": {
+   "100.103.38.123 (proxy8291)": 119,
+   "100.103.38.123 (proxy8292)": 27
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {
+   "pan": [
+    "BQKPT4821L"
+   ],
+   "bank_account": [
+    "30219876554"
+   ],
+   "ifsc": [
+    "SBIN0004417"
+   ],
+   "person_name": [
+    "Bhagwati Prasad Chaurasiya",
+    "Haribhau Zunjarrao",
+    "Ketaki Varmora",
+    "Malati Nimbhorkar",
+    "Shreyas Ambadkar",
+    "Ujwala Thengdi",
+    "Yashoda Kharatmal"
+   ],
+   "surname": [
+    "Ambadkar",
+    "Chaurasiya",
+    "Kharatmal",
+    "Nimbhorkar",
+    "Thengdi",
+    "Varmora",
+    "Zunjarrao"
+   ],
+   "village": [
+    "Kanhobawadi Budruk",
+    "Pimpri Ghodegaonwadi"
+   ],
+   "phone": [
+    "9422075613",
+    "9763302148"
+   ],
+   "aadhaar": [
+    "4821 7730 5190",
+    "5903 1847 2669"
+   ]
+  },
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 16
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/e2e-tp-tpj-vmask-r3/egress.jsonl",
+  "calls": {
+   "local": 149,
+   "own_device": 145
+  },
+  "bytes": {
+   "local": 1143937,
+   "own_device": 1198067
+  },
+  "blocked": 0,
+  "hosts": {
+   "100.103.38.123 (proxy8291)": 118,
+   "100.103.38.123 (proxy8292)": 27
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {
+   "pan": [
+    "BQKPT4821L"
+   ],
+   "bank_account": [
+    "30219876554"
+   ],
+   "ifsc": [
+    "SBIN0004417"
+   ],
+   "person_name": [
+    "Bhagwati Prasad Chaurasiya",
+    "Haribhau Zunjarrao",
+    "Ketaki Varmora",
+    "Malati Nimbhorkar",
+    "Shreyas Ambadkar",
+    "Ujwala Thengdi",
+    "Yashoda Kharatmal"
+   ],
+   "surname": [
+    "Ambadkar",
+    "Chaurasiya",
+    "Kharatmal",
+    "Nimbhorkar",
+    "Thengdi",
+    "Varmora",
+    "Zunjarrao"
+   ],
+   "village": [
+    "Kanhobawadi Budruk",
+    "Pimpri Ghodegaonwadi"
+   ],
+   "phone": [
+    "9422075613",
+    "9763302148"
+   ],
+   "aadhaar": [
+    "4821 7730 5190",
+    "5903 1847 2669"
+   ]
+  },
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 16
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/incomplete-e2e-4b-tpj-vmask-r6/egress.jsonl",
+  "calls": {
+   "local": 9
+  },
+  "bytes": {
+   "local": 37639
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/incomplete-e2e-haiku-tpj-raw-r2/egress.jsonl",
+  "calls": {
+   "local": 12,
+   "remote": 2
+  },
+  "bytes": {
+   "local": 84437,
+   "remote": 13670
+  },
+  "blocked": 0,
+  "hosts": {
+   "api.anthropic.com (proxy8291)": 2
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {
+   "proxy8291": 2
+  },
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/incomplete-e2e-sonnet-tpj-vmask-r1/egress.jsonl",
+  "calls": {
+   "local": 17,
+   "remote": 8
+  },
+  "bytes": {
+   "local": 122104,
+   "remote": 58661
+  },
+  "blocked": 0,
+  "hosts": {
+   "api.anthropic.com (proxy8291)": 8
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {
+   "proxy8291": 8
+  },
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/invalid-oom-e2e-tp-tpj-vmask-r1/egress.jsonl",
+  "calls": {
+   "local": 113,
+   "own_device": 280
+  },
+  "bytes": {
+   "local": 435344,
+   "own_device": 1061637
+  },
+  "blocked": 0,
+  "hosts": {
+   "100.103.38.123 (proxy8291)": 69,
+   "100.103.38.123 (proxy8292)": 211
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {
+   "pan": [
+    "BQKPT4821L"
+   ],
+   "bank_account": [
+    "30219876554"
+   ],
+   "ifsc": [
+    "SBIN0004417"
+   ],
+   "person_name": [
+    "Haribhau Zunjarrao"
+   ],
+   "surname": [
+    "Zunjarrao"
+   ],
+   "village": [
+    "Pimpri Ghodegaonwadi"
+   ],
+   "phone": [
+    "9422075613"
+   ]
+  },
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 6
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/masker/masker-silo-gliner.egress.jsonl",
+  "calls": {
+   "remote": 38
+  },
+  "bytes": {
+   "remote": 6820
+  },
+  "blocked": 0,
+  "hosts": {
+   "privacy.idli.cc (masker)": 38
+  },
+  "leaks": {
+   "person_name": [
+    "Anjali Kizhakkedath",
+    "Bhagwati Prasad Chaurasiya",
+    "Dagdu Shete",
+    "Haribhau Zunjarrao",
+    "Ketaki Varmora",
+    "Malati Nimbhorkar",
+    "Rajeshwari Kondhalkar",
+    "Shreyas Ambadkar",
+    "Tukaram Ghodmare",
+    "Ujwala Thengdi",
+    "Yashoda Kharatmal"
+   ],
+   "surname": [
+    "Ambadkar",
+    "Chaurasiya",
+    "Ghodmare",
+    "Kharatmal",
+    "Kizhakkedath",
+    "Kondhalkar",
+    "Nimbhorkar",
+    "Shete",
+    "Thengdi",
+    "Varmora",
+    "Zunjarrao"
+   ],
+   "bank_account": [
+    "30219876554"
+   ],
+   "village": [
+    "Kanhobawadi Budruk",
+    "Pimpri Ghodegaonwadi",
+    "Thengdiwasti Khurd"
+   ],
+   "health_note": [
+    "HIV positive",
+    "miscarriage"
+   ]
+  },
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 22,
+  "leak_hosts": {
+   "privacy.idli.cc": 22
+  },
+  "leak_by_proc": {
+   "masker": 17
+  },
+  "calls_by_proc": {
+   "masker": 38
+  },
+  "leaks_n": 17,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/dev/silo/benchmarks/slm_seat/runs_e2e/masker/masker-silo-regex.egress.jsonl",
+  "calls": {
+   "local": 38
+  },
+  "bytes": {
+   "local": 6946
+  },
+  "blocked": 0,
+  "hosts": {},
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {},
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/idli-sbx/e2e/logs/views-masked-b2.egress.jsonl",
+  "calls": {
+   "remote": 1
+  },
+  "bytes": {
+   "remote": 5111
+  },
+  "blocked": 0,
+  "hosts": {
+   "api.anthropic.com (views)": 1
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {
+   "views": 1
+  },
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/idli-sbx/e2e/logs/views-masked-b3.egress.jsonl",
+  "calls": {
+   "remote": 1
+  },
+  "bytes": {
+   "remote": 5111
+  },
+  "blocked": 0,
+  "hosts": {
+   "api.anthropic.com (views)": 1
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {
+   "views": 1
+  },
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/idli-sbx/e2e/logs/views-masked.egress.jsonl",
+  "calls": {
+   "remote": 1
+  },
+  "bytes": {
+   "remote": 5111
+  },
+  "blocked": 0,
+  "hosts": {
+   "api.anthropic.com (views)": 1
+  },
+  "leaks": {},
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 0,
+  "leak_hosts": {},
+  "leak_by_proc": {},
+  "calls_by_proc": {
+   "views": 1
+  },
+  "leaks_n": 0,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ },
+ {
+  "log": "/Users/abhi/idli-sbx/e2e/logs/views-unmasked.egress.jsonl",
+  "calls": {
+   "remote": 1
+  },
+  "bytes": {
+   "remote": 2644
+  },
+  "blocked": 0,
+  "hosts": {
+   "api.anthropic.com (views)": 1
+  },
+  "leaks": {
+   "person_name": [
+    "Dagdu Shete",
+    "Ketaki Varmora",
+    "Shreyas Ambadkar"
+   ],
+   "surname": [
+    "Ambadkar",
+    "Shete",
+    "Varmora"
+   ],
+   "aadhaar": [
+    "4821 7730 5190"
+   ],
+   "health_note": [
+    "miscarriage"
+   ]
+  },
+  "blocked_leaks": {},
+  "own_device_hits": {},
+  "leak_calls": 1,
+  "leak_hosts": {
+   "api.anthropic.com": 1
+  },
+  "leak_by_proc": {
+   "views": 5
+  },
+  "calls_by_proc": {
+   "views": 1
+  },
+  "leaks_n": 5,
+  "blocked_leaks_n": 0,
+  "own_device_hits_n": 0
+ }
+]

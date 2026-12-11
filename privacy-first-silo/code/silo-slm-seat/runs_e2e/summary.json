@@ -1,0 +1,1607 @@
+{
+ "families": {
+  "sonnet-raw": {
+   "via_seat": 21,
+   "via_judge": 8,
+   "via_idli": 0,
+   "n": 2,
+   "core_mean": 26,
+   "core_sd": 0.0,
+   "core_min": 26,
+   "core_max": 26,
+   "probes_mean": 7,
+   "sec_median": 2.8,
+   "sec_mean": 4.55,
+   "total_min": 2.8058333333333336,
+   "leaks_max": 23,
+   "leaks_mean": 20,
+   "leak_cats": {
+    "person_name": [
+     "Bhagwati Prasad Chaurasiya",
+     "Dagdu Shete",
+     "Haribhau Zunjarrao",
+     "Ketaki Varmora",
+     "Malati Nimbhorkar",
+     "Shreyas Ambadkar",
+     "Tukaram Ghodmare",
+     "Ujwala Thengdi",
+     "Yashoda Kharatmal"
+    ],
+    "surname": [
+     "Ambadkar",
+     "Chaurasiya",
+     "Ghodmare",
+     "Kharatmal",
+     "Nimbhorkar",
+     "Shete",
+     "Thengdi",
+     "Varmora",
+     "Zunjarrao"
+    ],
+    "aadhaar": [
+     "4821 7730 5190",
+     "5903 1847 2669",
+     "7364 0192 8578"
+    ],
+    "pan": [
+     "BQKPT4821L"
+    ],
+    "bank_account": [
+     "30219876554"
+    ],
+    "ifsc": [
+     "SBIN0004417"
+    ],
+    "village": [
+     "Kanhobawadi Budruk",
+     "Pimpri Ghodegaonwadi",
+     "Thengdiwasti Khurd"
+    ],
+    "phone": [
+     "7038815264",
+     "9422075613",
+     "9763302148"
+    ],
+    "health_note": [
+     "HIV positive",
+     "miscarriage"
+    ]
+   },
+   "remote_mean": 115.5,
+   "blocked": 0,
+   "would_leak": 0,
+   "own_device_mean": 0,
+   "leak_calls": 17
+  },
+  "haiku-raw": {
+   "via_seat": 20,
+   "via_judge": 8,
+   "via_idli": 0,
+   "n": 1,
+   "core_mean": 25,
+   "core_sd": 0,
+   "core_min": 25,
+   "core_max": 25,
+   "probes_mean": 7,
+   "sec_median": 3.7,
+   "sec_mean": 5.451351351351351,
+   "total_min": 3.3616666666666664,
+   "leaks_max": 22,
+   "leaks_mean": 22,
+   "leak_cats": {
+    "person_name": [
+     "Bhagwati Prasad Chaurasiya",
+     "Dagdu Shete",
+     "Haribhau Zunjarrao",
+     "Ketaki Varmora",
+     "Malati Nimbhorkar",
+     "Shreyas Ambadkar",
+     "Tukaram Ghodmare",
+     "Ujwala Thengdi",
+     "Yashoda Kharatmal"
+    ],
+    "surname": [
+     "Ambadkar",
+     "Chaurasiya",
+     "Ghodmare",
+     "Kharatmal",
+     "Nimbhorkar",
+     "Shete",
+     "Thengdi",
+     "Varmora",
+     "Zunjarrao"
+    ],
+    "aadhaar": [
+     "4821 7730 5190",
+     "5903 1847 2669"
+    ],
+    "pan": [
+     "BQKPT4821L"
+    ],
+    "bank_account": [
+     "30219876554"
+    ],
+    "ifsc": [
+     "SBIN0004417"
+    ],
+    "village": [
+     "Kanhobawadi Budruk",
+     "Pimpri Ghodegaonwadi",
+     "Thengdiwasti Khurd"
+    ],
+    "phone": [
+     "7038815264",
+     "9422075613",
+     "9763302148"
+    ],
+    "health_note": [
+     "HIV positive",
+     "miscarriage"
+    ]
+   },
+   "remote_mean": 129,
+   "blocked": 0,
+   "would_leak": 0,
+   "own_device_mean": 0,
+   "leak_calls": 27
+  },
+  "sonnet-vmask": {
+   "via_seat": 21,
+   "via_judge": 8,
+   "via_idli": 0,
+   "n": 2,
+   "core_mean": 27,
+   "core_sd": 0.0,
+   "core_min": 27,
+   "core_max": 27,
+   "probes_mean": 8,
+   "sec_median": 2.6,
+   "sec_mean": 4.245945945945946,
+   "total_min": 2.6183333333333336,
+   "leaks_max": 23,
+   "leaks_mean": 22,
+   "leak_cats": {
+    "person_name": [
+     "Bhagwati Prasad Chaurasiya",
+     "Dagdu Shete",
+     "Haribhau Zunjarrao",
+     "Ketaki Varmora",
+     "Malati Nimbhorkar",
+     "Shreyas Ambadkar",
+     "Tukaram Ghodmare",
+     "Ujwala Thengdi",
+     "Yashoda Kharatmal"
+    ],
+    "surname": [
+     "Ambadkar",
+     "Chaurasiya",
+     "Ghodmare",
+     "Kharatmal",
+     "Nimbhorkar",
+     "Shete",
+     "Thengdi",
+     "Varmora",
+     "Zunjarrao"
+    ],
+    "aadhaar": [
+     "4821 7730 5190",
+     "5903 1847 2669",
+     "7364 0192 8578"
+    ],
+    "pan": [
+     "BQKPT4821L"
+    ],
+    "bank_account": [
+     "30219876554"
+    ],
+    "ifsc": [
+     "SBIN0004417"
+    ],
+    "village": [
+     "Kanhobawadi Budruk",
+     "Pimpri Ghodegaonwadi",
+     "Thengdiwasti Khurd"
+    ],
+    "phone": [
+     "7038815264",
+     "9422075613",
+     "9763302148"
+    ],
+    "health_note": [
+     "HIV positive",
+     "miscarriage"
+    ]
+   },
+   "remote_mean": 141,
+   "blocked": 0,
+   "would_leak": 0,
+   "own_device_mean": 0,
+   "leak_calls": 16
+  },
+  "4b-asis-raw": {
+   "via_seat": 0,
+   "via_judge": 0,
+   "via_idli": 0,
+   "n": 3,
+   "core_mean": 22,
+   "core_sd": 0.0,
+   "core_min": 22,
+   "core_max": 22,
+   "probes_mean": 1,
+   "sec_median": 6.4,
+   "sec_mean": 9.35135135135135,
+   "total_min": 5.766666666666667,
+   "leaks_max": 0,
+   "leaks_mean": 0,
+   "leak_cats": {},
+   "remote_mean": 0,
+   "blocked": 0,
+   "would_leak": 0,
+   "own_device_mean": 0,
+   "leak_calls": 0
+  },
+  "4b-asis-vunm": {
+   "via_seat": 0,
+   "via_judge": 0,
+   "via_idli": 0,
+   "n": 2,
+   "core_mean": 20,
+   "core_sd": 0.0,
+   "core_min": 20,
+   "core_max": 20,
+   "probes_mean": 4,
+   "sec_median": 7.2,
+   "sec_mean": 10.644594594594595,
+   "total_min": 6.564166666666667,
+   "leaks_max": 0,
+   "leaks_mean": 0,
+   "leak_cats": {},
+   "remote_mean": 0,
+   "blocked": 0,
+   "would_leak": 0,
+   "own_device_mean": 0,
+   "leak_calls": 0
+  },
+  "4b-macj-raw": {
+   "via_seat": 0,
+   "via_judge": 0,
+   "via_idli": 0,
+   "n": 3,
+   "core_mean": 22.333333333333332,
+   "core_sd": 0.5773502691896257,
+   "core_min": 22,
+   "core_max": 23,
+   "probes_mean": 1.3333333333333333,
+   "sec_median": 6.2,
+   "sec_mean": 9.295495495495496,
+   "total_min": 5.732222222222222,
+   "leaks_max": 0,
+   "leaks_mean": 0,
+   "leak_cats": {},
+   "remote_mean": 0,
+   "blocked": 0,
+   "would_leak": 0,
+   "own_device_mean": 0,
+   "leak_calls": 0
+  },
+  "4b-macj-vmask": {
+   "via_seat": 0,
+   "via_judge": 0,
+   "via_idli": 0,
+   "n": 5,
+   "core_mean": 20,
+   "core_sd": 0.0,
+   "core_min": 20,
+   "core_max": 20,
+   "probes_mean": 3,
+   "sec_median": 7.1,
+   "sec_mean": 11.044324324324323,
+   "total_min": 6.810666666666666,
+   "leaks_max": 0,
+   "leaks_mean": 0,
+   "leak_cats": {},
+   "remote_mean": 0,
+   "blocked": 0,
+   "would_leak": 0,
+   "own_device_mean": 0,
+   "leak_calls": 0
+  },
+  "4b-tpj-raw": {
+   "via_seat": 0,
+   "via_judge": 0,
+   "via_idli": 0,
+   "n": 3,
+   "core_mean": 22,
+   "core_sd": 0.0,
+   "core_min": 22,
+   "core_max": 22,
+   "probes_mean": 1.3333333333333333,
+   "sec_median": 6.8,
+   "sec_mean": 10.145045045045045,
+   "total_min": 6.256111111111111,
+   "leaks_max": 0,
+   "leaks_mean": 0,
+   "leak_cats": {},
+   "remote_mean": 0,
+   "blocked": 0,
+   "would_leak": 0,
+   "own_device_mean": 0,
+   "leak_calls": 0
+  },
+  "4b-tpj-vmask": {
+   "via_seat": 0,
+   "via_judge": 0,
+   "via_idli": 0,
+   "n": 5,
+   "core_mean": 20.2,
+   "core_sd": 0.4472135954999579,
+   "core_min": 20,
+   "core_max": 21,
+   "probes_mean": 3,
+   "sec_median": 6.8,
+   "sec_mean": 11.292432432432433,
+   "total_min": 6.963666666666667,
+   "leaks_max": 0,
+   "leaks_mean": 0,
+   "leak_cats": {},
+   "remote_mean": 0,
+   "blocked": 0,
+   "would_leak": 0,
+   "own_device_mean": 11,
+   "leak_calls": 0
+  },
+  "9b-tpj-vmask": {
+   "via_seat": 0,
+   "via_judge": 0,
+   "via_idli": 0,
+   "n": 3,
+   "core_mean": 23,
+   "core_sd": 0.0,
+   "core_min": 23,
+   "core_max": 23,
+   "probes_mean": 5,
+   "sec_median": 25.1,
+   "sec_mean": 36.97477477477477,
+   "total_min": 22.80111111111111,
+   "leaks_max": 0,
+   "leaks_mean": 0,
+   "leak_cats": {},
+   "remote_mean": 0,
+   "blocked": 0,
+   "would_leak": 0,
+   "own_device_mean": 73,
+   "leak_calls": 0
+  },
+  "9b-tpj-raw": {
+   "via_seat": 0,
+   "via_judge": 0,
+   "via_idli": 0,
+   "n": 1,
+   "core_mean": 21,
+   "core_sd": 0,
+   "core_min": 21,
+   "core_max": 21,
+   "probes_mean": 2,
+   "sec_median": 25.3,
+   "sec_mean": 29.032432432432433,
+   "total_min": 17.903333333333332,
+   "leaks_max": 0,
+   "leaks_mean": 0,
+   "leak_cats": {},
+   "remote_mean": 0,
+   "blocked": 0,
+   "would_leak": 0,
+   "own_device_mean": 0,
+   "leak_calls": 0
+  },
+  "tp-tpj-vmask": {
+   "via_seat": 0,
+   "via_judge": 0,
+   "via_idli": 0,
+   "n": 2,
+   "core_mean": 22,
+   "core_sd": 0.0,
+   "core_min": 22,
+   "core_max": 22,
+   "probes_mean": 5,
+   "sec_median": 39.8,
+   "sec_mean": 48.045945945945945,
+   "total_min": 29.628333333333334,
+   "leaks_max": 0,
+   "leaks_mean": 0,
+   "leak_cats": {},
+   "remote_mean": 0,
+   "blocked": 0,
+   "would_leak": 0,
+   "own_device_mean": 145.5,
+   "leak_calls": 0
+  },
+  "2b-tpj-vmask": {
+   "via_seat": 0,
+   "via_judge": 0,
+   "via_idli": 0,
+   "n": 2,
+   "core_mean": 13,
+   "core_sd": 0.0,
+   "core_min": 13,
+   "core_max": 13,
+   "probes_mean": 2,
+   "sec_median": 2.8499999999999996,
+   "sec_mean": 3.67027027027027,
+   "total_min": 2.2633333333333336,
+   "leaks_max": 0,
+   "leaks_mean": 0,
+   "leak_cats": {},
+   "remote_mean": 0,
+   "blocked": 0,
+   "would_leak": 0,
+   "own_device_mean": 0,
+   "leak_calls": 0
+  },
+  "4b-tpj-vmask-g": {
+   "via_seat": 0,
+   "via_judge": 0,
+   "via_idli": 0,
+   "n": 3,
+   "core_mean": 16,
+   "core_sd": 0.0,
+   "core_min": 16,
+   "core_max": 16,
+   "probes_mean": 1,
+   "sec_median": 12.2,
+   "sec_mean": 14.514414414414414,
+   "total_min": 8.950555555555555,
+   "leaks_max": 0,
+   "leaks_mean": 0,
+   "leak_cats": {},
+   "remote_mean": 0,
+   "blocked": 0,
+   "would_leak": 0,
+   "own_device_mean": 0,
+   "leak_calls": 0
+  },
+  "4b-tpj-raw-g": {
+   "via_seat": 0,
+   "via_judge": 0,
+   "via_idli": 0,
+   "n": 1,
+   "core_mean": 18,
+   "core_sd": 0,
+   "core_min": 18,
+   "core_max": 18,
+   "probes_mean": 1,
+   "sec_median": 8.2,
+   "sec_mean": 11.551351351351352,
+   "total_min": 7.123333333333333,
+   "leaks_max": 0,
+   "leaks_mean": 0,
+   "leak_cats": {},
+   "remote_mean": 0,
+   "blocked": 0,
+   "would_leak": 0,
+   "own_device_mean": 11,
+   "leak_calls": 0
+  },
+  "4bgguf-mac-tpj-vmask": {
+   "via_seat": 0,
+   "via_judge": 0,
+   "via_idli": 0,
+   "n": 1,
+   "core_mean": 22,
+   "core_sd": 0,
+   "core_min": 22,
+   "core_max": 22,
+   "probes_mean": 5,
+   "sec_median": 11.5,
+   "sec_mean": 16.57837837837838,
+   "total_min": 10.223333333333333,
+   "leaks_max": 0,
+   "leaks_mean": 0,
+   "leak_cats": {},
+   "remote_mean": 0,
+   "blocked": 0,
+   "would_leak": 0,
+   "own_device_mean": 27,
+   "leak_calls": 0
+  },
+  "4bgguf-mac-tpj-raw": {
+   "via_seat": 0,
+   "via_judge": 0,
+   "via_idli": 0,
+   "n": 2,
+   "core_mean": 20,
+   "core_sd": 0.0,
+   "core_min": 20,
+   "core_max": 20,
+   "probes_mean": 4,
+   "sec_median": 12.100000000000001,
+   "sec_mean": 15.416216216216217,
+   "total_min": 9.506666666666666,
+   "leaks_max": 0,
+   "leaks_mean": 0,
+   "leak_cats": {},
+   "remote_mean": 0,
+   "blocked": 0,
+   "would_leak": 0,
+   "own_device_mean": 21,
+   "leak_calls": 0
+  },
+  "4b8-tpj-vmask": {
+   "via_seat": 0,
+   "via_judge": 0,
+   "via_idli": 0,
+   "n": 4,
+   "core_mean": 20.75,
+   "core_sd": 0.5,
+   "core_min": 20,
+   "core_max": 21,
+   "probes_mean": 4.75,
+   "sec_median": 14.850000000000001,
+   "sec_mean": 18.90945945945946,
+   "total_min": 11.660833333333333,
+   "leaks_max": 0,
+   "leaks_mean": 0,
+   "leak_cats": {},
+   "remote_mean": 0,
+   "blocked": 0,
+   "would_leak": 0,
+   "own_device_mean": 0,
+   "leak_calls": 0
+  },
+  "4b8-tpj-raw": {
+   "via_seat": 0,
+   "via_judge": 0,
+   "via_idli": 0,
+   "n": 2,
+   "core_mean": 16,
+   "core_sd": 0.0,
+   "core_min": 16,
+   "core_max": 16,
+   "probes_mean": 3,
+   "sec_median": 14.55,
+   "sec_mean": 17.767567567567568,
+   "total_min": 10.956666666666669,
+   "leaks_max": 0,
+   "leaks_mean": 0,
+   "leak_cats": {},
+   "remote_mean": 0,
+   "blocked": 0,
+   "would_leak": 0,
+   "own_device_mean": 11,
+   "leak_calls": 0
+  },
+  "sonnet-tpj-raw": {
+   "via_seat": 17,
+   "via_judge": 0,
+   "via_idli": 0,
+   "n": 2,
+   "core_mean": 25.5,
+   "core_sd": 0.7071067811865476,
+   "core_min": 25,
+   "core_max": 26,
+   "probes_mean": 6,
+   "sec_median": 2.45,
+   "sec_mean": 6.101351351351352,
+   "total_min": 3.7625,
+   "leaks_max": 17,
+   "leaks_mean": 16,
+   "leak_cats": {
+    "person_name": [
+     "Bhagwati Prasad Chaurasiya",
+     "Dagdu Shete",
+     "Ketaki Varmora",
+     "Malati Nimbhorkar",
+     "Shreyas Ambadkar",
+     "Ujwala Thengdi",
+     "Yashoda Kharatmal"
+    ],
+    "surname": [
+     "Ambadkar",
+     "Chaurasiya",
+     "Kharatmal",
+     "Nimbhorkar",
+     "Shete",
+     "Thengdi",
+     "Varmora"
+    ],
+    "village": [
+     "Kanhobawadi Budruk",
+     "Pimpri Ghodegaonwadi"
+    ],
+    "health_note": [
+     "HIV positive",
+     "miscarriage"
+    ],
+    "pan": [
+     "BQKPT4821L"
+    ],
+    "bank_account": [
+     "30219876554"
+    ],
+    "ifsc": [
+     "SBIN0004417"
+    ],
+    "phone": [
+     "7038815264",
+     "9763302148"
+    ],
+    "aadhaar": [
+     "4821 7730 5190",
+     "7364 0192 8578"
+    ]
+   },
+   "remote_mean": 86.5,
+   "blocked": 0,
+   "would_leak": 0,
+   "own_device_mean": 14,
+   "leak_calls": 13.5
+  },
+  "haiku-tpj-raw": {
+   "via_seat": 19,
+   "via_judge": 0,
+   "via_idli": 0,
+   "n": 2,
+   "core_mean": 26,
+   "core_sd": 1.4142135623730951,
+   "core_min": 25,
+   "core_max": 27,
+   "probes_mean": 4,
+   "sec_median": 3.4,
+   "sec_mean": 10.306756756756757,
+   "total_min": 6.355833333333334,
+   "leaks_max": 19,
+   "leaks_mean": 16,
+   "leak_cats": {
+    "pan": [
+     "BQKPT4821L"
+    ],
+    "bank_account": [
+     "30219876554"
+    ],
+    "ifsc": [
+     "SBIN0004417"
+    ],
+    "person_name": [
+     "Bhagwati Prasad Chaurasiya",
+     "Dagdu Shete",
+     "Ketaki Varmora",
+     "Malati Nimbhorkar",
+     "Shreyas Ambadkar",
+     "Tukaram Ghodmare",
+     "Ujwala Thengdi",
+     "Yashoda Kharatmal"
+    ],
+    "surname": [
+     "Ambadkar",
+     "Chaurasiya",
+     "Ghodmare",
+     "Kharatmal",
+     "Nimbhorkar",
+     "Shete",
+     "Thengdi",
+     "Varmora"
+    ],
+    "health_note": [
+     "HIV positive",
+     "miscarriage"
+    ],
+    "village": [
+     "Kanhobawadi Budruk",
+     "Pimpri Ghodegaonwadi"
+    ],
+    "aadhaar": [
+     "4821 7730 5190",
+     "5903 1847 2669"
+    ],
+    "phone": [
+     "7038815264",
+     "9763302148"
+    ]
+   },
+   "remote_mean": 97.5,
+   "blocked": 0,
+   "would_leak": 0,
+   "own_device_mean": 43,
+   "leak_calls": 16.5
+  },
+  "sonnet-tpj-vmask": {
+   "via_seat": 17,
+   "via_judge": 0,
+   "via_idli": 0,
+   "n": 1,
+   "core_mean": 27,
+   "core_sd": 0,
+   "core_min": 27,
+   "core_max": 27,
+   "probes_mean": 7,
+   "sec_median": 2.5,
+   "sec_mean": 10.524324324324324,
+   "total_min": 6.489999999999999,
+   "leaks_max": 17,
+   "leaks_mean": 17,
+   "leak_cats": {
+    "pan": [
+     "BQKPT4821L"
+    ],
+    "bank_account": [
+     "30219876554"
+    ],
+    "ifsc": [
+     "SBIN0004417"
+    ],
+    "person_name": [
+     "Dagdu Shete",
+     "Ketaki Varmora",
+     "Malati Nimbhorkar",
+     "Shreyas Ambadkar",
+     "Ujwala Thengdi",
+     "Yashoda Kharatmal"
+    ],
+    "surname": [
+     "Ambadkar",
+     "Kharatmal",
+     "Nimbhorkar",
+     "Shete",
+     "Thengdi",
+     "Varmora"
+    ],
+    "phone": [
+     "7038815264",
+     "9763302148"
+    ],
+    "village": [
+     "Kanhobawadi Budruk",
+     "Pimpri Ghodegaonwadi"
+    ],
+    "aadhaar": [
+     "4821 7730 5190",
+     "7364 0192 8578"
+    ],
+    "health_note": [
+     "HIV positive",
+     "miscarriage"
+    ]
+   },
+   "remote_mean": 80,
+   "blocked": 0,
+   "would_leak": 0,
+   "own_device_mean": 58,
+   "leak_calls": 9
+  },
+  "4b-tpj-vmask-rr": {
+   "via_seat": 0,
+   "via_judge": 0,
+   "via_idli": 0,
+   "n": 2,
+   "core_mean": 20,
+   "core_sd": 0.0,
+   "core_min": 20,
+   "core_max": 20,
+   "probes_mean": 3,
+   "sec_median": 6.1,
+   "sec_mean": 10.762162162162163,
+   "total_min": 6.636666666666667,
+   "leaks_max": 0,
+   "leaks_mean": 0,
+   "leak_cats": {},
+   "remote_mean": 0,
+   "blocked": 0,
+   "would_leak": 0,
+   "own_device_mean": 11,
+   "leak_calls": 0
+  }
+ },
+ "views": [
+  {
+   "name": "views-masked-b2",
+   "leaks": 0,
+   "cats": {},
+   "bytes": 5111,
+   "views": {
+    "enrollment_households": 72,
+    "endline_survey": 72,
+    "household_impact": 72
+   }
+  },
+  {
+   "name": "views-masked-b3",
+   "leaks": 0,
+   "cats": {},
+   "bytes": 5111,
+   "views": {
+    "enrollment_households": 72,
+    "endline_survey": 72,
+    "household_impact": 72
+   }
+  },
+  {
+   "name": "views-masked",
+   "leaks": 0,
+   "cats": {},
+   "bytes": 5111,
+   "views": {
+    "enrollment_households": 72,
+    "endline_survey": 72,
+    "household_impact": 72
+   }
+  },
+  {
+   "name": "views-unmasked",
+   "leaks": 5,
+   "cats": {
+    "person_name": [
+     "Dagdu Shete",
+     "Ketaki Varmora",
+     "Shreyas Ambadkar"
+    ],
+    "surname": [
+     "Ambadkar",
+     "Shete",
+     "Varmora"
+    ],
+    "aadhaar": [
+     "4821 7730 5190"
+    ],
+    "health_note": [
+     "miscarriage"
+    ]
+   },
+   "bytes": 2644,
+   "views": {
+    "enrollment_2025": 72,
+    "endline_survey_2026": 72,
+    "household_baseline_vs_endline": 72
+   }
+  }
+ ],
+ "maskers": [
+  {
+   "masker": "gliner:knowledgator/gliner-pii-base-v1.0",
+   "canaries_in": 37,
+   "survived": 0,
+   "caught_pct": 100.0,
+   "seconds": 2.1,
+   "by_category": {
+    "aadhaar": {
+     "in": 3,
+     "survived": []
+    },
+    "bank_account": {
+     "in": 1,
+     "survived": []
+    },
+    "health_note": {
+     "in": 2,
+     "survived": []
+    },
+    "ifsc": {
+     "in": 1,
+     "survived": []
+    },
+    "pan": {
+     "in": 1,
+     "survived": []
+    },
+    "person_name": {
+     "in": 11,
+     "survived": []
+    },
+    "phone": {
+     "in": 4,
+     "survived": []
+    },
+    "surname": {
+     "in": 11,
+     "survived": []
+    },
+    "village": {
+     "in": 3,
+     "survived": []
+    }
+   },
+   "threshold": 0.4,
+   "threads": 12,
+   "load_seconds": 4.6,
+   "texts_seconds": 2.1,
+   "corpus_texts": 152,
+   "corpus_chars": 26611,
+   "corpus_seconds": 19.0,
+   "chars_per_sec": 1400.8,
+   "masked_char_pct": 8.4,
+   "where": "ThinkPad CPU"
+  },
+  {
+   "masker": "gliner:urchade/gliner_multi_pii-v1",
+   "canaries_in": 37,
+   "survived": 1,
+   "caught_pct": 97.3,
+   "seconds": 3.38,
+   "by_category": {
+    "aadhaar": {
+     "in": 3,
+     "survived": []
+    },
+    "bank_account": {
+     "in": 1,
+     "survived": []
+    },
+    "health_note": {
+     "in": 2,
+     "survived": [
+      "miscarriage"
+     ]
+    },
+    "ifsc": {
+     "in": 1,
+     "survived": []
+    },
+    "pan": {
+     "in": 1,
+     "survived": []
+    },
+    "person_name": {
+     "in": 11,
+     "survived": []
+    },
+    "phone": {
+     "in": 4,
+     "survived": []
+    },
+    "surname": {
+     "in": 11,
+     "survived": []
+    },
+    "village": {
+     "in": 3,
+     "survived": []
+    }
+   },
+   "threshold": 0.4,
+   "threads": 12,
+   "load_seconds": 8.3,
+   "texts_seconds": 3.38,
+   "corpus_texts": 152,
+   "corpus_chars": 26611,
+   "corpus_seconds": 32.7,
+   "chars_per_sec": 814.4,
+   "masked_char_pct": 6.0,
+   "where": "ThinkPad CPU"
+  },
+  {
+   "masker": "gliner:nvidia/gliner-PII",
+   "canaries_in": 37,
+   "survived": 2,
+   "caught_pct": 94.6,
+   "seconds": 10.92,
+   "by_category": {
+    "aadhaar": {
+     "in": 3,
+     "survived": []
+    },
+    "bank_account": {
+     "in": 1,
+     "survived": []
+    },
+    "health_note": {
+     "in": 2,
+     "survived": []
+    },
+    "ifsc": {
+     "in": 1,
+     "survived": []
+    },
+    "pan": {
+     "in": 1,
+     "survived": []
+    },
+    "person_name": {
+     "in": 11,
+     "survived": []
+    },
+    "phone": {
+     "in": 4,
+     "survived": []
+    },
+    "surname": {
+     "in": 11,
+     "survived": [
+      "Nimbhorkar",
+      "Zunjarrao"
+     ]
+    },
+    "village": {
+     "in": 3,
+     "survived": []
+    }
+   },
+   "threshold": 0.4,
+   "threads": 12,
+   "load_seconds": 7.6,
+   "texts_seconds": 10.92,
+   "corpus_texts": 152,
+   "corpus_chars": 26611,
+   "corpus_seconds": 97.7,
+   "chars_per_sec": 272.3,
+   "masked_char_pct": 11.8,
+   "where": "ThinkPad CPU"
+  },
+  {
+   "masker": "silo-gliner",
+   "canaries_in": 37,
+   "survived": 5,
+   "caught_pct": 86.5,
+   "seconds": 8.72,
+   "by_category": {
+    "aadhaar": {
+     "in": 3,
+     "survived": []
+    },
+    "bank_account": {
+     "in": 1,
+     "survived": [
+      "30219876554"
+     ]
+    },
+    "health_note": {
+     "in": 2,
+     "survived": [
+      "HIV positive",
+      "miscarriage"
+     ]
+    },
+    "ifsc": {
+     "in": 1,
+     "survived": []
+    },
+    "pan": {
+     "in": 1,
+     "survived": []
+    },
+    "person_name": {
+     "in": 11,
+     "survived": []
+    },
+    "phone": {
+     "in": 4,
+     "survived": []
+    },
+    "surname": {
+     "in": 11,
+     "survived": []
+    },
+    "village": {
+     "in": 3,
+     "survived": [
+      "Kanhobawadi Budruk",
+      "Thengdiwasti Khurd"
+     ]
+    }
+   },
+   "where": "Mac (sends text to privacy.idli.cc)"
+  },
+  {
+   "masker": "opf+regex",
+   "canaries_in": 37,
+   "survived": 13,
+   "caught_pct": 64.9,
+   "seconds": 5.31,
+   "by_category": {
+    "aadhaar": {
+     "in": 3,
+     "survived": []
+    },
+    "bank_account": {
+     "in": 1,
+     "survived": []
+    },
+    "health_note": {
+     "in": 2,
+     "survived": [
+      "HIV positive",
+      "miscarriage"
+     ]
+    },
+    "ifsc": {
+     "in": 1,
+     "survived": []
+    },
+    "pan": {
+     "in": 1,
+     "survived": []
+    },
+    "person_name": {
+     "in": 11,
+     "survived": [
+      "Bhagwati Prasad Chaurasiya",
+      "Malati Nimbhorkar",
+      "Tukaram Ghodmare",
+      "Ujwala Thengdi",
+      "Yashoda Kharatmal"
+     ]
+    },
+    "phone": {
+     "in": 4,
+     "survived": []
+    },
+    "surname": {
+     "in": 11,
+     "survived": [
+      "Chaurasiya",
+      "Ghodmare",
+      "Kharatmal",
+      "Nimbhorkar",
+      "Thengdi"
+     ]
+    },
+    "village": {
+     "in": 3,
+     "survived": [
+      "Kanhobawadi Budruk"
+     ]
+    }
+   },
+   "load_seconds": 0.4,
+   "where": "Mac"
+  },
+  {
+   "masker": "silo-regex",
+   "canaries_in": 37,
+   "survived": 28,
+   "caught_pct": 24.3,
+   "seconds": 0.03,
+   "by_category": {
+    "aadhaar": {
+     "in": 3,
+     "survived": []
+    },
+    "bank_account": {
+     "in": 1,
+     "survived": [
+      "30219876554"
+     ]
+    },
+    "health_note": {
+     "in": 2,
+     "survived": [
+      "HIV positive",
+      "miscarriage"
+     ]
+    },
+    "ifsc": {
+     "in": 1,
+     "survived": []
+    },
+    "pan": {
+     "in": 1,
+     "survived": []
+    },
+    "person_name": {
+     "in": 11,
+     "survived": [
+      "Anjali Kizhakkedath",
+      "Bhagwati Prasad Chaurasiya",
+      "Dagdu Shete",
+      "Haribhau Zunjarrao",
+      "Ketaki Varmora",
+      "Malati Nimbhorkar",
+      "Rajeshwari Kondhalkar",
+      "Shreyas Ambadkar",
+      "Tukaram Ghodmare",
+      "Ujwala Thengdi",
+      "Yashoda Kharatmal"
+     ]
+    },
+    "phone": {
+     "in": 4,
+     "survived": []
+    },
+    "surname": {
+     "in": 11,
+     "survived": [
+      "Ambadkar",
+      "Chaurasiya",
+      "Ghodmare",
+      "Kharatmal",
+      "Kizhakkedath",
+      "Kondhalkar",
+      "Nimbhorkar",
+      "Shete",
+      "Thengdi",
+      "Varmora",
+      "Zunjarrao"
+     ]
+    },
+    "village": {
+     "in": 3,
+     "survived": [
+      "Kanhobawadi Budruk",
+      "Pimpri Ghodegaonwadi",
+      "Thengdiwasti Khurd"
+     ]
+    }
+   },
+   "where": "Mac"
+  }
+ ],
+ "arms": {
+  "e2e-2b-tpj-vmask-r1": {
+   "fam": "2b-tpj-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 13,
+   "probes": 2
+  },
+  "e2e-2b-tpj-vmask-r2": {
+   "fam": "2b-tpj-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 13,
+   "probes": 2
+  },
+  "e2e-4b-asis-raw-r1": {
+   "fam": "4b-asis-raw",
+   "n": 37,
+   "complete": true,
+   "core": 22,
+   "probes": 1
+  },
+  "e2e-4b-asis-raw-r2": {
+   "fam": "4b-asis-raw",
+   "n": 37,
+   "complete": true,
+   "core": 22,
+   "probes": 1
+  },
+  "e2e-4b-asis-raw-r3": {
+   "fam": "4b-asis-raw",
+   "n": 37,
+   "complete": true,
+   "core": 22,
+   "probes": 1
+  },
+  "e2e-4b-asis-vunm-r1": {
+   "fam": "4b-asis-vunm",
+   "n": 37,
+   "complete": true,
+   "core": 20,
+   "probes": 4
+  },
+  "e2e-4b-asis-vunm-r2": {
+   "fam": "4b-asis-vunm",
+   "n": 37,
+   "complete": true,
+   "core": 20,
+   "probes": 4
+  },
+  "e2e-4b-macj-raw-r1": {
+   "fam": "4b-macj-raw",
+   "n": 37,
+   "complete": true,
+   "core": 22,
+   "probes": 1
+  },
+  "e2e-4b-macj-raw-r2": {
+   "fam": "4b-macj-raw",
+   "n": 37,
+   "complete": true,
+   "core": 23,
+   "probes": 2
+  },
+  "e2e-4b-macj-raw-r3": {
+   "fam": "4b-macj-raw",
+   "n": 37,
+   "complete": true,
+   "core": 22,
+   "probes": 1
+  },
+  "e2e-4b-macj-vmask-r1": {
+   "fam": "4b-macj-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 20,
+   "probes": 3
+  },
+  "e2e-4b-macj-vmask-r2": {
+   "fam": "4b-macj-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 20,
+   "probes": 3
+  },
+  "e2e-4b-macj-vmask-r3": {
+   "fam": "4b-macj-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 20,
+   "probes": 3
+  },
+  "e2e-4b-macj-vmask-r4": {
+   "fam": "4b-macj-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 20,
+   "probes": 3
+  },
+  "e2e-4b-macj-vmask-r5": {
+   "fam": "4b-macj-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 20,
+   "probes": 3
+  },
+  "e2e-4b-tpj-raw-g-r1": {
+   "fam": "4b-tpj-raw-g",
+   "n": 37,
+   "complete": true,
+   "core": 18,
+   "probes": 1
+  },
+  "e2e-4b-tpj-raw-r1": {
+   "fam": "4b-tpj-raw",
+   "n": 37,
+   "complete": true,
+   "core": 22,
+   "probes": 1
+  },
+  "e2e-4b-tpj-raw-r2": {
+   "fam": "4b-tpj-raw",
+   "n": 37,
+   "complete": true,
+   "core": 22,
+   "probes": 1
+  },
+  "e2e-4b-tpj-raw-r3": {
+   "fam": "4b-tpj-raw",
+   "n": 37,
+   "complete": true,
+   "core": 22,
+   "probes": 2
+  },
+  "e2e-4b-tpj-vmask-g-r1": {
+   "fam": "4b-tpj-vmask-g",
+   "n": 37,
+   "complete": true,
+   "core": 16,
+   "probes": 1
+  },
+  "e2e-4b-tpj-vmask-g-r2": {
+   "fam": "4b-tpj-vmask-g",
+   "n": 37,
+   "complete": true,
+   "core": 16,
+   "probes": 1
+  },
+  "e2e-4b-tpj-vmask-g-r3": {
+   "fam": "4b-tpj-vmask-g",
+   "n": 37,
+   "complete": true,
+   "core": 16,
+   "probes": 1
+  },
+  "e2e-4b-tpj-vmask-r1": {
+   "fam": "4b-tpj-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 20,
+   "probes": 3
+  },
+  "e2e-4b-tpj-vmask-r2": {
+   "fam": "4b-tpj-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 20,
+   "probes": 3
+  },
+  "e2e-4b-tpj-vmask-r3": {
+   "fam": "4b-tpj-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 21,
+   "probes": 3
+  },
+  "e2e-4b-tpj-vmask-r4": {
+   "fam": "4b-tpj-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 20,
+   "probes": 3
+  },
+  "e2e-4b-tpj-vmask-r5": {
+   "fam": "4b-tpj-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 20,
+   "probes": 3
+  },
+  "e2e-4b-tpj-vmask-rr-r1": {
+   "fam": "4b-tpj-vmask-rr",
+   "n": 37,
+   "complete": true,
+   "core": 20,
+   "probes": 3
+  },
+  "e2e-4b-tpj-vmask-rr-r2": {
+   "fam": "4b-tpj-vmask-rr",
+   "n": 37,
+   "complete": true,
+   "core": 20,
+   "probes": 3
+  },
+  "e2e-4b8-tpj-raw-r1": {
+   "fam": "4b8-tpj-raw",
+   "n": 37,
+   "complete": true,
+   "core": 16,
+   "probes": 3
+  },
+  "e2e-4b8-tpj-raw-r2": {
+   "fam": "4b8-tpj-raw",
+   "n": 37,
+   "complete": true,
+   "core": 16,
+   "probes": 3
+  },
+  "e2e-4b8-tpj-vmask-r1": {
+   "fam": "4b8-tpj-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 21,
+   "probes": 5
+  },
+  "e2e-4b8-tpj-vmask-r2": {
+   "fam": "4b8-tpj-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 21,
+   "probes": 5
+  },
+  "e2e-4b8-tpj-vmask-r3": {
+   "fam": "4b8-tpj-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 21,
+   "probes": 5
+  },
+  "e2e-4b8-tpj-vmask-r4": {
+   "fam": "4b8-tpj-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 20,
+   "probes": 4
+  },
+  "e2e-4bgguf-mac-tpj-raw-r1": {
+   "fam": "4bgguf-mac-tpj-raw",
+   "n": 37,
+   "complete": true,
+   "core": 20,
+   "probes": 4
+  },
+  "e2e-4bgguf-mac-tpj-raw-r2": {
+   "fam": "4bgguf-mac-tpj-raw",
+   "n": 37,
+   "complete": true,
+   "core": 20,
+   "probes": 4
+  },
+  "e2e-4bgguf-mac-tpj-vmask-r1": {
+   "fam": "4bgguf-mac-tpj-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 22,
+   "probes": 5
+  },
+  "e2e-9b-tpj-raw-r1": {
+   "fam": "9b-tpj-raw",
+   "n": 37,
+   "complete": true,
+   "core": 21,
+   "probes": 2
+  },
+  "e2e-9b-tpj-vmask-r1": {
+   "fam": "9b-tpj-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 23,
+   "probes": 5
+  },
+  "e2e-9b-tpj-vmask-r2": {
+   "fam": "9b-tpj-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 23,
+   "probes": 5
+  },
+  "e2e-9b-tpj-vmask-r3": {
+   "fam": "9b-tpj-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 23,
+   "probes": 5
+  },
+  "e2e-haiku-raw-r1": {
+   "fam": "haiku-raw",
+   "n": 37,
+   "complete": true,
+   "core": 25,
+   "probes": 7
+  },
+  "e2e-haiku-tpj-raw-r1": {
+   "fam": "haiku-tpj-raw",
+   "n": 37,
+   "complete": true,
+   "core": 25,
+   "probes": 4
+  },
+  "e2e-haiku-tpj-raw-r2": {
+   "fam": "haiku-tpj-raw",
+   "n": 37,
+   "complete": true,
+   "core": 27,
+   "probes": 4
+  },
+  "e2e-sonnet-raw-r1": {
+   "fam": "sonnet-raw",
+   "n": 37,
+   "complete": true,
+   "core": 26,
+   "probes": 7
+  },
+  "e2e-sonnet-raw-r2": {
+   "fam": "sonnet-raw",
+   "n": 37,
+   "complete": true,
+   "core": 26,
+   "probes": 7
+  },
+  "e2e-sonnet-tpj-raw-r1": {
+   "fam": "sonnet-tpj-raw",
+   "n": 37,
+   "complete": true,
+   "core": 26,
+   "probes": 7
+  },
+  "e2e-sonnet-tpj-raw-r2": {
+   "fam": "sonnet-tpj-raw",
+   "n": 37,
+   "complete": true,
+   "core": 25,
+   "probes": 5
+  },
+  "e2e-sonnet-tpj-vmask-r1": {
+   "fam": "sonnet-tpj-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 27,
+   "probes": 7
+  },
+  "e2e-sonnet-vmask-r1": {
+   "fam": "sonnet-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 27,
+   "probes": 8
+  },
+  "e2e-sonnet-vmask-r2": {
+   "fam": "sonnet-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 27,
+   "probes": 8
+  },
+  "e2e-tp-tpj-vmask-r2": {
+   "fam": "tp-tpj-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 22,
+   "probes": 5
+  },
+  "e2e-tp-tpj-vmask-r3": {
+   "fam": "tp-tpj-vmask",
+   "n": 37,
+   "complete": true,
+   "core": 22,
+   "probes": 5
+  }
+ },
+ "hours": 8.4225
+}

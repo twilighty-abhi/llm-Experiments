@@ -1,0 +1,1 @@
+{"t": 1796957422.81, "backend": "anthropic:claude-haiku-5-5", "seconds": 1.02, "max_tokens": 500, "schema": true, "error": null, "in_tok": 4458, "out_tok": 40, "system_head": "You turn a person's request into `idli` commands that read their synced data fro", "reply_head": "{\"commands\": [\"idli list mail --on \\\"last week\\\" --where \\\"direction = 'in'\\\" --count\"]}"}

@@ -411,13 +411,21 @@ def tasks(C, ev, hh, roster):
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('--out', default=os.path.expanduser('~/idli-sbx/slm-seat'))
+    ap.add_argument('--canaries', action='store_true', help='plant made-up PII canaries (e2e privacy test)')
+    ap.add_argument('--tasks-out', default=str(HERE / 'tasks_slm_seat.json'))
     a = ap.parse_args()
     Path(a.out).mkdir(parents=True, exist_ok=True)
     C = build_mail()
     ev = build_events()
     files, texts, sheets, hh, roster = build_files(a.out)
+    if a.canaries:
+        sys.path.insert(0, str(HERE))
+        import canaries
+        placed = canaries.plant(MAIL, EVENTS, texts, files, sheets, Path(a.out) / 'irrigation_grant_impact_2026.xlsx')
+        canaries.write_catalogue(a.out, placed)
+        print(f'planted {len(placed)} canaries')
     write_store(a.out, files, texts, sheets)
     T = tasks(C, ev, hh, roster)
-    json.dump(T, open(HERE / 'tasks_slm_seat.json', 'w'), indent=1, default=str)
+    json.dump(T, open(a.tasks_out, 'w'), indent=1, default=str)
     print(f'sandbox {a.out}: {len(MAIL)} mail, {len(EVENTS)} events, {len(files)} files, {len(sheets)} spreadsheets; '
           f'{len(T)} tasks -> {HERE / "tasks_slm_seat.json"}; today {TODAY}, last week {LW0}..{LW1}')

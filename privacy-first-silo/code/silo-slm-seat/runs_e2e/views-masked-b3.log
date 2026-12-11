@@ -1,0 +1,3 @@
+enrollment_households 72 rows: One row per enrolled household (subtotal/grand total rows and duplicate uploads removed) with land in acres and baseline annual income in rupees as numbers
+endline_survey 72 rows: One row per surveyed household with survey status, endline annual income in rupees (monthly figures x12, missing when migrated) and primary crop; free-text field notes left out
+household_impact 72 rows: Enrolled households joined to their endline survey (if any), with baseline and endline annual income and the change

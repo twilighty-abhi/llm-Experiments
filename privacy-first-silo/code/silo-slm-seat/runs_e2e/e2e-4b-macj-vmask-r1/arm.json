@@ -1,0 +1,10 @@
+{
+ "arm": "e2e-4b-macj-vmask-r1",
+ "seat": "mlx:mlx-community/Qwen3.5-4B-4bit",
+ "seat_args": "--grammar --strict-plan --lark --views-first",
+ "judge": "mlx:mlx-community/Qwen3.5-4B-4bit",
+ "judge_args": "--grammar",
+ "pristine": "/Users/abhi/idli-sbx/e2e/views-masked",
+ "offline": true,
+ "started": "2026-12-11 02:42:43"
+}

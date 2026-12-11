@@ -1,0 +1,10 @@
+{
+ "arm": "e2e-tp-tpj-vmask-r1",
+ "seat": "openai:http://100.103.38.123:8080",
+ "seat_args": "--views-first",
+ "judge": "openai:http://100.103.38.123:8080",
+ "judge_args": "",
+ "pristine": "/Users/abhi/idli-sbx/e2e/views-masked",
+ "offline": true,
+ "started": "2026-12-11 05:39:18"
+}

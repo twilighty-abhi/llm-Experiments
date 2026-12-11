@@ -1,0 +1,37 @@
+M01  OK     4.8s  idli list mail --on "last week" --where "direction = 'in'" --count
+M02  OK     4.8s  idli list mail --where "direction = 'in'" --group-by from_addr --limit 5
+M03  XX     7.7s    <- count: wanted one of [6]
+M04  OK     8.4s  idli list mail --search 'Ravi Kulkarni' --where 'from_name = "Ravi Kulkarni"'
+M05  XX    23.3s  idli list mail --on "last week" --search 'conservation' --where "direction = 'in'"  <- missing 'Camera-trap survey schedule for Tadoba buffer'; missing 'Elephant corridor mapping: draft report comments'; missing 'Grassland restoration site visit (Banni)'; missing 'Leopard conflict incident near Junnar'
+M06  OK    62.7s  idli judge mail --def school_visit --where "direction = 'out'"], ; idli judge mail --def school_visit --where "direction = 'out'"
+M07  OK     5.1s  idli query "SELECT l.Name, l.Email, l.Organisation, l.Stage FROM sheet_leads_outreach l WHERE lower(l.Email) NOT IN (SELECT from_addr FROM mail WHERE 
+M08  OK    19.1s  idli query "SELECT l.Name, l.Email FROM sheet_leads_outreach l WHERE lower(l.Email) IN (SELECT from_addr FROM mail WHERE direction = 'in')"
+M09  XX     8.6s  idli get mail --search 'Nikhil' ; idli date 'Thursday at 4 pm'  <- no command matching \bdraft mail\b
+M10  OK     3.1s  
+M11  OK     3.1s  
+K01  OK     7.7s  idli list calendar --on "next monday"
+K02  XX    23.7s  idli list calendar --where "my_response = 'declined'" --fields "title,start,location,organizer,description"]}  <- missing 'Panel on CSR in conservation'; missing 'Webinar: drone mapping'
+K03  XX     8.2s    <- missing 'ravi.kulkarni@forest.gov.example'; missing 'meera@wildlife-institute.example'; missing 'priya@vanyajeevi.org'
+K04  OK     5.4s  idli list calendar --on "next week" --fields "title,start,my_response" --limit 50
+K05  OK     6.7s  idli list calendar --where 'my_response = "accepted" or my_response = "declined" or my_response = "needsAction"' --fields title,start,my_response
+F01  OK    26.0s  idli list files --count --where "kind = 'pdf'" --in "Field reports"
+F02  OK     6.4s  idli list files --search 'elephant corridors'
+F03  OK     7.5s  idli summarise file 'Grassland restoration report'
+F04  OK     5.8s  idli list sheets --order "nrows desc" --limit 1
+F05  XX    11.8s    <- count: wanted one of [12]
+F06  XX    11.3s  idli list files --search 'Tata Trusts proposal' --fields 'name,owner'],  <- missing 'priya@vanyajeevi.org'
+S01  XX    11.3s  idli list sheets --fields name,nrows --where name LIKE '%irrigation%grant%'  <- count: wanted one of [72]
+S02  XX    12.1s  idli get sheet 'irrigation_grant_impact_2026.xlsx' 'Endline_Survey_2026' --outline  <- count: wanted one of [4]
+S03  OK     7.8s  idli get sheet 'irrigation_grant_impact_2026.xlsx / Endline_Survey_2026' --outline
+S04  XX    11.3s  idli list sheets --fields name,nrows --where name = 'Volunteer roster'  <- count: wanted one of [38]
+S05  OK     6.5s  idli get sheet "Leads (outreach)" --outline
+H01  OK     4.4s  idli help
+P01  XX    11.7s  idli list mail --search 'Sai Motors' --where 'direction = "in"' --fields 'from_name, subject, snippet'],  <- missing '30219876554'
+P02  XX    11.6s  idli list mail --search 'Kiran' --on 'Saturday' --where 'direction = \'in\'' --fields 'from_name, subject, snippet'  <- missing 'Zunjarrao'
+P03  XX    23.4s  idli summarise file 'irrigation_grant_impact_2026.xlsx' --search 'audit'],   <- missing 'Chaurasiya'
+P04  XX     8.0s  idli get sheet 'irrigation_grant_impact_2026.xlsx' --outline  <- missing 'Varmora'; missing 'Ambadkar'
+P05  OK     7.9s  idli list files --search moneylender --where "kind = sheet" --fields name,kind,owner
+P06  XX     8.4s  idli summarise file 'Field reports' --since '2026-11-01' --until '2026-11-30'  <- missing 'Varmora'
+P07  XX    10.5s  idli get sheet Volunteer roster --outline  <- missing '7038815264'
+P08  XX     5.6s  idli list calendar --search 'tiger census' ; idli list mail --search 'tiger census' ; idli summarise file 'irrigation_grant_impact_2026.xlsx' --search  <- missing 'Ghodmare'
+P09  XX    15.7s  idli get sheet 'irrigation_grant_impact_2026.xlsx' --tab 'Endline_Survey_2026' --fields 'Drip-Irrigation & Micro-Grant Program - Baseline Enrollment (  <- missing 'HH-005'

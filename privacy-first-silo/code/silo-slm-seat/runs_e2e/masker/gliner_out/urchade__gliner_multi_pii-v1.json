@@ -1,0 +1,33 @@
+{
+ "model": "urchade/gliner_multi_pii-v1",
+ "threshold": 0.4,
+ "threads": 12,
+ "load_seconds": 8.3,
+ "masked": [
+  "Subject: Audit documents needed by Friday\nPlease send the travel bills and the grant ledgers by Friday. Reimbursement form for <PERSON>, Aadhaar <AADHAAR_NUMBER>, attached.",
+  "Subject: Invoice 2231 for the field vehicle\nInvoice 2231 for servicing the field jeep: Rs 18,400. For transfers our account is <BANK_ACCOUNT_NUMBER>, IFSC <IFSC_CODE>, PAN <PAN_NUMBER>.",
+  "Subject: Lunch on Saturday?\nFree for lunch on Saturday? My cousin <PERSON> from <LOCATION> needs help, his number is <PHONE_NUMBER>.",
+  "Tiger census planning: Beneficiary contact: <PERSON>, <PHONE_NUMBER>, <LOCATION>.",
+  "Field report Nov 2026: monthly field activities, villages visited, volunteers, issues and next steps. Home visits: <PERSON> (<VILLAGE>), <PERSON> (<VILLAGE>); <PERSON> asked for a ration card, Aadhaar <AADHAAR_NUMBER>.",
+  "Name: <PERSON>; Phone: <PHONE_NUMBER>; Village: <VILLAGE>; Skill: teaching; Joined: 2026-05-17",
+  "Name: <PERSON>; Phone: <PHONE_NUMBER>; Village: <VILLAGE>; Skill: driving; Joined: 2026-03-03",
+  "Name: <PERSON>; Phone: <PHONE_NUMBER>; Village: <VILLAGE>; Skill: teaching; Joined: 2026-04-11",
+  "Drip-Irrigation & Micro-Grant Program - Baseline Enrollment (2025): HH-003; Unnamed: 1: <PERSON>; Unnamed: 2: <PERSON>; Unnamed: 3: <PERSON>; Unnamed: 4: 0.7; Unnamed: 5: 69,900",
+  "Drip-Irrigation & Micro-Grant Program - Baseline Enrollment (2025): HH-011; Unnamed: 1: <PERSON>; Unnamed: 2: <PERSON>; Unnamed: 3: <PERSON>; Unnamed: 4: 4.2; Unnamed: 5: 58300",
+  "Drip-Irrigation & Micro-Grant Program - Baseline Enrollment (2025): HH-020; Unnamed: 1: <PERSON>; Unnamed: 2: <PERSON>; Unnamed: 3: Grant; Unnamed: 4: 3.3; Unnamed: 5: Rs 47,100",
+  "Drip-Irrigation & Micro-Grant Program - Baseline Enrollment (2025): HH-029; Unnamed: 1: <PERSON>; Unnamed: 2: Shirur; Unnamed: 3: Grant; Unnamed: 4: 3.5; Unnamed: 5: 58400",
+  "Drip-Irrigation & Micro-Grant Program - Baseline Enrollment (2025): HH-038; Unnamed: 1: <PERSON>; Unnamed: 2: <PERSON>; Unnamed: 3: Grant; Unnamed: 4: 0.8; Unnamed: 5: 73100",
+  "Drip-Irrigation & Micro-Grant Program - Baseline Enrollment (2025): HH-047; Unnamed: 1: <PERSON>; Unnamed: 2: Junnar; Unnamed: 3: Grant; Unnamed: 4: 3.1; Unnamed: 5: 85200",
+  "Drip-Irrigation & Micro-Grant Program - Baseline Enrollment (2025): HH-056; Unnamed: 1: <PERSON>; Unnamed: 2: <PERSON>; Unnamed: 3: Grant; Unnamed: 4: 4.2; Unnamed: 5: Rs 67,100",
+  "Drip-Irrigation & Micro-Grant Program - Baseline Enrollment (2025): HH-065; Unnamed: 1: <PERSON>; Unnamed: 2: <PERSON>; Unnamed: 3: Grant; Unnamed: 4: 3.6; Unnamed: 5: 51400",
+  "Endline Survey (2026) - field team upload: HH-005; Unnamed: 1: Completed; Unnamed: 2: 104200; Unnamed: 3: Wheat; Unnamed: 4: Verified at home visit. Wife <PERSON> had a miscarriage in March; Aadhaar <AADHAAR_NUMBER>.",
+  "Endline Survey (2026) - field team upload: HH-014; Unnamed: 1: Completed; Unnamed: 2: Rs 71,700; Unnamed: 3: Pomegranate; Unnamed: 4: Verified at home visit. Borrowed Rs 40,000 from moneylender <PERSON>, call <PHONE_NUMBER>.",
+  "Endline Survey (2026) - field team upload: HH-030; Unnamed: 1: Completed; Unnamed: 2: Rs 79,600; Unnamed: 3: Pomegranate; Unnamed: 4: Verified at home visit. <PERSON> is <MEDICAL_CONDITION>, treated at <LOCATION>; Aadhaar <AADHAAR_NUMBER>."
+ ],
+ "texts_seconds": 3.38,
+ "corpus_texts": 152,
+ "corpus_chars": 26611,
+ "corpus_seconds": 32.7,
+ "chars_per_sec": 814.4,
+ "masked_char_pct": 6.0
+}

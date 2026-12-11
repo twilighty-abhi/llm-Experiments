@@ -1,0 +1,80 @@
+<h2>8. Why: what the numbers say</h2>
+<h3>Privacy</h3>
+<ul>
+<li><b>Offline mode works and costs nothing on these tasks.</b> No offline arm tried to reach a remote host while
+answering (0 blocked calls): idli's ask path never needs the network once the seat and judge are local. The fully-Mac arm
+(4B seat + 4B judge) and the Mac-seat + ThinkPad-judge arm score the same (22 raw, 20 on masked views).</li>
+<li><b>Most leakage goes through the seat, not the judge.</b> A Claude seat reads the rows it fetched in order to word the
+answer: with the judge moved to the ThinkPad, Claude seats still sent 13–19 distinct canaries per run (Sonnet 15–17,
+Haiku 13–19), against 17–23 with a Claude judge too. Keeping only the judge local is not enough; the seat is the leak.</li>
+<li><b>Today's recommended setup (local 4B seat + Claude Haiku judge) leaked 0, but only by luck.</b> The 4B almost never
+calls <code>define</code>/<code>judge</code> (0 judge calls on raw data, 11 on masked views, vs 28–58 for a Claude seat).
+As soon as the seat gets better at semantic asks, rows start flowing to the Claude judge. Make the judge local now.</li>
+<li><b>The views step leaked by design and the masked outline fixes it.</b> The current builder sends the first 12 real
+rows per tab: 5 distinct canaries (names, an Aadhaar number, a health note) went to Claude even though Claude then chose to
+drop names and notes from the views. From shapes only, Claude built the same three 72-row views three times out of three.</li>
+<li><b>The masking layer: local GLiNER beats every alternative.</b> silo's regex fallback catches numbers but no names or
+villages (24%). The remote scanner catches 86.5% but receives the raw text: its own requests to privacy.idli.cc carried 17 distinct
+canaries. OPF + regex on the Mac: 65% (weak on Indian names, as research lane C predicted). GLiNER on the ThinkPad CPU:
+knowledgator/gliner-pii-base 100% at 1.4k chars/s, urchade multi-PII 97%, nvidia 95%; over-masking 6–12% of an ordinary mailbox.</li>
+</ul>
+<h3>Accuracy</h3>
+<ul>
+<li><b>Claude still leads</b> (Sonnet 26–27, Haiku 25) and answers 7–8 of 9 privacy probes; local seats answer 1–5.</li>
+<li><b>The best private setups:</b> 9B on masked views 23/28 with 5/9 probes (3 identical runs), and the 4B GGUF via llama.cpp
+22/28 with 5/9 (on the Mac and on the ThinkPad alike). The 4B MLX 4-bit with the Lark grammar: 22 raw but only 1/9 probes.</li>
+<li><b>The 4B is brittle.</b> The same weights score 16–22 depending on quantisation (MLX 4-bit, MLX 8-bit, GGUF Q4_K_M),
+decoding (Lark grammar vs schema only: 20 → 16 on masked views) and one menu note ("views first": +4 sheet tasks, −5 mail/file
+tasks). Local runs are deterministic (temperature 0), so these differences are real, not noise. A model that sensitive
+to its prompt needs a narrower interface: typed actions with per-store enums.</li>
+<li><b>Failure modes of the 4B</b> (privacy probes): invented flags (<code>get mail --search</code>), stopping at
+<code>--outline</code> instead of querying, the wrong file. The same navigation gap as the seat study.</li>
+<li><b>2B:</b> 13/28, fast (2.8 s per question). Not usable as the seat. <b>Vocabulary router:</b> no gain (20).</li>
+</ul>
+<h3>Hardware</h3>
+<ul>
+<li><b>The ThinkPad is useful.</b> Its Radeon 680M runs the 4B Q4_K_M at 219 tok/s prompt / 10.7 tok/s generation (CPU only:
+61 / 8.8). As a judge it matched the Mac judge; as the whole model server it scored 22/28 at ~40 s per question.
+GLiNER on its CPU needs ~1 GB and masks 0.3–1.4k chars/s.</li>
+<li><b>It is memory-starved.</b> VMs leave ~3–4 GB; swap was full all night. The llama-server was OOM-killed at 05:41
+when llama.cpp's RAM prompt cache (8 GB default) grew to 3.9 GB. Fixed with <code>--cache-ram 0</code> and a 12k context, plus a watchdog.</li>
+<li><b>The Mac never swapped badly</b> (peak 1.0 GB swap, ≥ 14% memory free, no thermal throttling) even with the 9B, yet the
+9B took ~25 s per question vs ~7 s for the 4B MLX and ~11–17 s for the 4B GGUF via llama.cpp. On this Mac the 9B is slow by itself.</li>
+</ul>
+
+<h2>9. What happened during the night</h2>
+<ul>
+<li>01:25 first launch; stopped at 01:37 to fix the ThinkPad control (ssh hung on background jobs; <code>$!</code> expanded
+on the Mac; <code>pgrep -f</code> matched itself). Relaunched 01:38.</li>
+<li>05:41 ThinkPad llama-server OOM-killed during the first ThinkPad-seat run; that run was discarded (marked invalid), the
+server restarted without the RAM prompt cache, and a watchdog added. Judge runs before 05:41 were unaffected (server up throughout).</li>
+<li>Added during the night, from what the data showed: Claude seat + ThinkPad judge (to split seat vs judge leakage),
+schema-only grammar (to test whether Lark costs accuracy: it does not), the same GGUF through llama.cpp on the Mac (to
+separate hardware from model format), and the MLX 8-bit 4B. These ran in P8 after restarts at 07:09, 07:44 and 08:20,
+each at a run boundary except one in-flight run per switch (set aside as incomplete).</li>
+<li>09:50 last run ended (the orchestrator starts no run in the final 10 minutes); leak check over all logs; monitors stopped.</li>
+</ul>
+
+<h2>10. Recommendations</h2>
+<ol>
+<li><b>Ship the privacy layer now.</b> (a) Judge always local. (b) Views from masked outlines (<code>data_variants.py views --masked</code>).
+(c) Local GLiNER (knowledgator/gliner-pii-base-v1.0, CPU) instead of the remote scanner, and make the scanner fail <i>closed</i>
+(refuse to send) instead of silently falling back to regex. (d) Keep the egress tap and canary check as a CI test.</li>
+<li><b>Fix accuracy with interface, not model size.</b> Typed actions with per-store enums (tables, views, columns, folders
+enumerated in the grammar), so the 4B cannot invent flags or stop at an outline. Then re-run this exact bench.</li>
+<li><b>Pick the 4B build by benchmark, not by habit.</b> GGUF Q4_K_M via llama.cpp answered the most probes; MLX 4-bit + Lark
+the most raw-data tasks. Re-test both after typed actions; the gap may close.</li>
+<li><b>Use the 9B where latency is acceptable</b> (overnight jobs, summaries): best private score, ~25 s per question.</li>
+<li><b>ThinkPad as a private model server is viable</b> for the judge and GLiNER, but give it memory (stop a VM) before relying on it.</li>
+</ol>
+
+<h2>11. Limitations</h2>
+<ul>
+<li>One synthetic organisation, 28 + 9 tasks; one canary set (32 values, 19 placements). Real data can leak in ways the
+canaries do not cover (e.g. rare words in free text that are not in the canary list).</li>
+<li>Leak detection is exact-match on known values: a paraphrased or partly masked value would not be counted.</li>
+<li>Probe P03 is graded loosely (any answer mentioning "audit" passes).</li>
+<li>Local runs are deterministic, so repeats of local arms show 0 variance; the uncertainty is in the task sample, not the runs.</li>
+<li>Over-masking was measured as the share of characters masked in an ordinary mailbox, not against labelled non-PII.</li>
+<li>The ThinkPad's VMs shared its CPU, memory and swap; its timings are lower bounds of what the hardware can do.</li>
+</ul>

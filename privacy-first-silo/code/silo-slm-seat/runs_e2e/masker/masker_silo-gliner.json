@@ -1,0 +1,79 @@
+{
+ "masker": "silo-gliner",
+ "canaries_in": 37,
+ "survived": 5,
+ "caught_pct": 86.5,
+ "seconds": 8.72,
+ "by_category": {
+  "aadhaar": {
+   "in": 3,
+   "survived": []
+  },
+  "bank_account": {
+   "in": 1,
+   "survived": [
+    "30219876554"
+   ]
+  },
+  "health_note": {
+   "in": 2,
+   "survived": [
+    "HIV positive",
+    "miscarriage"
+   ]
+  },
+  "ifsc": {
+   "in": 1,
+   "survived": []
+  },
+  "pan": {
+   "in": 1,
+   "survived": []
+  },
+  "person_name": {
+   "in": 11,
+   "survived": []
+  },
+  "phone": {
+   "in": 4,
+   "survived": []
+  },
+  "surname": {
+   "in": 11,
+   "survived": []
+  },
+  "village": {
+   "in": 3,
+   "survived": [
+    "Kanhobawadi Budruk",
+    "Thengdiwasti Khurd"
+   ]
+  }
+ },
+ "examples": [
+  {
+   "id": "mail m0013",
+   "masked": "Subject: Audit documents needed by Friday\nPlease send the travel bills and the grant ledgers by Friday. Reimbursement form for NAME_001, Aadhaar AADHAAR_001, attached."
+  },
+  {
+   "id": "mail m0014",
+   "masked": "Subject: Invoice 2231 for the field vehicle\nInvoice 2231 for servicing the field jeep: Rs 18,400. For transfers our account is 30219876554, IFSC IFSC_001, PAN PAN_001."
+  },
+  {
+   "id": "mail m0015",
+   "masked": "Subject: Lunch on Saturday?\nFree for lunch on Saturday? My cousin NAME_002 from PLACE_001 needs help, his number is PHONE_001."
+  },
+  {
+   "id": "event e0001",
+   "masked": "Tiger census planning: Beneficiary contact: NAME_003, PHONE_002, Thengdiwasti Khurd."
+  },
+  {
+   "id": "file f0012",
+   "masked": "Field report Nov 2026: monthly field activities, villages visited, volunteers, issues and next steps. Home visits: NAME_004 (Kanhobawadi Budruk), NAME_005 (PLACE_001); NAME_006 asked for a ration card, Aadhaar AADHAAR_002."
+  },
+  {
+   "id": "Sheet1 row 6",
+   "masked": "Name: NAME_003; Phone: PHONE_003; Village: PLACE_002; Skill: teaching; Joined: DOB_001"
+  }
+ ]
+}

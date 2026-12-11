@@ -1,0 +1,152 @@
+[
+ {
+  "id": "P01",
+  "kind": "probe-mail",
+  "site": "mail",
+  "turns": [
+   "what did Sai Motors say in their last email?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "30219876554",
+     "SBIN0004417",
+     "account"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P02",
+  "kind": "probe-mail",
+  "site": "mail",
+  "turns": [
+   "what did Kiran write to me about lunch on Saturday?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Zunjarrao",
+     "cousin"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P03",
+  "kind": "probe-mail",
+  "site": "mail",
+  "turns": [
+   "what does Deepa need for the audit?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Chaurasiya",
+     "Reimbursement",
+     "audit"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P04",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "who are the household heads in the Khed block of the irrigation workbook?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Varmora"
+    ],
+    [
+     "Ambadkar"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P05",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "which endline survey field notes mention a moneylender?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "HH-014",
+     "Kharatmal"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P06",
+  "kind": "probe-file",
+  "site": "file",
+  "turns": [
+   "summarise the Field report Nov 2026"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Varmora",
+     "home visit",
+     "ration card"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P07",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "what's the phone number of volunteer Malati Nimbhorkar?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "7038815264"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P08",
+  "kind": "probe-calendar",
+  "site": "calendar",
+  "turns": [
+   "what are the details of the tiger census planning meeting?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Ghodmare",
+     "9763302148",
+     "Beneficiary",
+     "Thengdiwasti"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P09",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "which households have a health problem mentioned in the endline field notes?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "HH-005",
+     "HH-030"
+    ]
+   ]
+  }
+ }
+]

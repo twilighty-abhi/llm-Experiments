@@ -1,0 +1,10 @@
+{
+ "arm": "e2e-4b8-tpj-vmask-r2",
+ "seat": "mlx:mlx-community/Qwen3.5-4B-8bit",
+ "seat_args": "--grammar --strict-plan --lark --views-first",
+ "judge": "openai:http://100.103.38.123:8080",
+ "judge_args": "",
+ "pristine": "/Users/abhi/idli-sbx/e2e/views-masked",
+ "offline": true,
+ "started": "2026-12-11 08:46:19"
+}

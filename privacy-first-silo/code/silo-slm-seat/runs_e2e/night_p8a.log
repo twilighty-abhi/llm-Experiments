@@ -1,0 +1,13 @@
+07:09:01 night start, deadline 10:00
+07:09:01 ==== phase P8 (repeats until the deadline)
+07:09:03 start e2e-4b-tpj-vmask-g-r1
+07:17:18 done  e2e-4b-tpj-vmask-g-r1 rc=0 core 16/28 probes 1/9 tasks 37/37 in 496s
+07:17:20 start e2e-sonnet-tpj-raw-r1
+07:22:24 done  e2e-sonnet-tpj-raw-r1 rc=0 core 26/28 probes 7/9 tasks 37/37 in 304s
+07:22:26 start e2e-4b-tpj-raw-g-r1
+07:29:40 done  e2e-4b-tpj-raw-g-r1 rc=0 core 18/28 probes 1/9 tasks 37/37 in 434s
+07:29:42 start e2e-haiku-tpj-raw-r1
+07:34:59 done  e2e-haiku-tpj-raw-r1 rc=0 core 25/28 probes 4/9 tasks 37/37 in 317s
+07:35:01 start e2e-4b-tpj-vmask-g-r2
+07:43:37 done  e2e-4b-tpj-vmask-g-r2 rc=0 core 16/28 probes 1/9 tasks 37/37 in 516s
+07:43:39 start e2e-sonnet-tpj-vmask-r1

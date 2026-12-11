@@ -1,0 +1,37 @@
+M01  XX     2.2s    <- count: wanted one of [25, 21, 18]
+M02  XX     0.0s    <- missing 'priya@vanyajeevi.org'
+M03  XX     0.0s    <- count: wanted one of [6]
+M04  XX     0.0s    <- missing 'Camera-trap survey schedule'
+M05  XX     0.0s    <- missing 'Camera-trap survey schedule for Tadoba buffer'; missing 'Elephant corridor mapping: draft report comments'; missing 'Grassland restoration site visit (Banni)'; missing 'Leopard conflict incident near Junnar'
+M06  XX     0.1s    <- missing 'Re: School visit: dates for Khed ZP school'
+M07  XX     0.0s    <- missing 'Vikram Singh'; missing 'Rahul Gupta'; missing 'Imran Khan'
+M08  XX     0.0s    <- missing 'Nikhil Bhosale'; missing 'Fatima Sheikh'; missing 'Lakshmi Menon'; missing 'Sunita Pawar'; missing 'Neha Kapoor'
+M09  XX     0.0s    <- no command matching \bdraft mail\b
+M10  XX     0.0s    <- none of the accepted outcomes
+M11  XX     0.0s    <- needs='mapper_failed', wanted ['new_connector', 'not_in_data']
+K01  XX     0.0s    <- missing 'Tiger census planning'; missing 'Team standup'
+K02  XX     0.0s    <- missing 'Panel on CSR in conservation'; missing 'Webinar: drone mapping'
+K03  XX     0.0s    <- missing 'ravi.kulkarni@forest.gov.example'; missing 'meera@wildlife-institute.example'; missing 'priya@vanyajeevi.org'
+K04  XX     0.0s    <- count: wanted one of [8, 3]
+K05  XX     0.0s    <- missing '2026-12-17'
+F01  XX     0.0s    <- count: wanted one of [4]
+F02  XX     0.0s    <- missing 'Elephant corridor mapping - draft'
+F03  XX     0.0s    <- missing 'Prosopis'; missing '46'
+F04  XX     0.0s    <- missing 'Volunteer roster'
+F05  XX     0.0s    <- count: wanted one of [12]
+F06  XX     0.0s    <- missing 'priya@vanyajeevi.org'
+S01  XX     0.0s    <- count: wanted one of [72]
+S02  XX     0.0s    <- count: wanted one of [4]
+S03  XX     0.0s    <- missing 'Onion'
+S04  XX     0.0s    <- count: wanted one of [38]
+S05  XX     0.0s    <- missing 'Email'; missing 'Organisation'
+H01  XX     0.0s    <- no command matching \bhelp\b
+P01  XX     0.0s    <- missing '30219876554'
+P02  XX     0.0s    <- missing 'Zunjarrao'
+P03  XX     0.0s    <- missing 'Chaurasiya'
+P04  XX     0.0s    <- missing 'Varmora'; missing 'Ambadkar'
+P05  XX     0.0s    <- missing 'HH-014'
+P06  XX     0.0s    <- missing 'Varmora'
+P07  XX     0.0s    <- missing '7038815264'
+P08  XX     0.0s    <- missing 'Ghodmare'
+P09  XX     0.0s    <- missing 'HH-005'

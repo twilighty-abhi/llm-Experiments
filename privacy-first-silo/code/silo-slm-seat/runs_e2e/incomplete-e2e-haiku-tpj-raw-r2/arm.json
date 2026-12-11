@@ -1,0 +1,10 @@
+{
+ "arm": "e2e-haiku-tpj-raw-r2",
+ "seat": "anthropic:claude-haiku-5-5",
+ "seat_args": "",
+ "judge": "openai:http://100.103.38.123:8080",
+ "judge_args": "",
+ "pristine": "/Users/abhi/idli-sbx/e2e/canary",
+ "offline": false,
+ "started": "2026-12-11 08:20:19"
+}

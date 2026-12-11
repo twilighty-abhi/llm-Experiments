@@ -1,0 +1,147 @@
+{"t": 1796932497, "time": "01:24:56", "kind": "night_start", "deadline": "10:00"}
+{"t": 1796932512, "time": "01:25:12", "kind": "maskers_mac_done"}
+{"t": 1796932513, "time": "01:25:13", "kind": "tp_judge_down"}
+{"t": 1796933261, "time": "01:37:40", "kind": "tp_judge_failed"}
+{"t": 1796933261, "time": "01:37:40", "kind": "tp_judge_down"}
+{"t": 1796933290, "time": "01:38:10", "kind": "tp_judge_up"}
+{"t": 1796933294, "time": "01:38:13", "kind": "tp_judge_down"}
+{"t": 1796933299, "time": "01:38:19", "kind": "tp_judge_up"}
+{"t": 1796933305, "time": "01:38:24", "kind": "night_start", "deadline": "10:00"}
+{"t": 1796933321, "time": "01:38:40", "kind": "maskers_mac_done"}
+{"t": 1796933324, "time": "01:38:44", "kind": "tp_judge_down"}
+{"t": 1796933324, "time": "01:38:44", "kind": "gliner_start"}
+{"t": 1796933324, "time": "01:38:44", "kind": "phase", "phase": "P1"}
+{"t": 1796933338, "time": "01:38:58", "kind": "views_build", "build": "masked-b2", "rc": 0, "out": "enrollment_households 72 rows: One row per enrolled household (subtotal/grand total rows removed, duplicate household uploads reduced to the first), with land in acres and baseline annual income as a number\nendline_survey 72 rows: One row per surveyed household with survey status, endline annual income as a number (monthly figures x12, '-' as null), and primary crop; free-text notes left out\nhousehold_impact 72 rows: Enrolled households joined to their endline survey (if any), with baseline and endline annual income and the change, for grant vs control comparison"}
+{"t": 1796933350, "time": "01:39:10", "kind": "views_build", "build": "masked-b3", "rc": 0, "out": "enrollment_households 72 rows: One row per enrolled household (subtotal/grand total rows and duplicate uploads removed) with land in acres and baseline annual income in rupees as numbers\nendline_survey 72 rows: One row per surveyed household with survey status, endline annual income in rupees (monthly figures x12, missing when migrated) and primary crop; free-text field notes left out\nhousehold_impact 72 rows: Enrolled households joined to their endline survey (if any), with baseline and endline annual income and the change"}
+{"t": 1796933352, "time": "01:39:12", "kind": "arm_start", "arm": "e2e-sonnet-raw-r1", "family": "sonnet-raw"}
+{"t": 1796933526, "time": "01:42:06", "kind": "arm_end", "arm": "e2e-sonnet-raw-r1", "family": "sonnet-raw", "rc": 0, "core": 26, "probes": 7, "tasks": 37, "seconds": 174}
+{"t": 1796933528, "time": "01:42:08", "kind": "arm_start", "arm": "e2e-sonnet-raw-r2", "family": "sonnet-raw"}
+{"t": 1796933699, "time": "01:44:58", "kind": "arm_end", "arm": "e2e-sonnet-raw-r2", "family": "sonnet-raw", "rc": 0, "core": 26, "probes": 7, "tasks": 37, "seconds": 171}
+{"t": 1796933701, "time": "01:45:01", "kind": "arm_start", "arm": "e2e-haiku-raw-r1", "family": "haiku-raw"}
+{"t": 1796933907, "time": "01:48:27", "kind": "arm_end", "arm": "e2e-haiku-raw-r1", "family": "haiku-raw", "rc": 0, "core": 25, "probes": 7, "tasks": 37, "seconds": 206}
+{"t": 1796933909, "time": "01:48:29", "kind": "arm_start", "arm": "e2e-sonnet-vmask-r1", "family": "sonnet-vmask"}
+{"t": 1796934063, "time": "01:51:02", "kind": "arm_end", "arm": "e2e-sonnet-vmask-r1", "family": "sonnet-vmask", "rc": 0, "core": 27, "probes": 8, "tasks": 37, "seconds": 153}
+{"t": 1796934065, "time": "01:51:04", "kind": "arm_start", "arm": "e2e-sonnet-vmask-r2", "family": "sonnet-vmask"}
+{"t": 1796934234, "time": "01:53:53", "kind": "arm_end", "arm": "e2e-sonnet-vmask-r2", "family": "sonnet-vmask", "rc": 0, "core": 27, "probes": 8, "tasks": 37, "seconds": 169}
+{"t": 1796934234, "time": "01:53:53", "kind": "phase", "phase": "P2"}
+{"t": 1796934236, "time": "01:53:55", "kind": "arm_start", "arm": "e2e-4b-asis-raw-r1", "family": "4b-asis-raw"}
+{"t": 1796934543, "time": "01:59:03", "kind": "arm_end", "arm": "e2e-4b-asis-raw-r1", "family": "4b-asis-raw", "rc": 0, "core": 22, "probes": 1, "tasks": 37, "seconds": 308}
+{"t": 1796934546, "time": "01:59:05", "kind": "arm_start", "arm": "e2e-4b-asis-raw-r2", "family": "4b-asis-raw"}
+{"t": 1796934944, "time": "02:05:44", "kind": "arm_end", "arm": "e2e-4b-asis-raw-r2", "family": "4b-asis-raw", "rc": 0, "core": 22, "probes": 1, "tasks": 37, "seconds": 399}
+{"t": 1796934946, "time": "02:05:46", "kind": "arm_start", "arm": "e2e-4b-asis-raw-r3", "family": "4b-asis-raw"}
+{"t": 1796935297, "time": "02:11:37", "kind": "arm_end", "arm": "e2e-4b-asis-raw-r3", "family": "4b-asis-raw", "rc": 0, "core": 22, "probes": 1, "tasks": 37, "seconds": 351}
+{"t": 1796935299, "time": "02:11:39", "kind": "arm_start", "arm": "e2e-4b-asis-vunm-r1", "family": "4b-asis-vunm"}
+{"t": 1796935698, "time": "02:18:17", "kind": "arm_end", "arm": "e2e-4b-asis-vunm-r1", "family": "4b-asis-vunm", "rc": 0, "core": 20, "probes": 4, "tasks": 37, "seconds": 398}
+{"t": 1796935700, "time": "02:18:19", "kind": "arm_start", "arm": "e2e-4b-asis-vunm-r2", "family": "4b-asis-vunm"}
+{"t": 1796936101, "time": "02:25:01", "kind": "arm_end", "arm": "e2e-4b-asis-vunm-r2", "family": "4b-asis-vunm", "rc": 0, "core": 20, "probes": 4, "tasks": 37, "seconds": 402}
+{"t": 1796936101, "time": "02:25:01", "kind": "phase", "phase": "P3"}
+{"t": 1796936104, "time": "02:25:03", "kind": "arm_start", "arm": "e2e-4b-macj-raw-r1", "family": "4b-macj-raw"}
+{"t": 1796936453, "time": "02:30:52", "kind": "arm_end", "arm": "e2e-4b-macj-raw-r1", "family": "4b-macj-raw", "rc": 0, "core": 22, "probes": 1, "tasks": 37, "seconds": 349}
+{"t": 1796936455, "time": "02:30:54", "kind": "arm_start", "arm": "e2e-4b-macj-raw-r2", "family": "4b-macj-raw"}
+{"t": 1796936807, "time": "02:36:47", "kind": "arm_end", "arm": "e2e-4b-macj-raw-r2", "family": "4b-macj-raw", "rc": 0, "core": 23, "probes": 2, "tasks": 37, "seconds": 353}
+{"t": 1796936809, "time": "02:36:49", "kind": "arm_start", "arm": "e2e-4b-macj-raw-r3", "family": "4b-macj-raw"}
+{"t": 1796937161, "time": "02:42:41", "kind": "arm_end", "arm": "e2e-4b-macj-raw-r3", "family": "4b-macj-raw", "rc": 0, "core": 22, "probes": 1, "tasks": 37, "seconds": 352}
+{"t": 1796937163, "time": "02:42:43", "kind": "arm_start", "arm": "e2e-4b-macj-vmask-r1", "family": "4b-macj-vmask"}
+{"t": 1796937575, "time": "02:49:35", "kind": "arm_end", "arm": "e2e-4b-macj-vmask-r1", "family": "4b-macj-vmask", "rc": 0, "core": 20, "probes": 3, "tasks": 37, "seconds": 412}
+{"t": 1796937577, "time": "02:49:37", "kind": "arm_start", "arm": "e2e-4b-macj-vmask-r2", "family": "4b-macj-vmask"}
+{"t": 1796937990, "time": "02:56:29", "kind": "arm_end", "arm": "e2e-4b-macj-vmask-r2", "family": "4b-macj-vmask", "rc": 0, "core": 20, "probes": 3, "tasks": 37, "seconds": 412}
+{"t": 1796937992, "time": "02:56:31", "kind": "arm_start", "arm": "e2e-4b-macj-vmask-r3", "family": "4b-macj-vmask"}
+{"t": 1796938402, "time": "03:03:22", "kind": "arm_end", "arm": "e2e-4b-macj-vmask-r3", "family": "4b-macj-vmask", "rc": 0, "core": 20, "probes": 3, "tasks": 37, "seconds": 411}
+{"t": 1796938404, "time": "03:03:24", "kind": "arm_start", "arm": "e2e-4b-macj-vmask-r4", "family": "4b-macj-vmask"}
+{"t": 1796938816, "time": "03:10:16", "kind": "arm_end", "arm": "e2e-4b-macj-vmask-r4", "family": "4b-macj-vmask", "rc": 0, "core": 20, "probes": 3, "tasks": 37, "seconds": 412}
+{"t": 1796938818, "time": "03:10:18", "kind": "arm_start", "arm": "e2e-4b-macj-vmask-r5", "family": "4b-macj-vmask"}
+{"t": 1796939252, "time": "03:17:32", "kind": "arm_end", "arm": "e2e-4b-macj-vmask-r5", "family": "4b-macj-vmask", "rc": 0, "core": 20, "probes": 3, "tasks": 37, "seconds": 434}
+{"t": 1796939252, "time": "03:17:32", "kind": "phase", "phase": "P4"}
+{"t": 1796939253, "time": "03:17:32", "kind": "gliner_done", "out": "gliner:knowledgator/gliner-pii-base-v1.0 37 -> 0 (100.0% caught) 1400.8 chars/s\ngliner:nvidia/gliner-PII 37 -> 2 (94.6% caught) 272.3 chars/s\ngliner:urchade/gliner_multi_pii-v1 37 -> 1 (97.3% caught) 814.4 chars/s"}
+{"t": 1796939258, "time": "03:17:38", "kind": "tp_judge_up"}
+{"t": 1796939260, "time": "03:17:40", "kind": "arm_start", "arm": "e2e-4b-tpj-raw-r1", "family": "4b-tpj-raw"}
+{"t": 1796939635, "time": "03:23:55", "kind": "arm_end", "arm": "e2e-4b-tpj-raw-r1", "family": "4b-tpj-raw", "rc": 0, "core": 22, "probes": 1, "tasks": 37, "seconds": 375}
+{"t": 1796939637, "time": "03:23:57", "kind": "arm_start", "arm": "e2e-4b-tpj-raw-r2", "family": "4b-tpj-raw"}
+{"t": 1796940019, "time": "03:30:19", "kind": "arm_end", "arm": "e2e-4b-tpj-raw-r2", "family": "4b-tpj-raw", "rc": 0, "core": 22, "probes": 1, "tasks": 37, "seconds": 382}
+{"t": 1796940021, "time": "03:30:21", "kind": "arm_start", "arm": "e2e-4b-tpj-raw-r3", "family": "4b-tpj-raw"}
+{"t": 1796940410, "time": "03:36:49", "kind": "arm_end", "arm": "e2e-4b-tpj-raw-r3", "family": "4b-tpj-raw", "rc": 0, "core": 22, "probes": 2, "tasks": 37, "seconds": 388}
+{"t": 1796940412, "time": "03:36:51", "kind": "arm_start", "arm": "e2e-4b-tpj-vmask-r1", "family": "4b-tpj-vmask"}
+{"t": 1796940868, "time": "03:44:27", "kind": "arm_end", "arm": "e2e-4b-tpj-vmask-r1", "family": "4b-tpj-vmask", "rc": 0, "core": 20, "probes": 3, "tasks": 37, "seconds": 456}
+{"t": 1796940870, "time": "03:44:29", "kind": "arm_start", "arm": "e2e-4b-tpj-vmask-r2", "family": "4b-tpj-vmask"}
+{"t": 1796941278, "time": "03:51:18", "kind": "arm_end", "arm": "e2e-4b-tpj-vmask-r2", "family": "4b-tpj-vmask", "rc": 0, "core": 20, "probes": 3, "tasks": 37, "seconds": 408}
+{"t": 1796941280, "time": "03:51:20", "kind": "arm_start", "arm": "e2e-4b-tpj-vmask-r3", "family": "4b-tpj-vmask"}
+{"t": 1796941698, "time": "03:58:18", "kind": "arm_end", "arm": "e2e-4b-tpj-vmask-r3", "family": "4b-tpj-vmask", "rc": 0, "core": 21, "probes": 3, "tasks": 37, "seconds": 418}
+{"t": 1796941700, "time": "03:58:20", "kind": "arm_start", "arm": "e2e-4b-tpj-vmask-r4", "family": "4b-tpj-vmask"}
+{"t": 1796942118, "time": "04:05:17", "kind": "arm_end", "arm": "e2e-4b-tpj-vmask-r4", "family": "4b-tpj-vmask", "rc": 0, "core": 20, "probes": 3, "tasks": 37, "seconds": 418}
+{"t": 1796942120, "time": "04:05:19", "kind": "arm_start", "arm": "e2e-4b-tpj-vmask-r5", "family": "4b-tpj-vmask"}
+{"t": 1796942540, "time": "04:12:20", "kind": "arm_end", "arm": "e2e-4b-tpj-vmask-r5", "family": "4b-tpj-vmask", "rc": 0, "core": 20, "probes": 3, "tasks": 37, "seconds": 420}
+{"t": 1796942540, "time": "04:12:20", "kind": "phase", "phase": "P5"}
+{"t": 1796942542, "time": "04:12:22", "kind": "arm_start", "arm": "e2e-9b-tpj-vmask-r1", "family": "9b-tpj-vmask"}
+{"t": 1796943914, "time": "04:35:14", "kind": "arm_end", "arm": "e2e-9b-tpj-vmask-r1", "family": "9b-tpj-vmask", "rc": 0, "core": 23, "probes": 5, "tasks": 37, "seconds": 1372}
+{"t": 1796943916, "time": "04:35:16", "kind": "arm_start", "arm": "e2e-9b-tpj-vmask-r2", "family": "9b-tpj-vmask"}
+{"t": 1796945273, "time": "04:57:53", "kind": "arm_end", "arm": "e2e-9b-tpj-vmask-r2", "family": "9b-tpj-vmask", "rc": 0, "core": 23, "probes": 5, "tasks": 37, "seconds": 1357}
+{"t": 1796945276, "time": "04:57:55", "kind": "arm_start", "arm": "e2e-9b-tpj-vmask-r3", "family": "9b-tpj-vmask"}
+{"t": 1796946673, "time": "05:21:12", "kind": "arm_end", "arm": "e2e-9b-tpj-vmask-r3", "family": "9b-tpj-vmask", "rc": 0, "core": 23, "probes": 5, "tasks": 37, "seconds": 1397}
+{"t": 1796946675, "time": "05:21:14", "kind": "arm_start", "arm": "e2e-9b-tpj-raw-r1", "family": "9b-tpj-raw"}
+{"t": 1796947756, "time": "05:39:16", "kind": "arm_end", "arm": "e2e-9b-tpj-raw-r1", "family": "9b-tpj-raw", "rc": 0, "core": 21, "probes": 2, "tasks": 37, "seconds": 1082}
+{"t": 1796947756, "time": "05:39:16", "kind": "phase", "phase": "P6"}
+{"t": 1796947758, "time": "05:39:18", "kind": "arm_start", "arm": "e2e-tp-tpj-vmask-r1", "family": "tp-tpj-vmask"}
+{"t": 1796948457, "time": "05:50:57", "kind": "arm_end", "arm": "e2e-tp-tpj-vmask-r1", "family": "tp-tpj-vmask", "rc": -15, "core": 3, "probes": 0, "tasks": 20, "seconds": 699}
+{"t": 1796948462, "time": "05:51:02", "kind": "tp_judge_up"}
+{"t": 1796948465, "time": "05:51:04", "kind": "arm_start", "arm": "e2e-tp-tpj-vmask-r2", "family": "tp-tpj-vmask"}
+{"t": 1796947882, "time": "05:41:22", "kind": "tp_server_oom_killed"}
+{"t": 1796950184, "time": "06:19:44", "kind": "arm_end", "arm": "e2e-tp-tpj-vmask-r2", "family": "tp-tpj-vmask", "rc": 0, "core": 22, "probes": 5, "tasks": 37, "seconds": 1720}
+{"t": 1796950186, "time": "06:19:46", "kind": "arm_start", "arm": "e2e-tp-tpj-vmask-r3", "family": "tp-tpj-vmask"}
+{"t": 1796952031, "time": "06:50:30", "kind": "arm_end", "arm": "e2e-tp-tpj-vmask-r3", "family": "tp-tpj-vmask", "rc": 0, "core": 22, "probes": 5, "tasks": 37, "seconds": 1845}
+{"t": 1796952031, "time": "06:50:30", "kind": "phase", "phase": "P7"}
+{"t": 1796952033, "time": "06:50:33", "kind": "arm_start", "arm": "e2e-2b-tpj-vmask-r1", "family": "2b-tpj-vmask"}
+{"t": 1796952171, "time": "06:52:51", "kind": "arm_end", "arm": "e2e-2b-tpj-vmask-r1", "family": "2b-tpj-vmask", "rc": 0, "core": 13, "probes": 2, "tasks": 37, "seconds": 138}
+{"t": 1796952173, "time": "06:52:53", "kind": "arm_start", "arm": "e2e-2b-tpj-vmask-r2", "family": "2b-tpj-vmask"}
+{"t": 1796952319, "time": "06:55:19", "kind": "arm_end", "arm": "e2e-2b-tpj-vmask-r2", "family": "2b-tpj-vmask", "rc": 0, "core": 13, "probes": 2, "tasks": 37, "seconds": 146}
+{"t": 1796952321, "time": "06:55:21", "kind": "arm_start", "arm": "e2e-4b-tpj-vmask-rr-r1", "family": "4b-tpj-vmask-rr"}
+{"t": 1796952720, "time": "07:01:59", "kind": "arm_end", "arm": "e2e-4b-tpj-vmask-rr-r1", "family": "4b-tpj-vmask-rr", "rc": 0, "core": 20, "probes": 3, "tasks": 37, "seconds": 398}
+{"t": 1796952722, "time": "07:02:01", "kind": "arm_start", "arm": "e2e-4b-tpj-vmask-rr-r2", "family": "4b-tpj-vmask-rr"}
+{"t": 1796953132, "time": "07:08:52", "kind": "arm_end", "arm": "e2e-4b-tpj-vmask-rr-r2", "family": "4b-tpj-vmask-rr", "rc": 0, "core": 20, "probes": 3, "tasks": 37, "seconds": 411}
+{"t": 1796953132, "time": "07:08:52", "kind": "phase", "phase": "P8"}
+{"t": 1796953134, "time": "07:08:54", "kind": "arm_start", "arm": "e2e-4b-tpj-vmask-r6", "family": "4b-tpj-vmask"}
+{"t": 1796953141, "time": "07:09:01", "kind": "night_start", "deadline": "10:00"}
+{"t": 1796953141, "time": "07:09:01", "kind": "phase", "phase": "P8"}
+{"t": 1796953143, "time": "07:09:03", "kind": "arm_start", "arm": "e2e-4b-tpj-vmask-g-r1", "family": "4b-tpj-vmask-g"}
+{"t": 1796953639, "time": "07:17:18", "kind": "arm_end", "arm": "e2e-4b-tpj-vmask-g-r1", "family": "4b-tpj-vmask-g", "rc": 0, "core": 16, "probes": 1, "tasks": 37, "seconds": 496}
+{"t": 1796953641, "time": "07:17:20", "kind": "arm_start", "arm": "e2e-sonnet-tpj-raw-r1", "family": "sonnet-tpj-raw"}
+{"t": 1796953945, "time": "07:22:24", "kind": "arm_end", "arm": "e2e-sonnet-tpj-raw-r1", "family": "sonnet-tpj-raw", "rc": 0, "core": 26, "probes": 7, "tasks": 37, "seconds": 304}
+{"t": 1796953947, "time": "07:22:26", "kind": "arm_start", "arm": "e2e-4b-tpj-raw-g-r1", "family": "4b-tpj-raw-g"}
+{"t": 1796954380, "time": "07:29:40", "kind": "arm_end", "arm": "e2e-4b-tpj-raw-g-r1", "family": "4b-tpj-raw-g", "rc": 0, "core": 18, "probes": 1, "tasks": 37, "seconds": 434}
+{"t": 1796954382, "time": "07:29:42", "kind": "arm_start", "arm": "e2e-haiku-tpj-raw-r1", "family": "haiku-tpj-raw"}
+{"t": 1796954700, "time": "07:34:59", "kind": "arm_end", "arm": "e2e-haiku-tpj-raw-r1", "family": "haiku-tpj-raw", "rc": 0, "core": 25, "probes": 4, "tasks": 37, "seconds": 317}
+{"t": 1796954702, "time": "07:35:01", "kind": "arm_start", "arm": "e2e-4b-tpj-vmask-g-r2", "family": "4b-tpj-vmask-g"}
+{"t": 1796955217, "time": "07:43:37", "kind": "arm_end", "arm": "e2e-4b-tpj-vmask-g-r2", "family": "4b-tpj-vmask-g", "rc": 0, "core": 16, "probes": 1, "tasks": 37, "seconds": 516}
+{"t": 1796955219, "time": "07:43:39", "kind": "arm_start", "arm": "e2e-sonnet-tpj-vmask-r1", "family": "sonnet-tpj-vmask"}
+{"t": 1796955231, "time": "07:43:50", "kind": "night_start", "deadline": "10:00"}
+{"t": 1796955231, "time": "07:43:50", "kind": "phase", "phase": "P8"}
+{"t": 1796955233, "time": "07:43:52", "kind": "arm_start", "arm": "e2e-4bgguf-mac-tpj-vmask-r1", "family": "4bgguf-mac-tpj-vmask"}
+{"t": 1796955850, "time": "07:54:10", "kind": "arm_end", "arm": "e2e-4bgguf-mac-tpj-vmask-r1", "family": "4bgguf-mac-tpj-vmask", "rc": 0, "core": 22, "probes": 5, "tasks": 37, "seconds": 617}
+{"t": 1796955852, "time": "07:54:12", "kind": "arm_start", "arm": "e2e-sonnet-tpj-vmask-r1", "family": "sonnet-tpj-vmask"}
+{"t": 1796956246, "time": "08:00:45", "kind": "arm_end", "arm": "e2e-sonnet-tpj-vmask-r1", "family": "sonnet-tpj-vmask", "rc": 0, "core": 27, "probes": 7, "tasks": 37, "seconds": 394}
+{"t": 1796956248, "time": "08:00:47", "kind": "arm_start", "arm": "e2e-4bgguf-mac-tpj-raw-r1", "family": "4bgguf-mac-tpj-raw"}
+{"t": 1796956794, "time": "08:09:53", "kind": "arm_end", "arm": "e2e-4bgguf-mac-tpj-raw-r1", "family": "4bgguf-mac-tpj-raw", "rc": 0, "core": 20, "probes": 4, "tasks": 37, "seconds": 546}
+{"t": 1796956796, "time": "08:09:55", "kind": "arm_start", "arm": "e2e-4b-tpj-vmask-g-r3", "family": "4b-tpj-vmask-g"}
+{"t": 1796957417, "time": "08:20:17", "kind": "arm_end", "arm": "e2e-4b-tpj-vmask-g-r3", "family": "4b-tpj-vmask-g", "rc": 0, "core": 16, "probes": 1, "tasks": 37, "seconds": 622}
+{"t": 1796957420, "time": "08:20:19", "kind": "arm_start", "arm": "e2e-haiku-tpj-raw-r2", "family": "haiku-tpj-raw"}
+{"t": 1796957424, "time": "08:20:23", "kind": "night_start", "deadline": "10:00"}
+{"t": 1796957424, "time": "08:20:23", "kind": "phase", "phase": "P8"}
+{"t": 1796957426, "time": "08:20:25", "kind": "arm_start", "arm": "e2e-4b8-tpj-vmask-r1", "family": "4b8-tpj-vmask"}
+{"t": 1796958156, "time": "08:32:35", "kind": "arm_end", "arm": "e2e-4b8-tpj-vmask-r1", "family": "4b8-tpj-vmask", "rc": 0, "core": 21, "probes": 5, "tasks": 37, "seconds": 730}
+{"t": 1796958158, "time": "08:32:37", "kind": "arm_start", "arm": "e2e-4b8-tpj-raw-r1", "family": "4b8-tpj-raw"}
+{"t": 1796958819, "time": "08:43:38", "kind": "arm_end", "arm": "e2e-4b8-tpj-raw-r1", "family": "4b8-tpj-raw", "rc": 0, "core": 16, "probes": 3, "tasks": 37, "seconds": 661}
+{"t": 1796958821, "time": "08:43:40", "kind": "arm_start", "arm": "e2e-sonnet-tpj-raw-r2", "family": "sonnet-tpj-raw"}
+{"t": 1796958977, "time": "08:46:17", "kind": "arm_end", "arm": "e2e-sonnet-tpj-raw-r2", "family": "sonnet-tpj-raw", "rc": 0, "core": 25, "probes": 5, "tasks": 37, "seconds": 156}
+{"t": 1796958979, "time": "08:46:19", "kind": "arm_start", "arm": "e2e-4b8-tpj-vmask-r2", "family": "4b8-tpj-vmask"}
+{"t": 1796959675, "time": "08:57:55", "kind": "arm_end", "arm": "e2e-4b8-tpj-vmask-r2", "family": "4b8-tpj-vmask", "rc": 0, "core": 21, "probes": 5, "tasks": 37, "seconds": 696}
+{"t": 1796959678, "time": "08:57:57", "kind": "arm_start", "arm": "e2e-4bgguf-mac-tpj-raw-r2", "family": "4bgguf-mac-tpj-raw"}
+{"t": 1796960281, "time": "09:08:01", "kind": "arm_end", "arm": "e2e-4bgguf-mac-tpj-raw-r2", "family": "4bgguf-mac-tpj-raw", "rc": 0, "core": 20, "probes": 4, "tasks": 37, "seconds": 604}
+{"t": 1796960283, "time": "09:08:03", "kind": "arm_start", "arm": "e2e-4b8-tpj-raw-r2", "family": "4b8-tpj-raw"}
+{"t": 1796960952, "time": "09:19:11", "kind": "arm_end", "arm": "e2e-4b8-tpj-raw-r2", "family": "4b8-tpj-raw", "rc": 0, "core": 16, "probes": 3, "tasks": 37, "seconds": 669}
+{"t": 1796960954, "time": "09:19:13", "kind": "arm_start", "arm": "e2e-haiku-tpj-raw-r2", "family": "haiku-tpj-raw"}
+{"t": 1796961408, "time": "09:26:48", "kind": "arm_end", "arm": "e2e-haiku-tpj-raw-r2", "family": "haiku-tpj-raw", "rc": 0, "core": 27, "probes": 4, "tasks": 37, "seconds": 454}
+{"t": 1796961410, "time": "09:26:50", "kind": "arm_start", "arm": "e2e-4b8-tpj-vmask-r3", "family": "4b8-tpj-vmask"}
+{"t": 1796962072, "time": "09:37:52", "kind": "arm_end", "arm": "e2e-4b8-tpj-vmask-r3", "family": "4b8-tpj-vmask", "rc": 0, "core": 21, "probes": 5, "tasks": 37, "seconds": 662}
+{"t": 1796962074, "time": "09:37:54", "kind": "arm_start", "arm": "e2e-4b8-tpj-vmask-r4", "family": "4b8-tpj-vmask"}
+{"t": 1796962813, "time": "09:50:12", "kind": "arm_end", "arm": "e2e-4b8-tpj-vmask-r4", "family": "4b8-tpj-vmask", "rc": 0, "core": 20, "probes": 4, "tasks": 37, "seconds": 739}
+{"t": 1796962813, "time": "09:50:12", "kind": "phase", "phase": "P9"}
+{"t": 1796962818, "time": "09:50:18", "kind": "night_end"}

@@ -1,0 +1,5 @@
+switched at 07:09
+07:09:01 night start, deadline 10:00
+07:09:01 ==== phase P8 (repeats until the deadline)
+07:09:03 start e2e-4b-tpj-vmask-g-r1
+./switch_fill.sh: line 13:  2285 Terminated: 15          nohup caffeinate -dimsu core/.venv/bin/python benchmarks/slm_seat/e2e/night.py --deadline 10:00 --start-phase P8 --fill 4b-tpj-vmask-g,sonnet-tpj-raw,4b-tpj-raw-g,haiku-tpj-raw,4b-tpj-vmask-g,sonnet-tpj-vmask,tp-tpj-vmask,4b-tpj-raw-g,9b-tpj-vmask,4b-tpj-vmask-g > $R/night.log 2>&1

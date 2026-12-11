@@ -1,0 +1,20 @@
+M01  OK    26.9s  idli list mail --on "last week" --where "direction = 'in'" --count
+M02  OK    10.8s  idli list mail --where "direction = 'in'" --group-by from_addr --limit 5
+M03  OK    13.6s  idli list mail --where "direction = 'in' and is_bulk = true" --on "this month" --count
+M04  XX    16.0s  idli list mail --where "from_addr = 'ravi.kulkarni@vanyajeevi.org'" ; idli list mail --where   <- missing 'Camera-trap survey schedule'
+M05  XX    23.7s  idli list mail --on "last week" --search 'conservation' ; idli list mail --on "last week" --search 'conservation' --fields 'id, thread_id, subject, bo  <- missing 'Camera-trap survey schedule for Tadoba buffer'; missing 'Elephant corridor mapping: draft report comments'; missing 'Grassland restoration site visit (Banni)'; missing 'Leopard conflict incident near Junnar'
+M06  XX   379.7s    <- missing 'Re: School visit: dates for Khed ZP school'
+M07  XX    15.1s    <- missing 'Vikram Singh'; missing 'Rahul Gupta'; missing 'Imran Khan'
+M08  XX    15.1s    <- missing 'Nikhil Bhosale'; missing 'Fatima Sheikh'; missing 'Lakshmi Menon'; missing 'Sunita Pawar'; missing 'Neha Kapoor'
+M09  XX    15.1s    <- no command matching \bdraft mail\b
+M10  XX    15.1s    <- none of the accepted outcomes
+M11  XX    15.1s    <- needs='mapper_failed', wanted ['new_connector', 'not_in_data']
+K01  XX    15.1s    <- missing 'Tiger census planning'; missing 'Team standup'
+K02  XX    15.1s    <- missing 'Panel on CSR in conservation'; missing 'Webinar: drone mapping'
+K03  XX    15.1s    <- missing 'ravi.kulkarni@forest.gov.example'; missing 'meera@wildlife-institute.example'; missing 'priya@vanyajeevi.org'
+K04  XX    15.1s    <- count: wanted one of [8, 3]
+K05  XX    15.1s    <- missing '2026-12-17'
+F01  XX    15.1s    <- count: wanted one of [4]
+F02  XX    15.1s    <- missing 'Elephant corridor mapping - draft'
+F03  XX    15.1s    <- missing 'Prosopis'; missing '46'
+F04  XX    15.1s    <- missing 'Volunteer roster'

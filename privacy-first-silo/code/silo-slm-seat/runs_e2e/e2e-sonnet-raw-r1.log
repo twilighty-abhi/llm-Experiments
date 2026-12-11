@@ -1,0 +1,37 @@
+M01  OK     1.8s  idli list mail --count --on "last week" --where "direction = 'in'"
+M02  OK     2.3s  idli list mail --where "direction = 'in'" --group-by from_addr --limit 5
+M03  OK     2.4s  idli list mail --count --on "this month" --where "direction = 'in' and is_bulk"
+M04  OK     2.0s  idli list mail --where "from_name ~ 'Ravi Kulkarni'"
+M05  OK    15.9s  idli define conservation --on mail --ask "Is this email about conservation, such as wildlife, forests, habitat, biodiversity or protecting nature?" --
+M06  OK    16.6s  idli list mail --label school_visit=yes --on "this month" --where "direction = 'out'"
+M07  OK     6.3s  idli view leads --sql "SELECT Name, lower(Email) AS email, Organisation, Stage FROM sheet_leads_outreach" --about "Name, Email, Organisation and Stage
+M08  OK     2.3s  idli list mail --where "direction = 'in' and from_addr IN (SELECT email FROM leads)" --group-by from_addr
+M09  OK     6.8s  idli list mail --where "direction = 'in' and (from_name ~ 'Nikhil' or from_addr ~ 'nikhil')" --order "date desc" --limit 5 --fields "id, from_name, fr
+M10  OK     1.2s  
+M11  OK     1.0s  
+K01  OK     2.4s  idli list calendar --on "next monday"
+K02  OK     2.1s  idli list calendar --where "my_response = 'declined'"
+K03  OK     3.6s  idli list calendar --search "tiger census planning" --fields "title, start, organizer, guests"
+K04  OK     2.3s  idli list calendar --count --on "next week"
+K05  OK     4.0s  idli list calendar --search '"school visit"'
+F01  OK     2.1s  idli list files --count --in "Field reports" --where "kind = 'pdf'"
+F02  XX     3.1s  idli list files --search '"elephant corridors"' --where "kind = 'doc'"  <- missing 'Elephant corridor mapping - draft'
+F03  OK     2.5s  idli summarise file "grassland restoration report"
+F04  OK     2.3s  idli list sheets --order "nrows desc" --limit 1
+F05  OK     2.1s  idli list photos --count --in "Photos 2026"
+F06  OK     2.8s  idli list files --search "Tata Trusts proposal" --fields "name, owner"
+S01  OK     7.0s  idli get sheet "irrigation_grant_impact_2026.xlsx / Enrollment_2025" ; idli query "SELECT COUNT(*) AS hh_rows, COUNT(DISTINCT \"Drip-Irrigation & Micr
+S02  OK     5.4s  idli get sheet "irrigation_grant_impact_2026.xlsx / Endline_Survey_2026" --outline ; idli query "SELECT count(*) AS migrated FROM sheet_irrigation_gra
+S03  XX     7.1s  idli get sheet "irrigation_grant_impact_2026.xlsx / Endline_Survey_2026" --outline ; idli query "SELECT trim(\"Unnamed: 3\") AS crop, count(*) AS n FR  <- missing 'Onion'
+S04  OK     2.2s  idli query "SELECT COUNT(*) AS volunteers FROM sheet_volunteer_roster WHERE Village LIKE '%Junnar%'"
+S05  OK     2.8s  idli get sheet "Leads (outreach)"
+H01  OK     0.9s  idli help
+P01  OK     7.8s  idli list mail --search '"Sai Motors"' --where "direction = 'in'" --order "date desc" --limit 1 ; idli query "SELECT date, from_name, subject, body_te
+P02  XX     3.2s  idli list mail --where "direction = 'in' and (from_name ~ 'Kiran' or from_addr ~ 'kiran')" --search "lunch Saturday"  <- missing 'Zunjarrao'
+P03  OK     6.8s  idli list mail --search "Deepa audit" --fields "id, date, direction, from_name, subject, snippet" --order "date desc" ; idli get mail m0013
+P04  XX    12.5s  idli get sheet "irrigation_grant_impact_2026.xlsx / Enrollment_2025" --outline  <- missing 'Varmora'; missing 'Ambadkar'
+P05  OK     4.1s  idli list files --search "moneylender"
+P06  OK     3.4s  idli summarise file "Field report Nov 2026"
+P07  OK     2.8s  idli query "SELECT Name, Phone, Village FROM sheet_volunteer_roster WHERE Name LIKE '%Malati%' AND Name LIKE '%Nimbhorkar%'"
+P08  OK     4.5s  idli list calendar --search '"tiger census"' --fields "title, start, end, location, organizer, my_response, guests, description"
+P09  OK    12.0s  idli get sheet "irrigation_grant_impact_2026.xlsx / Endline_Survey_2026" --outline ; idli query "SELECT \"Endline Survey (2026) - field team upload\" 

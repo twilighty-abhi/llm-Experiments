@@ -13,8 +13,13 @@ gets it as `format`). Each call is logged (seconds, tokens) to --log.
 
     python model_proxy.py --port 8291 --backend mlx:mlx-community/Qwen3.5-9B-4bit --log calls.jsonl
 """
-import argparse, json, os, re, threading, time, urllib.request
+import argparse, json, os, re, threading, time, urllib.error, urllib.request
 from http.server import BaseHTTPRequestHandler, HTTPServer, ThreadingHTTPServer
+
+import sys as _sys, os as _os
+_sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
+import egress  # noqa: E402  (e2e test: logs every outbound call this proxy makes; no-op unless E2E_EGRESS_LOG is set)
+egress.install()
 
 LOCK = threading.Lock()
 LOG_LOCK = threading.Lock()
@@ -241,6 +246,24 @@ def run_ollama(tag, body, msgs, schema):
     return j['message']['content'], {'in_tok': j.get('prompt_eval_count'), 'out_tok': j.get('eval_count')}
 
 
+def run_openai(base, body, msgs):
+    """Forward to another OpenAI-compatible server (llama-server on the ThinkPad): same messages, same JSON schema
+    (llama-server turns response_format json_schema into a grammar), thinking off."""
+    req = {k: v for k, v in body.items() if k in ('temperature', 'max_tokens', 'response_format', 'repeat_penalty')}
+    req.update(model='local', messages=msgs, stream=False, chat_template_kwargs={'enable_thinking': False})
+    for attempt in range(3):
+        try:
+            r = urllib.request.urlopen(urllib.request.Request(base.rstrip('/') + '/v1/chat/completions', json.dumps(req).encode(),
+                                                              {'Content-Type': 'application/json'}), timeout=900)
+            j = json.load(r)
+            u = j.get('usage') or {}
+            return j['choices'][0]['message']['content'] or '', {'in_tok': u.get('prompt_tokens'), 'out_tok': u.get('completion_tokens')}
+        except urllib.error.URLError:
+            if attempt == 2:
+                raise
+            time.sleep(5 * (attempt + 1))
+
+
 def _anthropic_key():
     for l in open(os.path.expanduser('~/.hermes/.env')):
         if l.startswith('ANTHROPIC_API_KEY='):
@@ -305,6 +328,8 @@ class H(BaseHTTPRequestHandler):
                 txt, st = run_ollama(name, body, msgs, schema)
             elif kind == 'anthropic':
                 txt, st = run_anthropic(name, body, msgs)
+            elif kind == 'openai':
+                txt, st = run_openai(name, body, msgs)
             else:
                 raise ValueError(f'unknown backend {ARGS.backend}')
             err = None

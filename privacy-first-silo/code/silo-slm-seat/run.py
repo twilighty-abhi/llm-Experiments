@@ -109,7 +109,8 @@ def wait_ready(port, proc, timeout=600):
 def start_proxy(port, backend, log, extra=()):
     py = MLX_PY if backend.startswith('mlx:') else sys.executable
     p = subprocess.Popen([py, str(HERE / 'model_proxy.py'), '--port', str(port), '--backend', backend, '--log', str(log),
-                          *extra], stdout=subprocess.DEVNULL, stderr=open(str(log) + '.err', 'a'))
+                          *extra], stdout=subprocess.DEVNULL, stderr=open(str(log) + '.err', 'a'),
+                         env={**os.environ, 'E2E_PROC': f'proxy{port}'})
     wait_ready(port, p)
     return p
 
@@ -121,8 +122,17 @@ def run(a):
     if sbx.exists():
         shutil.rmtree(sbx)
     shutil.copytree(a.pristine, sbx)  # every arm starts from the same store: no definitions, labels or views
-    for f in ('seat_calls.jsonl', 'judge_calls.jsonl', 'results.jsonl'):
+    for f in ('seat_calls.jsonl', 'judge_calls.jsonl', 'results.jsonl', 'egress.jsonl'):
         (out_dir / f).unlink(missing_ok=True)
+    # egress tap (e2e privacy test): every HTTP call from idli and from both proxies is logged before it is sent
+    os.environ.update(E2E_EGRESS_LOG=str(out_dir / 'egress.jsonl'), E2E_ARM=a.arm, E2E_PROC='idli',
+                      E2E_OFFLINE='1' if a.offline else '0')
+    sys.path.insert(0, str(HERE))
+    import egress
+    egress.install()
+    json.dump({'arm': a.arm, 'seat': a.seat, 'seat_args': a.seat_args, 'judge': a.judge, 'judge_args': a.judge_args,
+               'pristine': a.pristine, 'offline': a.offline, 'started': time.strftime('%Y-%m-%d %H:%M:%S')},
+              open(out_dir / 'arm.json', 'w'), indent=1)
     procs = [start_proxy(8291, a.seat, out_dir / 'seat_calls.jsonl', a.seat_args.split()),
              start_proxy(8292, a.judge, out_dir / 'judge_calls.jsonl', a.judge_args.split())]
     try:
@@ -221,7 +231,10 @@ if __name__ == '__main__':
     ap.add_argument('--k', type=int, default=6)
     ap.add_argument('--seat-args', default='', help='extra model_proxy flags, e.g. "--grammar --strict-plan" or "--adapter DIR"')
     ap.add_argument('--pristine', default=str(PRISTINE), help='the sandbox every run copies')
+    ap.add_argument('--offline', action='store_true', help='block every call that leaves your own devices (e2e test)')
+    ap.add_argument('--runs', default=str(RUNS), help='where run directories go')
     a = ap.parse_args()
+    RUNS = Path(os.path.abspath(os.path.expanduser(a.runs)))
     if a.fewshot:
         a.fewshot = os.path.abspath(a.fewshot)
     a.tasks = os.path.abspath(a.tasks)
