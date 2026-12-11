@@ -1,0 +1,1 @@
+Camera trap protocol for tiger and leopard surveys: one trap pair per 2 sq km grid, 40 trap nights, check every 7 days.

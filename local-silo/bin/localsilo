@@ -1,0 +1,4 @@
+#!/bin/sh
+# local-silo from anywhere: bin/localsilo ask "how many emails last week?"
+D=$(cd "$(dirname "$0")/.." && pwd)
+PYTHONPATH="$D${PYTHONPATH:+:$PYTHONPATH}" exec "$D/.venv/bin/python" -m localsilo "$@"
