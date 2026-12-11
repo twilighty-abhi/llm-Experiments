@@ -2,7 +2,7 @@
 
 Owner: Abhi (T4GC), working with Prashanth (T4GC) on **idli / silo** (github.com/bprashanth/silo).
 Period covered: 2026-12-08 → 2026-12-10. Written for another agent picking this up cold.
-Everything referenced lives in this folder (`~/Documents/Projects/llm-experiments/`) unless a path says otherwise.
+Everything referenced lives in this folder (`~/Documents/Projects/llm-experiments/privacy-first-silo/`) unless a path says otherwise.
 
 ---
 
@@ -68,7 +68,7 @@ Current direction (agreed with Prashanth):
 ## 3. Folder map
 
 ```
-llm-experiments/
+privacy-first-silo/
 ├── HANDOFF.md                 ← this file
 ├── README.md                  ← one-page orientation
 ├── FILE_INDEX.md              ← every file with size (generated)
