@@ -71,6 +71,16 @@ class V2(Store):
             rec = agent.ask(self.con, llm.Scripted([f, f]), 'which meetings did I decline this week?')
         self.assertIn('when', rec['rounds'][0]['results'][0]['action'])
 
+    def test_no_zero_hint_on_nonzero_count(self):
+        act = {'do': 'find', 'table': 'events', 'count': True,
+               'where': [{'column': 'my_response', 'op': '=', 'value': 'declined'}]}
+        rec, _ = self.run_with('v2', [{'actions': [act]}, {'answer': 'x'}])
+        self.assertNotIn('0 rows', rec['rounds'][0]['results'][0]['text'])
+        self.assertTrue(agent._empty('a | b\n(0 rows)'))
+        self.assertTrue(agent._empty('count = 0'))
+        self.assertFalse(agent._empty('count = 2'))
+        self.assertFalse(agent._empty('a | b\nx | y\n(1 rows)'))
+
 
 if __name__ == '__main__':
     unittest.main()

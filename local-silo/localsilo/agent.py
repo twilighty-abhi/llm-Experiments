@@ -50,6 +50,7 @@ More rules:
   change something, reply {"cannot": ..., "needs": "cannot_act"}.
 - To write, draft or reply to an email, use draft_mail with the full text. Do not write the email in your answer.
 - To pick out the rows that are about a topic or meaning, use judge.
+- For which, who, what or list questions, show the rows (with the columns that answer it), not only a count.
 - Add only the filters the question asks for. Use "when" only if the question names a time.
 - For a person, match the name with "contains" (from_name, title, Name); never guess an email address. A true/false
   column (bulk, unread) is filtered with "=" and the value "true".
@@ -73,8 +74,9 @@ def prompt_version():
 
 
 def _empty(out):
+    """A find result with no rows: 'count = 0', or a table header followed by '(0 rows)'."""
     s = out.strip()
-    return s == 'count = 0' or len(s.splitlines()) <= 1 or '(0 rows' in s or s.endswith('0 rows.')
+    return s == 'count = 0' or s.endswith('(0 rows)')
 
 
 def ask(con, model, question, history=(), judge_model=None, rounds=ROUNDS, log=None):
