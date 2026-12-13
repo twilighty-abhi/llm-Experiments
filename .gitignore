@@ -1,0 +1,12 @@
+# real data: never commit, anywhere in the repo
+**/SENSITIVE_LOCAL_ONLY/*
+!**/SENSITIVE_LOCAL_ONLY/README.md
+# derived from real data
+privacy-first-silo/code/privacy-harness-spike/bench_irrigation/
+# secrets and environments
+.env
+*.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
