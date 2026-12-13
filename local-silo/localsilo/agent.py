@@ -66,6 +66,9 @@ TIME_WORDS = re.compile(r'(?i)\b(today|tonight|yesterday|tomorrow|week|weeks|wee
                         r'mon|tue|wed|thu|fri|sat|sun|monday|tuesday|wednesday|thursday|friday|saturday|sunday|'
                         r'jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec|january|february|march|april|june|'
                         r'july|august|september|october|november|december|\d{4}-\d{2}|\d{1,2}(st|nd|rd|th))\b')
+EXTRA_V4 = """- To add up a column, use find with "sum": C (the *_num twin for money), with "where" for which rows and
+  "group_by" for totals per value. Never add numbers yourself.
+"""
 DATA_ACTIONS = {'find', 'sql', 'search', 'read', 'summarise', 'judge', 'draft_mail', 'help'}
 
 
@@ -96,6 +99,20 @@ def _verify(model, question, results, draft):
         return None
 
 
+def _recount(runner, a):
+    """v4: after 0 rows, how many rows each filter alone removes, so a stray filter is easy to see."""
+    notes = []
+    for i, w in enumerate(a.get('where') or []):
+        rest = [x for j, x in enumerate(a['where']) if j != i]
+        try:
+            n = runner.run({**{k: v for k, v in a.items() if k not in ('sum', 'group_by', 'columns')}, 'where': rest,
+                            'count': True})
+        except Exception:
+            continue
+        notes.append(f'without {w.get("column")} {w.get("op")} {w.get("value")!r}: {n}')
+    return ('\n(' + '; '.join(notes) + ')') if notes else ''
+
+
 def _few_mail_rows(runner, a):
     if not isinstance(a, dict) or a.get('do') != 'find' or a.get('table') not in ('mail', 'events'):
         return False
@@ -112,9 +129,10 @@ def ask(con, model, question, history=(), judge_model=None, rounds=ROUNDS, log=N
     cat = actions.Catalogue(con)
     runner = actions.Runner(con, cat, judge_model or model)
     menu = cat.menu()
-    v2 = prompt_version() in ('v2', 'v3')
-    v3 = prompt_version() == 'v3'
-    system = SYSTEM + (EXTRA_V2 if v2 else '')
+    v2 = prompt_version() in ('v2', 'v3', 'v4')
+    v3 = prompt_version() in ('v3', 'v4')
+    v4 = prompt_version() == 'v4'
+    system = SYSTEM + (EXTRA_V2 if v2 else '') + (EXTRA_V4 if v4 else '')
     if v2:
         convo = ''.join(f'Earlier question: {h["q"]}\n' + (f'Earlier actions: {h["acts"]}\n' if h.get('acts') else '') +
                         f'Earlier answer: {h["a"]}\n\n' for h in list(history)[-2:])
@@ -159,6 +177,8 @@ def ask(con, model, question, history=(), judge_model=None, rounds=ROUNDS, log=N
                     a = {**a, 'columns': cat.columns(a['table'])}  # a handful of mails/events: show their text too
                 out = runner.run(a)
                 ok = True
+                if v4 and a.get('do') == 'find' and a.get('where') and _empty(out):
+                    out += _recount(runner, a)
                 if v3 and a.get('do') == 'find' and a.get('when') and _empty(out):
                     n = runner.run({**{k: v for k, v in a.items() if k != 'when'}, 'count': True, 'group_by': None})
                     out += f'\n(Without the "when" filter: {n}.)'

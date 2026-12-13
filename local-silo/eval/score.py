@@ -14,8 +14,14 @@ COMMAND_ACTIONS = {r'\bdraft mail\b': 'draft_mail', r'\bhelp\b': 'help'}
 
 
 def numbers(text):
-    return {int(x.replace(',', '')) for x in re.findall(r'(?<![\w.-])\d{1,3}(?:,\d{3})*(?![\d-])', text or '')} | \
-        {int(x) for x in re.findall(r'(?<![\w.-])\d+(?![\d.-])', text or '')}
+    # Indian grouping too: 6,62,000 and 1,23,400 (fixed 2026-12-13; it was graded wrong before). Those are taken out
+    # of the text first, so their pieces (6, 62,000) don't count as numbers of their own.
+    text = text or ''
+    ind = re.compile(r'(?<![\w.,-])\d{1,2}(?:,\d{2})+,\d{3}(?![\d,-])')
+    got = {int(x.replace(',', '')) for x in ind.findall(text)}
+    text = ind.sub(' ', text)
+    return got | {int(x.replace(',', '')) for x in re.findall(r'(?<![\w.-])\d{1,3}(?:,\d{3})*(?![\d-])', text)} | \
+        {int(x) for x in re.findall(r'(?<![\w.-])\d+(?![\d.-])', text)}
 
 
 WORDS = {'zero': 0, 'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5, 'six': 6, 'seven': 7, 'eight': 8,

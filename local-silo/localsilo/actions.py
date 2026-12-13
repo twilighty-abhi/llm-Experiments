@@ -175,6 +175,7 @@ def action_schemas(cat):
         cols = cat.columns(t)
         out.append(_obj({'do': {'type': 'string', 'enum': ['find']}, 'table': {'type': 'string', 'enum': [t]}, **_filters(cat, t),
                          'count': {'type': 'boolean'}, 'group_by': _enum(cols), 'order_by': _enum(cols),
+                         **({'sum': _enum(cols)} if os.environ.get('LOCALSILO_PROMPT') == 'v4' else {}),
                          'descending': {'type': 'boolean'}, 'limit': {'type': 'integer', 'minimum': 1, 'maximum': 200},
                          'columns': {'type': 'array', 'items': _enum(cols), 'maxItems': 8}},
                         ['do', 'table']))
@@ -313,6 +314,20 @@ class Runner:
         t = self._table(a)
         cols = self.cat.columns(t)
         where, params = _where(self.cat, t, a)
+        if a.get('sum'):  # v4: the code adds up, not the model
+            c = a['sum']
+            if c not in cols:
+                raise ActionError(f'no column {c!r} in {t}')
+            num = f'TRY_CAST({_q(c)} AS DOUBLE)'
+            if a.get('group_by') in cols:
+                g = a['group_by']
+                cur = self.con.execute(f'SELECT {_q(g)}, sum({num}) AS total, count(*) AS n FROM "{t}"{where} GROUP BY 1 '
+                                       f'ORDER BY total DESC NULLS LAST LIMIT {int(a.get("limit") or 30)}', params)
+                return render_rows([g, f'sum of {c}', 'rows'], cur.fetchall())
+            tot, n, bad = self.con.execute(f'SELECT sum({num}), count(*), count(*) FILTER (WHERE {num} IS NULL AND '
+                                           f'{_q(c)} IS NOT NULL) FROM "{t}"{where}', params).fetchone()
+            tot = int(tot) if tot is not None and float(tot).is_integer() else tot
+            return f'sum of {c} = {tot} over {n} rows' + (f' ({bad} values were not numbers)' if bad else '')
         if a.get('count') and not a.get('group_by'):
             n = self.con.execute(f'SELECT count(*) FROM "{t}"{where}', params).fetchone()[0]
             return f'count = {n}'
@@ -431,13 +446,19 @@ class Runner:
         note = f' (only the first {JUDGE_MAX} of more were judged)' if len(rows) > JUDGE_MAX else ''
         schema = {'type': 'object', 'properties': {'answer': {'type': 'string', 'enum': ['yes', 'no']}},
                   'required': ['answer'], 'additionalProperties': False}
-        yes = []
+        yes, unread = [], 0
         for r in rows[:JUDGE_MAX]:
             rec = '\n'.join(f'{c}: {str(v)[:700]}' for c, v in zip(cols, r) if v not in (None, ''))
-            got = self.judge_model.json([{'role': 'user', 'content':
-                f'Question: {a.get("question")}\n\nRecord:\n{rec}\n\nAnswer yes or no for this record.'}], schema, 8)
+            try:  # 24 tokens: with 8, '{\n  "answer": "yes"}' was cut off and the whole judge failed (fixed 2026-12-13)
+                got = self.judge_model.json([{'role': 'user', 'content':
+                    f'Question: {a.get("question")}\n\nRecord:\n{rec}\n\nAnswer yes or no for this record.'}], schema, 24)
+            except Exception:
+                unread += 1
+                continue
             if got.get('answer') == 'yes':
                 yes.append(r)
+        if unread:
+            note += f' ({unread} rows could not be judged)'
         show = [c for c in cols if c not in ('body', 'description')] or cols
         idx = [cols.index(c) for c in show]
         return (f'judged {min(len(rows), JUDGE_MAX)} rows{note}; {len(yes)} answered yes:\n' +

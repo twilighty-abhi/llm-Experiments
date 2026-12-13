@@ -120,6 +120,25 @@ class V2(Store):
             rec = agent.ask(self.con, llm.Scripted([f, f, f]), 'what did Sai Motors say?')
         self.assertIn('body', rec['rounds'][0]['results'][0]['action']['columns'])
 
+    def test_v4_sum_and_recount(self):
+        from localsilo import actions
+        with env(LOCALSILO_PROMPT='v4'):
+            cat = actions.Catalogue(self.con)
+            sheet = [t for t in cat.tables if 'enrollment' in t][0]
+            num = [c for c in cat.columns(sheet) if c.endswith('_num')][0]
+            out = actions.Runner(self.con, cat).run({'do': 'find', 'table': sheet, 'sum': num})
+            self.assertTrue(out.startswith(f'sum of {num} = '))
+            self.assertIn('sum', [p for s_ in actions.action_schemas(cat) for p in s_['properties']
+                                  if s_['properties']['do']['enum'] == ['find']])
+            act = {'do': 'find', 'table': 'events', 'when': 'next_monday',
+                   'where': [{'column': 'my_response', 'op': 'is_empty', 'value': ''}]}
+            rec = agent.ask(self.con, llm.Scripted([{'actions': [act]}, {'answer': 'x'}]),
+                            'what meetings do I have next monday?')
+            self.assertIn("without my_response is_empty", rec['rounds'][0]['results'][0]['text'])
+        with env(LOCALSILO_PROMPT='v2'):
+            self.assertNotIn('sum', [p for s_ in actions.action_schemas(actions.Catalogue(self.con)) for p in s_['properties']
+                                     if s_['properties']['do']['enum'] == ['find']])
+
 
 if __name__ == '__main__':
     unittest.main()
