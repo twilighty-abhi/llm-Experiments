@@ -77,8 +77,10 @@ class Model:
             raise ModelError(f'model at {self.url} did not answer: {last}')
         txt = out['choices'][0]['message'].get('content') or ''
         usage = out.get('usage') or {}
+        tm = out.get('timings') or {}  # llama-server: prompt_ms (reading), predicted_ms (generating), cache_n
         self.calls.append({'seconds': round(time.time() - t0, 2), 'in_tok': usage.get('prompt_tokens'),
-                           'out_tok': usage.get('completion_tokens')})
+                           'out_tok': usage.get('completion_tokens'), 'prompt_ms': tm.get('prompt_ms'),
+                           'gen_ms': tm.get('predicted_ms'), 'cached_tok': tm.get('cache_n')})
         return parse(txt)
 
 

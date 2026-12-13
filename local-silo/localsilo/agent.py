@@ -5,6 +5,8 @@ answers. The last round may only answer. A failed action's error goes back to th
 correct itself in the next round. Nothing here sends anything anywhere but the local model.
 """
 import json
+import os
+import re
 import time
 
 from . import actions
@@ -39,24 +41,63 @@ rows. In the answer, state the facts from the results: exact names, emails, numb
 Do not answer from memory, and do not say you did something you did not do.
 """
 
+# v2 (2026-12-13): rules from the first real-model run's misses. Chosen with LOCALSILO_PROMPT=v2; v1 stays the default
+# so runs that started earlier keep the same behaviour.
+EXTRA_V2 = """
+More rules:
+- Your sources are only this mail, calendar, Drive files and spreadsheets. If the question is about anything else
+  (Slack, WhatsApp, phone calls, the web), reply {"cannot": ..., "needs": "new_connector"}. To send, delete or
+  change something, reply {"cannot": ..., "needs": "cannot_act"}.
+- To write, draft or reply to an email, use draft_mail with the full text. Do not write the email in your answer.
+- To pick out the rows that are about a topic or meaning, use judge.
+- Add only the filters the question asks for. Use "when" only if the question names a time.
+- look shows the columns and a few example values, not all rows. Never answer a count or a list from look: use find,
+  sql or judge.
+- A question that compares two sources (for example people in a sheet against who wrote you mail) needs one sql that
+  joins or filters one by the other.
+- If a result has 0 rows, check whether a filter was not asked for, and try again without it before answering.
+- Answer only with what the results show. For a follow-up question, keep the earlier question's subject and filters.
+"""
+DATA_ACTIONS = {'find', 'sql', 'search', 'read', 'summarise', 'judge', 'draft_mail', 'help'}
+
+
+def prompt_version():
+    return os.environ.get('LOCALSILO_PROMPT', 'v1')
+
+
+def _empty(out):
+    s = out.strip()
+    return s == 'count = 0' or len(s.splitlines()) <= 1 or '(0 rows' in s or s.endswith('0 rows.')
+
 
 def ask(con, model, question, history=(), judge_model=None, rounds=ROUNDS, log=None):
     cat = actions.Catalogue(con)
     runner = actions.Runner(con, cat, judge_model or model)
     menu = cat.menu()
-    convo = ''.join(f'Earlier question: {h["q"]}\nEarlier answer: {h["a"]}\n\n' for h in list(history)[-2:])
+    v2 = prompt_version() in ('v2', 'v3')
+    system = SYSTEM + (EXTRA_V2 if v2 else '')
+    if v2:
+        convo = ''.join(f'Earlier question: {h["q"]}\n' + (f'Earlier actions: {h["acts"]}\n' if h.get('acts') else '') +
+                        f'Earlier answer: {h["a"]}\n\n' for h in list(history)[-2:])
+    else:
+        convo = ''.join(f'Earlier question: {h["q"]}\nEarlier answer: {h["a"]}\n\n' for h in list(history)[-2:])
+    acted = False  # v2: has a data action run yet? (look alone does not count)
     results = []
     record = {'question': question, 'rounds': [], 'answer': None, 'cannot': None, 'needs': None}
     t0 = time.time()
     for rnd in range(rounds):
         first, final = rnd == 0, rnd == rounds - 1
+        must_act = first or (v2 and not acted and not final)
         user = f'{menu}\n\n{convo}Question: {question}'
         if results:
             user += '\n\nResults so far:\n' + '\n\n'.join(results)
             user += ('\n\nNow reply with {"answer": ...}.' if final else
                      '\n\nAct again if you still need something; otherwise reply with {"answer": ...}.')
-        msgs = [{'role': 'system', 'content': SYSTEM}, {'role': 'user', 'content': user}]
-        reply = model.json(msgs, actions.plan_schema(cat, first=first, final=final), max_tokens=900)
+        if must_act and not first:
+            user = user.replace('Act again if you still need something; otherwise reply with {"answer": ...}.',
+                                'You have only looked at columns so far. Now get the data with an action.')
+        msgs = [{'role': 'system', 'content': system}, {'role': 'user', 'content': user}]
+        reply = model.json(msgs, actions.plan_schema(cat, first=must_act, final=final), max_tokens=900)
         step = {'reply': reply, 'results': []}
         record['rounds'].append(step)
         if reply.get('cannot'):
@@ -73,8 +114,14 @@ def ask(con, model, question, history=(), judge_model=None, rounds=ROUNDS, log=N
                 out, ok = f'ERROR: {e}', False
             except Exception as e:  # a bug here must not end the conversation silently
                 out, ok = f'ERROR: {type(e).__name__}: {e}', False
+            if ok and isinstance(a, dict) and a.get('do') in DATA_ACTIONS:
+                acted = True
+            if v2 and ok and isinstance(a, dict) and a.get('do') == 'find' and _empty(out) and (a.get('where') or a.get('when')):
+                out += ('\n(0 rows. If a filter or "when" here was not asked for in the question, try again without '
+                        'it.)')
             step['results'].append({'action': a, 'ok': ok, 'text': out})
             results.append(f'$ {json.dumps(a, ensure_ascii=False)}\n{out}')
+    record['prompt'] = prompt_version()
     record['seconds'] = round(time.time() - t0, 2)
     record['model_calls'] = len(getattr(model, 'calls', []))
     if log:

@@ -54,6 +54,8 @@ SMOKE_MAC = [('mac-4b', '4b', {}), ('mac-4b-tpjudge', '4b', {'judge': TP_URL})]
 SMOKE_TP = [('tp-4b', '4b', {})]
 SCANNER_MODELS = ['knowledgator/gliner-pii-base-v1.0', 'urchade/gliner_multi_pii-v1', 'nvidia/gliner-PII']
 
+MAC_WORKERS = 3  # questions in parallel on the Mac (server has -np 3)
+TP_WORKERS = 2  # the ThinkPad server has -np 2 (one VM was stopped on 2026-12-13 to free memory)
 LOG_LOCK = threading.Lock()
 
 
@@ -115,7 +117,7 @@ class MacServer:
         # the Mac lane. 16k context per slot.
         self.proc = subprocess.Popen(
             [str(MAC_SERVER), '-m', str(GGUF[model]), '--host', '127.0.0.1', '--port', '8090', '-ngl', '99',
-             '-c', '32768', '-np', '2', '--cache-ram', '0', '--jinja', '--chat-template-kwargs',
+             '-c', '49152', '-np', '3', '--cache-ram', '0', '--jinja', '--chat-template-kwargs',
              '{"enable_thinking":false}', '--reasoning-budget', '0', '--no-webui', '--metrics'],
             stdout=log, stderr=subprocess.STDOUT, cwd=str(MAC_SERVER.parent))
         ok = wait_healthy(MAC_URL, 600)
@@ -173,6 +175,11 @@ def run_eval(name, model_url, extra, deadline, smoke):
         args += ['--rounds', str(extra['rounds'])]
     if extra.get('actions'):
         args += ['--actions', extra['actions']]
+    if extra.get('workers', 1) > 1:
+        args += ['--workers', str(extra['workers'])]
+    for k in ('data', 'tasks', 'db', 'oracle_module'):
+        if extra.get(k):
+            args += ['--' + k.replace('_', '-'), str(extra[k])]
     if smoke:
         args += ['--only', 'S04,K01,H01,M07,P05']
     budget = max(60, deadline - time.time())
@@ -192,9 +199,10 @@ def run_eval(name, model_url, extra, deadline, smoke):
     return rc == 0
 
 
-def scanner_phase(deadline):
-    TP_STATE['llama_wanted'] = False
-    tp_llama_down()
+def scanner_phase(deadline, stop_llama=True):
+    if stop_llama:
+        TP_STATE['llama_wanted'] = False
+        tp_llama_down()
     d = OUT / 'scanner'
     d.mkdir(exist_ok=True)
     env = {**os.environ, 'LOCALSILO_SCANNER': TP_SCANNER}
@@ -209,7 +217,7 @@ def scanner_phase(deadline):
             continue
         event('scanner_up', model=m)
         tag = m.split('/')[0]
-        rc, out = sh(f'{PY} {ROOT}/eval/scanner_eval.py --out {d / tag}', 1800)
+        rc, out = sh(f'LOCALSILO_SCANNER={TP_SCANNER} {PY} {ROOT}/eval/scanner_eval.py --out {d / tag}', 1800)
         (d / f'{tag}.log').write_text(out)
         try:
             res = json.loads(out[out.index('{'):out.rindex('}') + 1])
@@ -238,6 +246,7 @@ def lane(name, jobs, fill, deadline, smoke, mac):
             job = fill[i % len(fill)]
             i += 1
         jname, model, extra = job
+        extra = {'workers': MAC_WORKERS if name == 'mac' else TP_WORKERS, **extra}
         if jname == 'scanner':
             scanner_phase(deadline)
             continue

@@ -1,0 +1,57 @@
+"""v2 agent rules (LOCALSILO_PROMPT=v2), with a scripted model: no answering from look alone, the 0-row hint,
+earlier actions passed to follow-ups. v1 must stay unchanged."""
+import unittest
+
+from localsilo import agent, llm
+from test_localsilo import Store, env
+
+LOOK = {'do': 'look', 'table': 'events'}
+EMPTY = {'do': 'find', 'table': 'events', 'when': 'next_monday', 'count': True,
+         'where': [{'column': 'my_response', 'op': 'is_empty', 'value': ''}]}
+
+
+class V2(Store):
+    def run_with(self, version, replies):
+        seen = []
+
+        def wrap(r):
+            def f(msgs, schema):
+                seen.append((msgs, schema))
+                return r
+            return f
+        with env(LOCALSILO_PROMPT=version):
+            rec = agent.ask(self.con, llm.Scripted([wrap(r) for r in replies]), 'what meetings do I have next monday?')
+        return rec, seen
+
+    def test_look_then_answer_is_forced_to_act_in_v2(self):
+        rec, seen = self.run_with('v2', [{'actions': [LOOK]}, {'actions': [EMPTY]}, {'answer': 'none'}])
+        schema2 = seen[1][1]
+        self.assertFalse(any('answer' in o.get('properties', {}) for o in schema2['anyOf']))
+        self.assertIn('only looked at columns', seen[1][0][1]['content'])
+
+    def test_v1_unchanged(self):
+        rec, seen = self.run_with('v1', [{'actions': [LOOK]}, {'answer': 'none'}])
+        self.assertTrue(any('answer' in o.get('properties', {}) for o in seen[1][1]['anyOf']))
+        self.assertEqual(rec['answer'], 'none')
+        self.assertNotIn('More rules', seen[0][0][0]['content'])
+
+    def test_zero_rows_hint(self):
+        rec, _ = self.run_with('v2', [{'actions': [EMPTY]}, {'answer': 'none'}])
+        self.assertIn('try again without', rec['rounds'][0]['results'][0]['text'])
+        rec, _ = self.run_with('v1', [{'actions': [EMPTY]}, {'answer': 'none'}])
+        self.assertNotIn('try again without', rec['rounds'][0]['results'][0]['text'])
+
+    def test_followup_sees_earlier_actions(self):
+        seen = []
+
+        def f(msgs, schema):
+            seen.append(msgs[1]['content'])
+            return {'answer': 'x'} if len(seen) > 1 else {'actions': [EMPTY]}
+        with env(LOCALSILO_PROMPT='v2'):
+            agent.ask(self.con, llm.Scripted([f, f]), 'only the ones I sent',
+                      history=[{'q': 'school visit mails?', 'a': 'two', 'acts': '[{"do": "find"}]'}])
+        self.assertIn('Earlier actions', seen[0])
+
+
+if __name__ == '__main__':
+    unittest.main()

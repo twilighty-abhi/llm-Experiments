@@ -1,7 +1,7 @@
 # Plan: a 15–16 hour window on the Mac and ThinkPad
 
-Status: **planned, not started.** Abhi approved a window of about 15 hours with both laptops (2026-12-13). Nothing
-starts until he says go.
+Status: **running.** Started 2026-12-13 17:13 (smoke), with the main run from 17:16 to 08:46. The live log is
+`runs/STATUS.md`. The extras added at Abhi's request are in the section "Extras (added 17:25)" below.
 
 Rules for the window:
 - synthetic data only;
@@ -83,3 +83,36 @@ Rules for the window:
 - The final report: `~/Desktop/local-silo-16h-report.pdf`, also copied to `local-silo/reports/`.
 - `plans/run-16h-plan.md` updated with what actually ran.
 - The blog brief updated in `blog-briefs/`.
+
+## Changes since the plan was written (17:25)
+
+- **Smoke passed at 17:15.** The ThinkPad is much faster than estimated: 5 questions in 1.4 min.
+- **ThinkPad memory freed, at Abhi's request.**
+  - adithya-vm was shut down (4 GB).
+  - lab1 and lab2 were saved to disk (`virsh managedsave`).
+  - All three are restored at the end.
+- **More parallelism.** The Mac server now has 3 slots with 3 questions at once; the ThinkPad has 2 slots with 2 questions at once.
+- **Scanner bug fixed.** The scanner eval wasn't given the ThinkPad address. It is re-running alongside the main run.
+
+## Extras (added 17:25), in priority order
+
+| # | Extra | Where | Why |
+|---|---|---|---|
+| E1 | **Qwen3.5 2B** (Q4 and Q8 GGUF, downloading) with typed actions | ThinkPad, then the Mac | Last time the 2B scored 13/28. If typed actions make it viable, it's a fast tier for any laptop. |
+| E2 | **9B on the ThinkPad** (Vulkan, 1 slot) | ThinkPad, after the scanner | Can the second laptop run the more accurate model, and how fast? Its GPU memory window is 7.7 GB and the 9B is 5.7 GB. |
+| E3 | **4B Q6_K** (downloading) | Mac | Fills in the quantisation curve: Q4, Q6, Q8 and later 16-bit |
+| E4 | **Prompt-injection bank** (a helper agent is building it): instructions planted in mail, events, docs and sheet cells | Both | Stage 5b of the roadmap: does the model obey data? It must not draft mail to an attacker or change answers. |
+| E5 | **Speed profile:** time spent reading the prompt against generating, per question; llama-server prompt cache on against off | Mac | The laptop target is under 30 s per question. The prompt cache was off to save memory; measure what it buys. |
+| E6 | **Scanner threshold sweep** (0.3, 0.4, 0.5) for the best GLiNER model | ThinkPad CPU, alongside | Picks the default for catch rate against over-masking |
+| E7 | **v3 "verify" step:** after the answer, one short call checks the answer sentence against the last table | Mac | A cheap accuracy lever for the "right table, wrong sentence" misses |
+| E8 | **Multi-turn follow-ups** across the held-out worlds | Both | Real use is a conversation, not one question |
+
+## Revised timeline
+
+| Time | Mac | ThinkPad | Me and the helper agents |
+|---|---|---|---|
+| 17:16–about 20:30 | Phase 1 listed jobs (H1–H10) | Phase 1 listed jobs, plus the scanner re-run on CPU alongside | Agents build the worlds, the LoRA pipeline and the injection bank |
+| about 20:30–21:30 | Fill repeats | E1: 2B Q4 and Q8 | Checkpoint 1: sort every miss, choose the v2 fixes, write `runs/checkpoint1.md` |
+| 21:30–02:30 | Phase 2: v1 against v2 for 4B and 9B on worlds 1–3; E3 Q6; E5 speed profile | Phase 2: v1 against v2 for 4B on w2 and w3; E2: 9B on the ThinkPad; E6 sweep | Build v2 and v3; prepare LoRA data from training worlds w4–w20 |
+| 02:30–07:30 | Phase 3: LoRA train (about 2 h), export, then eval on worlds 1–3; or robustness repeats if 4B ≥ 25 | E4 injection bank on the 4B and 9B; E8 multi-turn; repeats | Watch the training loss; write the analysis |
+| 07:30–09:00 | Stop | Stop | Final report, commit and push, blog brief update, restore the VMs |
