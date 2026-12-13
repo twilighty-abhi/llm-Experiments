@@ -175,7 +175,7 @@ def action_schemas(cat):
         cols = cat.columns(t)
         out.append(_obj({'do': {'type': 'string', 'enum': ['find']}, 'table': {'type': 'string', 'enum': [t]}, **_filters(cat, t),
                          'count': {'type': 'boolean'}, 'group_by': _enum(cols), 'order_by': _enum(cols),
-                         **({'sum': _enum(cols)} if os.environ.get('LOCALSILO_PROMPT') == 'v4' else {}),
+                         **({'sum': _enum(cols)} if os.environ.get('LOCALSILO_PROMPT') in ('v4', 'v5') else {}),
                          'descending': {'type': 'boolean'}, 'limit': {'type': 'integer', 'minimum': 1, 'maximum': 200},
                          'columns': {'type': 'array', 'items': _enum(cols), 'maxItems': 8}},
                         ['do', 'table']))
@@ -350,7 +350,7 @@ class Runner:
         cur = self.con.execute(f'SELECT {", ".join(_q(c) for c in show)} FROM "{t}"{where}{order} LIMIT {lim}', params)
         out = render_rows(show, cur.fetchall(), total, limit=lim)
         nums = [c for c in show if c.endswith('_num')]
-        if nums and total and os.environ.get('LOCALSILO_PROMPT') == 'v4':  # v4: totals done by code, not the model
+        if nums and total and os.environ.get('LOCALSILO_PROMPT') in ('v4', 'v5'):  # v4: totals done by code, not the model
             sums = self.con.execute('SELECT ' + ', '.join(f'sum(TRY_CAST({_q(c)} AS DOUBLE))' for c in nums) +
                                     f' FROM "{t}"{where}', params).fetchone()
             parts = [f'{c} = {int(v) if v is not None and float(v).is_integer() else v}' for c, v in zip(nums, sums)]

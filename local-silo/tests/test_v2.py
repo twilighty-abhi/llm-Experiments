@@ -139,6 +139,16 @@ class V2(Store):
             self.assertNotIn('sum', [p for s_ in actions.action_schemas(actions.Catalogue(self.con)) for p in s_['properties']
                                      if s_['properties']['do']['enum'] == ['find']])
 
+    def test_v5_body_added_even_with_columns(self):
+        act = {'do': 'find', 'table': 'mail', 'columns': ['date', 'subject'],
+               'where': [{'column': 'from_name', 'op': 'contains', 'value': 'Sai Motors'}]}
+        with env(LOCALSILO_PROMPT='v5'):
+            rec = agent.ask(self.con, llm.Scripted([{'actions': [act]}, {'answer': 'x'}]), 'what did Sai Motors say?')
+        self.assertIn('body', rec['rounds'][0]['results'][0]['action']['columns'])
+        with env(LOCALSILO_PROMPT='v4'):
+            rec = agent.ask(self.con, llm.Scripted([{'actions': [act]}, {'answer': 'x'}]), 'what did Sai Motors say?')
+        self.assertNotIn('body', rec['rounds'][0]['results'][0]['action']['columns'])
+
 
 if __name__ == '__main__':
     unittest.main()

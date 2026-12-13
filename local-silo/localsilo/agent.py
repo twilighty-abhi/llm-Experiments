@@ -113,10 +113,20 @@ def _recount(runner, a):
     return ('\n(' + '; '.join(notes) + ')') if notes else ''
 
 
-def _few_mail_rows(runner, a):
+def _judge_empty(runner, a):
+    if not any(w.get('op') == 'contains' for w in a.get('where') or []):
+        return False
+    try:
+        return runner.run({'do': 'find', 'table': a['table'], 'where': a['where'], 'when': a.get('when'),
+                           'count': True}).strip() == 'count = 0'
+    except Exception:
+        return False
+
+
+def _few_mail_rows(runner, a, any_columns=False):
     if not isinstance(a, dict) or a.get('do') != 'find' or a.get('table') not in ('mail', 'events'):
         return False
-    if a.get('count') or a.get('group_by') or a.get('columns'):
+    if a.get('count') or a.get('group_by') or (a.get('columns') and not any_columns):
         return False
     try:
         n = runner.run({**a, 'count': True})
@@ -129,9 +139,10 @@ def ask(con, model, question, history=(), judge_model=None, rounds=ROUNDS, log=N
     cat = actions.Catalogue(con)
     runner = actions.Runner(con, cat, judge_model or model)
     menu = cat.menu()
-    v2 = prompt_version() in ('v2', 'v3', 'v4')
-    v3 = prompt_version() in ('v3', 'v4')
-    v4 = prompt_version() == 'v4'
+    v2 = prompt_version() in ('v2', 'v3', 'v4', 'v5')
+    v3 = prompt_version() in ('v3', 'v4', 'v5')
+    v4 = prompt_version() in ('v4', 'v5')
+    v5 = prompt_version() == 'v5'
     system = SYSTEM + (EXTRA_V2 if v2 else '') + (EXTRA_V4 if v4 else '')
     if v2:
         convo = ''.join(f'Earlier question: {h["q"]}\n' + (f'Earlier actions: {h["acts"]}\n' if h.get('acts') else '') +
@@ -173,8 +184,14 @@ def ask(con, model, question, history=(), judge_model=None, rounds=ROUNDS, log=N
                 a = {k: v for k, v in a.items() if k != 'when'}
                 note = '\n(ignored "when": the question names no time.)'
             try:
-                if v3 and _few_mail_rows(runner, a):
-                    a = {**a, 'columns': cat.columns(a['table'])}  # a handful of mails/events: show their text too
+                if v3 and _few_mail_rows(runner, a, any_columns=v5):
+                    text = [c for c in ('body', 'description') if c in cat.columns(a['table'])]
+                    a = {**a, 'columns': (list(dict.fromkeys((a.get('columns') or []) + text))[:8] if v5 and a.get('columns')
+                                          else cat.columns(a['table']))}  # a handful of mails/events: show their text
+                if v5 and isinstance(a, dict) and a.get('do') == 'judge' and _judge_empty(runner, a):
+                    keep = [w for w in a.get('where') or [] if w.get('op') != 'contains']
+                    a = {**a, 'where': keep}
+                    note += '\n(judged without the word filter, which matched no rows.)'
                 out = runner.run(a)
                 ok = True
                 empty = a.get('do') == 'find' and _empty(out)
