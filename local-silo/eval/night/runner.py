@@ -30,7 +30,7 @@ LL = n2.LLAMA_DIR
 GGUF = {'4b': 'Qwen3.5-4B-Q4_K_M.gguf', '4b6': 'Qwen3.5-4B-Q6_K.gguf', '4b8': 'Qwen3.5-4B-Q8_0.gguf',
         '9b': 'Qwen3.5-9B-Q4_K_M.gguf', '2b': 'Qwen3.5-2B-Q4_K_M.gguf', '2b8': 'Qwen3.5-2B-Q8_0.gguf'}
 QLOCK = threading.Lock()
-TP = {'model': None, 'wanted': False}
+TP = {'model': None, 'wanted': False, 'busy': False}
 
 
 def model_path(m):
@@ -69,9 +69,26 @@ class Mac(n2.MacServer):
         return super().ensure(key)
 
 
+def tp_serving():
+    """The file name the ThinkPad server has loaded, or None."""
+    try:
+        with n2.urllib.request.urlopen(n2.TP_URL + '/v1/models', timeout=15) as r:
+            return Path(json.load(r)['data'][0]['id']).name
+    except Exception:
+        return None
+
+
 def tp_ensure(model):
+    TP['busy'] = True  # the watchdog keeps out while the lane switches models (a race on 2026-12-14 01:23)
+    try:
+        return _tp_ensure(model)
+    finally:
+        TP['busy'] = False
+
+
+def _tp_ensure(model):
     path = f'~/e2e-silo/{model_path(model).name}'
-    if TP['model'] == model and n2.healthy(n2.TP_URL):
+    if TP['model'] == model and tp_serving() == model_path(model).name:
         return True
     rc, out = n2.ssh(f'test -s {path} && stat -c %s {path}')
     local = model_path(model).stat().st_size
@@ -83,7 +100,7 @@ def tp_ensure(model):
             return False
     n2.ssh('pkill -x llama-server; sleep 2')
     n2.ssh(f'cd ~/local-silo && exec eval/night/tp_llama.sh {path} > runs/tp_llama.log 2>&1', background=True)
-    ok = n2.wait_healthy(n2.TP_URL, 900)
+    ok = n2.wait_healthy(n2.TP_URL, 900) and tp_serving() == model_path(model).name
     TP['model'] = model if ok else None
     n2.event('tp_llama_up' if ok else 'tp_llama_failed', model=model)
     return ok
@@ -92,7 +109,7 @@ def tp_ensure(model):
 def tp_watchdog(stop):
     while not stop.is_set():
         time.sleep(60)
-        if TP['wanted'] and TP['model'] and not n2.healthy(n2.TP_URL):
+        if TP['wanted'] and TP['model'] and not TP['busy'] and not n2.healthy(n2.TP_URL):
             n2.event('tp_llama_missing_restart', model=TP['model'])
             m, TP['model'] = TP['model'], None
             tp_ensure(m)
