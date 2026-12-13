@@ -1,0 +1,5 @@
+data/
+work/
+adapters/
+.venv-convert/
+scratch*/
