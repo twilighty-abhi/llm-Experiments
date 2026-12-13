@@ -196,8 +196,9 @@ def main():
     mon = subprocess.Popen([n2.PY, str(Path(__file__).parent / 'mac_monitor.py'), '--out', str(n2.OUT / 'mac_monitor.csv'),
                             '--every', '20', '--until', str(deadline + 900)],
                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    n2.ssh(f'pkill -f "tp_monitor[.]sh"; rm -f ~/local-silo/runs/tp_monitor.csv; exec ~/local-silo/eval/night/tp_monitor.sh '
-           f'~/local-silo/runs/tp_monitor.csv 20 {int(deadline + 900)}', background=True)
+    n2.ssh('pkill -f "tp_monitor[.]sh"')
+    n2.ssh(f'exec ~/local-silo/eval/night/tp_monitor.sh '
+           f'~/local-silo/runs/tp_monitor_{a.run}.csv 20 {int(deadline + 900)}', background=True)
     mac = Mac()
     stop = threading.Event()
     threading.Thread(target=tp_watchdog, args=(stop,), daemon=True).start()
@@ -211,7 +212,7 @@ def main():
     TP['wanted'] = False
     n2.ssh('pkill -x llama-server; pkill -f "localsilo[.]scanner_server"; pkill -f "tp_monitor[.]sh"')
     mon.terminate()
-    n2.sh(f'scp -q {n2.TP}:~/local-silo/runs/tp_monitor.csv {n2.OUT}/tp_monitor.csv', 120)
+    n2.sh(f'scp -q {n2.TP}:~/local-silo/runs/tp_monitor_{a.run}.csv {n2.OUT}/tp_monitor.csv', 120)
     n2.event('run_end')
 
 
