@@ -52,6 +52,25 @@ class V2(Store):
                       history=[{'q': 'school visit mails?', 'a': 'two', 'acts': '[{"do": "find"}]'}])
         self.assertIn('Earlier actions', seen[0])
 
+    def test_when_dropped_if_question_names_no_time(self):
+        act = {'do': 'find', 'table': 'events', 'when': 'this_week', 'count': True,
+               'where': [{'column': 'my_response', 'op': '=', 'value': 'declined'}]}
+        seen = []
+
+        def f(msgs, schema):
+            seen.append(1)
+            return {'actions': [act]} if len(seen) == 1 else {'answer': 'x'}
+        with env(LOCALSILO_PROMPT='v2'):
+            rec = agent.ask(self.con, llm.Scripted([f, f]), 'which meetings did I decline?')
+        r = rec['rounds'][0]['results'][0]
+        self.assertNotIn('when', r['action'])
+        self.assertIn('ignored "when"', r['text'])
+        self.assertNotIn('count = 1\n', r['text'][:10])
+        seen.clear()
+        with env(LOCALSILO_PROMPT='v2'):
+            rec = agent.ask(self.con, llm.Scripted([f, f]), 'which meetings did I decline this week?')
+        self.assertIn('when', rec['rounds'][0]['results'][0]['action'])
+
 
 if __name__ == '__main__':
     unittest.main()

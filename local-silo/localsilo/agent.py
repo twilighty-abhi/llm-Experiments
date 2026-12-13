@@ -51,6 +51,8 @@ More rules:
 - To write, draft or reply to an email, use draft_mail with the full text. Do not write the email in your answer.
 - To pick out the rows that are about a topic or meaning, use judge.
 - Add only the filters the question asks for. Use "when" only if the question names a time.
+- For a person, match the name with "contains" (from_name, title, Name); never guess an email address. A true/false
+  column (bulk, unread) is filtered with "=" and the value "true".
 - look shows the columns and a few example values, not all rows. Never answer a count or a list from look: use find,
   sql or judge.
 - A question that compares two sources (for example people in a sheet against who wrote you mail) needs one sql that
@@ -58,6 +60,11 @@ More rules:
 - If a result has 0 rows, check whether a filter was not asked for, and try again without it before answering.
 - Answer only with what the results show. For a follow-up question, keep the earlier question's subject and filters.
 """
+TIME_WORDS = re.compile(r'(?i)\b(today|tonight|yesterday|tomorrow|week|weeks|weekend|month|months|year|years|day|days|'
+                        r'recent|recently|latest|last|next|this|ago|since|until|before|after|upcoming|past|'
+                        r'mon|tue|wed|thu|fri|sat|sun|monday|tuesday|wednesday|thursday|friday|saturday|sunday|'
+                        r'jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec|january|february|march|april|june|'
+                        r'july|august|september|october|november|december|\d{4}-\d{2}|\d{1,2}(st|nd|rd|th))\b')
 DATA_ACTIONS = {'find', 'sql', 'search', 'read', 'summarise', 'judge', 'draft_mail', 'help'}
 
 
@@ -81,6 +88,7 @@ def ask(con, model, question, history=(), judge_model=None, rounds=ROUNDS, log=N
                         f'Earlier answer: {h["a"]}\n\n' for h in list(history)[-2:])
     else:
         convo = ''.join(f'Earlier question: {h["q"]}\nEarlier answer: {h["a"]}\n\n' for h in list(history)[-2:])
+    timed = bool(TIME_WORDS.search(' '.join([question] + [h['q'] for h in list(history)[-2:]])))
     acted = False  # v2: has a data action run yet? (look alone does not count)
     results = []
     record = {'question': question, 'rounds': [], 'answer': None, 'cannot': None, 'needs': None}
@@ -107,6 +115,10 @@ def ask(con, model, question, history=(), judge_model=None, rounds=ROUNDS, log=N
             record['answer'] = reply['answer']
             break
         for a in reply.get('actions') or []:
+            note = ''
+            if v2 and not timed and isinstance(a, dict) and a.get('when'):
+                a = {k: v for k, v in a.items() if k != 'when'}
+                note = '\n(ignored "when": the question names no time.)'
             try:
                 out = runner.run(a)
                 ok = True
@@ -118,7 +130,8 @@ def ask(con, model, question, history=(), judge_model=None, rounds=ROUNDS, log=N
                 acted = True
             if v2 and ok and isinstance(a, dict) and a.get('do') == 'find' and _empty(out) and (a.get('where') or a.get('when')):
                 out += ('\n(0 rows. If a filter or "when" here was not asked for in the question, try again without '
-                        'it.)')
+                        'it. For names and words use "contains", not "=". Do not guess email addresses.)')
+            out += note
             step['results'].append({'action': a, 'ok': ok, 'text': out})
             results.append(f'$ {json.dumps(a, ensure_ascii=False)}\n{out}')
     record['prompt'] = prompt_version()
