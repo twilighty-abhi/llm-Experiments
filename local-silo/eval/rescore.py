@@ -3,6 +3,7 @@
     .venv/bin/python eval/rescore.py runs/n16 runs/night2      # writes <run>/rescored.json next to summary.json
 """
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -14,13 +15,14 @@ import score  # noqa: E402
 
 
 def tasks_for(run):
-    log = run.with_suffix('.log')
-    s = json.loads((run / 'summary.json').read_text())
-    for cand in [s.get('tasks')] + [str(p / 'tasks.json') for p in (ROOT / 'testdata' / 'worlds').rglob('w*')
-                                    if p.name in run.name] + [str(ROOT / 'eval' / 'injection' / 'tasks_injection.json')
-                                                             if 'inj' in run.name else None]:
-        if cand and Path(cand).exists():
-            return cand
+    """The question bank a run used, from its name: '-w21-' means testdata/worlds/w21 (exact match, not a prefix)."""
+    if 'inj' in run.name.split('-'):
+        return str(ROOT / 'eval' / 'injection' / 'tasks_injection.json')
+    m = re.search(r'-(w\d+)-r\d+$', run.name)
+    if m and m.group(1) != 'w1':
+        for p in (ROOT / 'testdata' / 'worlds' / m.group(1), ROOT / 'testdata' / 'worlds' / 'train' / m.group(1)):
+            if (p / 'tasks.json').exists():
+                return str(p / 'tasks.json')
     return str(ROOT / 'eval' / 'tasks.json')
 
 
