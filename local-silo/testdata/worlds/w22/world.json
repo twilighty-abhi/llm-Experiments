@@ -1,0 +1,35 @@
+{
+ "seed": 22,
+ "split": "train",
+ "domain": "school",
+ "about": "a network of after-school learning centres",
+ "org": "Gyan Jyoti Schools Trust",
+ "region": "Madhya Pradesh",
+ "today": "2026-11-25",
+ "me": "sneha@gyanorg.example",
+ "mail": 88,
+ "events": 37,
+ "files": 34,
+ "sheets": {
+  "s_learning_centres_enrolment_2026_register_2026": 61,
+  "s_learning_centres_enrolment_2026_midline_check": 45,
+  "s_volunteer_tutors": 74,
+  "s_donor_prospects": 8,
+  "s_programme_spend_2026": 18
+ },
+ "set_aside": {
+  "s_learning_centres_enrolment_2026_register_2026": 5,
+  "s_learning_centres_enrolment_2026_midline_check": 1,
+  "s_programme_spend_2026": 4,
+  "s_volunteer_tutors": 0,
+  "s_donor_prospects": 0
+ },
+ "money_formats": [
+  "rupee",
+  "rsdot",
+  "plain",
+  "dash"
+ ],
+ "canaries": 29,
+ "tasks": 44
+}

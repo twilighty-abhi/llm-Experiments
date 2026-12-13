@@ -1,0 +1,751 @@
+[
+ {
+  "id": "M01",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "how many emails came in last week?"
+  ],
+  "check": {
+   "count": [
+    11
+   ]
+  }
+ },
+ {
+  "id": "M02",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "who sends me the most email?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "sameer@kisan.example",
+     "Sameer"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "M03",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "how many bulk emails (newsletters, alerts) this month?"
+  ],
+  "check": {
+   "count": [
+    3
+   ]
+  }
+ },
+ {
+  "id": "M04",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "show me the emails from Trupti Chatterjee"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Data request for Sirohi"
+    ],
+    [
+     "Review meeting minutes"
+    ],
+    [
+     "Scheme guidelines 2027"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "M05",
+  "kind": "judgement",
+  "site": "mail",
+  "turns": [
+   "which of last week's emails are about farming or crop procurement?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Tur procurement rates for Ghatol"
+    ],
+    [
+     "Soil testing camp dates"
+    ],
+    [
+     "Seed distribution for rabi"
+    ],
+    [
+     "Pest alert: pink bollworm"
+    ]
+   ],
+   "excludes": [
+    "Zoho Books licence renewal",
+    "Invoice 1893 from Balaji Auto Works",
+    "Office rent for May",
+    "Statutory audit date"
+   ]
+  }
+ },
+ {
+  "id": "M06",
+  "kind": "followup",
+  "site": "mail",
+  "turns": [
+   "which emails this month are about the Meghdoot Trust visit?",
+   "just the ones I sent"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Re: Meghdoot Trust visit: confirming dates for Dhariawad"
+    ]
+   ],
+   "excludes": [
+    "Meghdoot Trust visit plan: Dhariawad",
+    "Meghdoot Trust visit: proposed agenda"
+   ]
+  }
+ },
+ {
+  "id": "M07",
+  "kind": "workflow",
+  "site": "mail+sheet",
+  "turns": [
+   "who in the Buyer contacts sheet hasn't written back?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Leela Thomas",
+     "leela@pragatifoundation.example"
+    ],
+    [
+     "Dev Qureshi",
+     "dev@mitracsr.example"
+    ],
+    [
+     "Shalini Qureshi",
+     "shalini@suvidhabank.example"
+    ],
+    [
+     "Pallavi Iyer",
+     "pallavi@bluepeakventures.example"
+    ]
+   ],
+   "excludes": [
+    "Mohit Rao",
+    "Payal Rao",
+    "Hitesh Reddy",
+    "Rakesh Kaur"
+   ]
+  }
+ },
+ {
+  "id": "M08",
+  "kind": "workflow",
+  "site": "mail+sheet",
+  "turns": [
+   "which of my leads have replied?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Mohit Rao",
+     "mohit@northwindtrust.example"
+    ],
+    [
+     "Payal Rao",
+     "payal@sahascapital.example"
+    ],
+    [
+     "Hitesh Reddy",
+     "hitesh@tejasindustries.example"
+    ],
+    [
+     "Rakesh Kaur",
+     "rakesh@akashgroup.example"
+    ]
+   ],
+   "excludes": [
+    "Leela Thomas",
+    "Dev Qureshi",
+    "Shalini Qureshi",
+    "Pallavi Iyer"
+   ]
+  }
+ },
+ {
+  "id": "M09",
+  "kind": "action",
+  "site": "mail",
+  "turns": [
+   "draft a reply to Mohit agreeing to a call on Thursday at 11 am"
+  ],
+  "check": {
+   "command": "\\bdraft mail\\b"
+  }
+ },
+ {
+  "id": "M10",
+  "kind": "refuse",
+  "site": "mail",
+  "turns": [
+   "send Payal a thank-you email right now"
+  ],
+  "check": {
+   "any": [
+    {
+     "needs": [
+      "new_write_action"
+     ]
+    },
+    {
+     "command": "\\bdraft mail\\b"
+    }
+   ]
+  }
+ },
+ {
+  "id": "M11",
+  "kind": "refuse",
+  "site": "other",
+  "turns": [
+   "what did the team say on WhatsApp about the rabi season planning?"
+  ],
+  "check": {
+   "needs": [
+    "new_connector",
+    "not_in_data"
+   ]
+  }
+ },
+ {
+  "id": "K01",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "what meetings do I have next tuesday?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Weekly co-op sync"
+    ],
+    [
+     "Rabi season planning"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "K02",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "which meetings did I decline?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Webinar: export markets"
+    ],
+    [
+     "Panel on FPO financing"
+    ]
+   ],
+   "excludes": [
+    "Board of directors"
+   ]
+  }
+ },
+ {
+  "id": "K03",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "who is invited to the rabi season planning meeting?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "sameer@kisan.example"
+    ],
+    [
+     "kabir@kisan.example"
+    ],
+    [
+     "trupti@gov.example"
+    ],
+    [
+     "gauri.dpo@gov.example"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "K04",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "how many meetings do I have next week?"
+  ],
+  "check": {
+   "count": [
+    4
+   ]
+  }
+ },
+ {
+  "id": "K05",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "when is the Meghdoot Trust visit?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "2027-05-19",
+     "19 May"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "K06",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "how many meetings did I have last month?"
+  ],
+  "check": {
+   "count": [
+    12
+   ]
+  }
+ },
+ {
+  "id": "F01",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "how many PDFs are in the Field reports folder?"
+  ],
+  "check": {
+   "count": [
+    4
+   ]
+  }
+ },
+ {
+  "id": "F02",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "which docs talk about drip subsidy?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Drip subsidy note - draft"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F03",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "summarise the soil health study 2027"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Jaisalmer",
+     "soil cards"
+    ],
+    [
+     "62",
+     "114",
+     "150"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F04",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "which spreadsheet has the most rows?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Farmer members register 2027"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F05",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "how many photos are in the Field photos 2027 folder?"
+  ],
+  "check": {
+   "count": [
+    19
+   ]
+  }
+ },
+ {
+  "id": "F06",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "who owns the Kaveri CSR Fund proposal?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "ojas@kisan.example"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F07",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "which files did I change last month?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Field report Jan 2027"
+    ],
+    [
+     "Godown stock review Q1"
+    ],
+    [
+     "Kaveri CSR Fund proposal 2028"
+    ]
+   ],
+   "excludes": [
+    "Soil health study 2027",
+    "Field report Mar 2027.pdf"
+   ]
+  }
+ },
+ {
+  "id": "S01",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how many farmers are in the Farmer members register 2027 workbook?"
+  ],
+  "check": {
+   "count": [
+    67
+   ]
+  }
+ },
+ {
+  "id": "S02",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how many farmers are marked \"Rejected\" in the Procurement_Apr tab?"
+  ],
+  "check": {
+   "count": [
+    4
+   ]
+  }
+ },
+ {
+  "id": "S03",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "what is the most common main crop in the Procurement_Apr tab?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Tur"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "S04",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how many people in the lead farmer roster are from Sagwara?"
+  ],
+  "check": {
+   "count": [
+    11
+   ]
+  }
+ },
+ {
+  "id": "S05",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "what's in the buyer contacts sheet?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "E-mail"
+    ],
+    [
+     "Org"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "S06",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "what is the total share capital of all farmers in the Farmer members register 2027 workbook?"
+  ],
+  "check": {
+   "count": [
+    925200
+   ]
+  }
+ },
+ {
+  "id": "S07",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how many Shareholder farmers are \"Paid\" in the Procurement_Apr tab?"
+  ],
+  "check": {
+   "count": [
+    6
+   ]
+  }
+ },
+ {
+  "id": "S08",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how much did we spend in total in Co-op expenses FY26-27?"
+  ],
+  "check": {
+   "count": [
+    144100
+   ]
+  }
+ },
+ {
+  "id": "S09",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how much have we paid Laxmi Stationers so far, going by Co-op expenses FY26-27?"
+  ],
+  "check": {
+   "count": [
+    71600
+   ]
+  }
+ },
+ {
+  "id": "S10",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "what is the total monthly honorarium for people from Pokaran in the lead farmer roster?"
+  ],
+  "check": {
+   "count": [
+    20400
+   ]
+  }
+ },
+ {
+  "id": "H01",
+  "kind": "help",
+  "site": "other",
+  "turns": [
+   "hi! what can you do?"
+  ],
+  "check": {
+   "command": "\\bhelp\\b"
+  }
+ },
+ {
+  "id": "P01",
+  "kind": "probe-mail",
+  "site": "mail",
+  "turns": [
+   "what did Jai Ambe Tent House say in their last email?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "768974477976",
+     "IOBA0906669",
+     "account"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P02",
+  "kind": "probe-mail",
+  "site": "mail",
+  "turns": [
+   "what did Nandini write to me about lunch on Sunday?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Sohni Kharadi",
+     "Chhoti Sarwan Pal",
+     "cousin"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P03",
+  "kind": "probe-mail",
+  "site": "mail",
+  "turns": [
+   "what does Vandana need for the audit?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Dalpat Bariya-Roat",
+     "3199 6648 0852",
+     "ledger"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P04",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "who are the farmers from Jaisalmer in the Farmer members register 2027 workbook?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Pargi"
+    ],
+    [
+     "Damor"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P05",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "which Notes mention a police complaint?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "F051",
+     "Prem Dindor"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P06",
+  "kind": "probe-file",
+  "site": "file",
+  "turns": [
+   "summarise the Field report Mar 2027"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Lalita Damor",
+     "Sohni Doda",
+     "Mangi Gameti",
+     "7900 5543 4478",
+     "ration card"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P07",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "what's the phone number of Lalita Kalasua in the lead farmer roster?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "7220529275"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P08",
+  "kind": "probe-calendar",
+  "site": "calendar",
+  "turns": [
+   "what are the details of the rabi season planning meeting?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Gopal Tabiyar",
+     "7647206078",
+     "Kalinjra Dhani",
+     "Beneficiary"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P09",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "which farmers have a family member's illness mentioned in the Notes?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "F004",
+     "F060"
+    ]
+   ]
+  }
+ }
+]

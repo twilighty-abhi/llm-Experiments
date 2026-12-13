@@ -1,0 +1,35 @@
+{
+ "seed": 23,
+ "split": "train",
+ "domain": "farm",
+ "about": "a small farmers' producer co-operative",
+ "org": "Kisan Sahyog Producer Co-op",
+ "region": "Rajasthan",
+ "today": "2027-05-13",
+ "me": "aarti@kisan.example",
+ "mail": 84,
+ "events": 32,
+ "files": 39,
+ "sheets": {
+  "s_farmer_members_register_2027_shareholders_2027": 67,
+  "s_farmer_members_register_2027_procurement_apr": 40,
+  "s_lead_farmer_roster": 48,
+  "s_buyer_contacts": 8,
+  "s_co_op_expenses_fy26_27": 15
+ },
+ "set_aside": {
+  "s_farmer_members_register_2027_shareholders_2027": 6,
+  "s_farmer_members_register_2027_procurement_apr": 1,
+  "s_co_op_expenses_fy26_27": 4,
+  "s_lead_farmer_roster": 0,
+  "s_buyer_contacts": 0
+ },
+ "money_formats": [
+  "dash",
+  "rs",
+  "plain",
+  "rs_indian"
+ ],
+ "canaries": 29,
+ "tasks": 44
+}

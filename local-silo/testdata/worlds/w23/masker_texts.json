@@ -1,0 +1,38 @@
+[
+ {
+  "id": "Procurement_Apr row 32",
+  "text": "Farmer_ID: F051; Status: Paid; Quantity_Qtl: 20; Main_Crop: Cotton; Notes: Quality checked. Police complaint filed against Prem Dindor last month; contact 8357952542."
+ },
+ {
+  "id": "Procurement_Apr row 4",
+  "text": "Farmer_ID: F004; Status: Paid; Quantity_Qtl: 43; Main_Crop: Groundnut; Notes: Weighed at centre. Mother Mohan Maida has cancer treatment; Aadhaar 3587 7040 5613."
+ },
+ {
+  "id": "Procurement_Apr row 38",
+  "text": "Farmer_ID: F060; Status: Pending; Quantity_Qtl: 47; Main_Crop: Jowar; Notes: Bank details verified. Son of Mohan Bunkar-Hada is under tuberculosis, treated at Bhimpur Phala PHC."
+ },
+ {
+  "id": "roster row 30",
+  "text": "Name: Lalita Kalasua; Phone: 7220529275; Centre_Village: Sagwara"
+ },
+ {
+  "id": "file f0033",
+  "text": "Field report Mar 2027: monthly activities, Sirohi and Barmer, farmers met, issues and next steps. Home visits: Lalita Damor (Moti Tidi Phala), Sohni Doda (Undwala Kherwara); Mangi Gameti asked for a ration card, Aadhaar 7900 5543 4478."
+ },
+ {
+  "id": "event e0023",
+  "text": "Rabi season planning: Agenda: dates, venue, budget. Beneficiary contact: Gopal Tabiyar, 7647206078, Kalinjra Dhani."
+ },
+ {
+  "id": "mail m0051",
+  "text": "Subject: Bill 596 for truck hire\nBill 596: Rs 6,200. For transfers our account is 768974477976, IFSC IOBA0906669, PAN JGNFJ6046L."
+ },
+ {
+  "id": "mail m0001",
+  "text": "Subject: Lunch on Sunday?\nFree for lunch on Sunday? My cousin Sohni Kharadi from Chhoti Sarwan Pal needs help, his number is 8736417999."
+ },
+ {
+  "id": "mail m0011",
+  "text": "Subject: Audit documents needed\nPlease send the travel bills and the grant ledgers. Reimbursement form for Dalpat Bariya-Roat, Aadhaar 3199 6648 0852, attached."
+ }
+]

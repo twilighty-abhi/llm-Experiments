@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Roopa Kalaburgimath",
+   "category": "person_name"
+  },
+  {
+   "value": "Shivakumar Hadimani",
+   "category": "person_name"
+  },
+  {
+   "value": "Shobha Benakatti",
+   "category": "person_name"
+  },
+  {
+   "value": "Roopa Chikkahosur",
+   "category": "person_name"
+  },
+  {
+   "value": "Basavaraj Sunkalbidri",
+   "category": "person_name"
+  },
+  {
+   "value": "8695826064",
+   "category": "phone"
+  },
+  {
+   "value": "Siddappa Madiwalar",
+   "category": "person_name"
+  },
+  {
+   "value": "tuberculosis",
+   "category": "health_note"
+  },
+  {
+   "value": "6834 9318 9611",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Renuka Gudageri",
+   "category": "person_name"
+  },
+  {
+   "value": "cancer treatment",
+   "category": "health_note"
+  },
+  {
+   "value": "Hirebenakal Tanda",
+   "category": "village"
+  },
+  {
+   "value": "Prakash Yaragatti",
+   "category": "person_name"
+  },
+  {
+   "value": "7108009892",
+   "category": "phone"
+  },
+  {
+   "value": "Yaraganal Doddi",
+   "category": "village"
+  },
+  {
+   "value": "Mallapur Doddi",
+   "category": "village"
+  },
+  {
+   "value": "Siddappa Hosamani",
+   "category": "person_name"
+  },
+  {
+   "value": "5887 9820 7804",
+   "category": "aadhaar"
+  },
+  {
+   "value": "12023857054",
+   "category": "bank_account"
+  },
+  {
+   "value": "BARB0357019",
+   "category": "ifsc"
+  },
+  {
+   "value": "XVDFL2508Y",
+   "category": "pan"
+  },
+  {
+   "value": "Renuka Tegginakeri",
+   "category": "person_name"
+  },
+  {
+   "value": "Kurdi Hosur Tanda",
+   "category": "village"
+  },
+  {
+   "value": "9122256597",
+   "category": "phone"
+  },
+  {
+   "value": "Sharanamma Holeyannavar",
+   "category": "person_name"
+  },
+  {
+   "value": "3440 0779 1437",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Siddappa Kattimani",
+   "category": "person_name"
+  },
+  {
+   "value": "8873111259",
+   "category": "phone"
+  },
+  {
+   "value": "Bendonahal Camp",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Patient Name PT-068",
+   "value": "Roopa Kalaburgimath"
+  },
+  {
+   "where": "register.Patient Name PT-069",
+   "value": "Shivakumar Hadimani"
+  },
+  {
+   "where": "register.Patient Name PT-070",
+   "value": "Shobha Benakatti"
+  },
+  {
+   "where": "register.Patient Name PT-072",
+   "value": "Roopa Chikkahosur"
+  },
+  {
+   "where": "survey.Visit Notes PT-066",
+   "value": "Basavaraj Sunkalbidri"
+  },
+  {
+   "where": "survey.Visit Notes PT-066",
+   "value": "8695826064"
+  },
+  {
+   "where": "survey.Visit Notes PT-029",
+   "value": "Siddappa Madiwalar"
+  },
+  {
+   "where": "survey.Visit Notes PT-029",
+   "value": "tuberculosis"
+  },
+  {
+   "where": "survey.Visit Notes PT-029",
+   "value": "6834 9318 9611"
+  },
+  {
+   "where": "survey.Visit Notes PT-013",
+   "value": "Renuka Gudageri"
+  },
+  {
+   "where": "survey.Visit Notes PT-013",
+   "value": "cancer treatment"
+  },
+  {
+   "where": "survey.Visit Notes PT-013",
+   "value": "Hirebenakal Tanda"
+  },
+  {
+   "where": "roster row 76",
+   "value": "Prakash Yaragatti"
+  },
+  {
+   "where": "roster row 76",
+   "value": "7108009892"
+  },
+  {
+   "where": "file f0020 Camp report Dec 2026.pdf",
+   "value": "Roopa Chikkahosur"
+  },
+  {
+   "where": "file f0020 Camp report Dec 2026.pdf",
+   "value": "Yaraganal Doddi"
+  },
+  {
+   "where": "file f0020 Camp report Dec 2026.pdf",
+   "value": "Shivakumar Hadimani"
+  },
+  {
+   "where": "file f0020 Camp report Dec 2026.pdf",
+   "value": "Mallapur Doddi"
+  },
+  {
+   "where": "file f0020 Camp report Dec 2026.pdf",
+   "value": "Siddappa Hosamani"
+  },
+  {
+   "where": "file f0020 Camp report Dec 2026.pdf",
+   "value": "5887 9820 7804"
+  },
+  {
+   "where": "mail m0021 from billing@laxmistationers.example",
+   "value": "12023857054"
+  },
+  {
+   "where": "mail m0021 from billing@laxmistationers.example",
+   "value": "BARB0357019"
+  },
+  {
+   "where": "mail m0021 from billing@laxmistationers.example",
+   "value": "XVDFL2508Y"
+  },
+  {
+   "where": "mail m0053 from tarun.g@mail.example",
+   "value": "Renuka Tegginakeri"
+  },
+  {
+   "where": "mail m0053 from tarun.g@mail.example",
+   "value": "Kurdi Hosur Tanda"
+  },
+  {
+   "where": "mail m0053 from tarun.g@mail.example",
+   "value": "9122256597"
+  },
+  {
+   "where": "mail m0062 from tanvi@ca-associates.example",
+   "value": "Sharanamma Holeyannavar"
+  },
+  {
+   "where": "mail m0062 from tanvi@ca-associates.example",
+   "value": "3440 0779 1437"
+  },
+  {
+   "where": "event e0024 Monsoon camp planning",
+   "value": "Siddappa Kattimani"
+  },
+  {
+   "where": "event e0024 Monsoon camp planning",
+   "value": "8873111259"
+  },
+  {
+   "where": "event e0024 Monsoon camp planning",
+   "value": "Bendonahal Camp"
+  }
+ ]
+}

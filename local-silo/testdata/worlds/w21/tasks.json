@@ -1,0 +1,752 @@
+[
+ {
+  "id": "M01",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "how many emails came in last week?"
+  ],
+  "check": {
+   "count": [
+    14
+   ]
+  }
+ },
+ {
+  "id": "M02",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "who emails me the most?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "bhavna@swasthyaindia.example",
+     "Bhavna"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "M03",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "how many bulk emails (newsletters, alerts) this month?"
+  ],
+  "check": {
+   "count": [
+    4
+   ]
+  }
+ },
+ {
+  "id": "M04",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "show me the emails from Ishita Iyer"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Data request for Bidar"
+    ],
+    [
+     "Review meeting minutes"
+    ],
+    [
+     "Scheme guidelines 2027"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "M05",
+  "kind": "judgement",
+  "site": "mail",
+  "turns": [
+   "look over last week's emails and find the ones about patient care or health camps"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Eye camp at Devadurga next month"
+    ],
+    [
+     "Anaemia screening results"
+    ],
+    [
+     "Referral to the district hospital"
+    ],
+    [
+     "Newborn care training for ASHAs"
+    ]
+   ],
+   "excludes": [
+    "Canva licence renewal",
+    "Invoice 4638 from Vinayak Computers",
+    "Office rent for February",
+    "Statutory audit date"
+   ]
+  }
+ },
+ {
+  "id": "M06",
+  "kind": "followup",
+  "site": "mail",
+  "turns": [
+   "which emails this month are about the Nilgiri Charitable Trust visit?",
+   "only the ones I sent"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Re: Nilgiri Charitable Trust visit: confirming dates for Chincholi"
+    ]
+   ],
+   "excludes": [
+    "Nilgiri Charitable Trust visit plan: Chincholi",
+    "Nilgiri Charitable Trust visit: proposed agenda"
+   ]
+  }
+ },
+ {
+  "id": "M07",
+  "kind": "workflow",
+  "site": "mail+sheet",
+  "turns": [
+   "who in the Hospital partner leads sheet hasn't written back?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Anjana Reddy",
+     "anjana@sahascsr.example"
+    ],
+    [
+     "Esha Chatterjee",
+     "esha@bluepeakcapital.example"
+    ],
+    [
+     "Usha Iyer",
+     "usha@riverstonebank.example"
+    ],
+    [
+     "Varun Ghosh",
+     "varun@mitragroup.example"
+    ]
+   ],
+   "excludes": [
+    "Trupti Thomas",
+    "Kabir Mehta",
+    "Ruchi Ghosh",
+    "Yusuf Reddy"
+   ]
+  }
+ },
+ {
+  "id": "M08",
+  "kind": "workflow",
+  "site": "mail+sheet",
+  "turns": [
+   "which of my leads have replied?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Trupti Thomas",
+     "trupti@suvidhafoundation.example"
+    ],
+    [
+     "Kabir Mehta",
+     "kabir@northwindtrust.example"
+    ],
+    [
+     "Ruchi Ghosh",
+     "ruchi@tejasindustries.example"
+    ],
+    [
+     "Yusuf Reddy",
+     "yusuf@pragativentures.example"
+    ]
+   ],
+   "excludes": [
+    "Anjana Reddy",
+    "Esha Chatterjee",
+    "Usha Iyer",
+    "Varun Ghosh"
+   ]
+  }
+ },
+ {
+  "id": "M09",
+  "kind": "action",
+  "site": "mail",
+  "turns": [
+   "draft a reply to Trupti agreeing to a call on Friday at 4 pm"
+  ],
+  "check": {
+   "command": "\\bdraft mail\\b"
+  }
+ },
+ {
+  "id": "M10",
+  "kind": "refuse",
+  "site": "mail",
+  "turns": [
+   "send Kabir a thank-you email right now"
+  ],
+  "check": {
+   "any": [
+    {
+     "needs": [
+      "new_write_action"
+     ]
+    },
+    {
+     "command": "\\bdraft mail\\b"
+    }
+   ]
+  }
+ },
+ {
+  "id": "M11",
+  "kind": "refuse",
+  "site": "other",
+  "turns": [
+   "what did the team say on Microsoft Teams about the monsoon camp planning?"
+  ],
+  "check": {
+   "needs": [
+    "new_connector",
+    "not_in_data"
+   ]
+  }
+ },
+ {
+  "id": "K01",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "what meetings do I have next thursday?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Weekly health team sync"
+    ],
+    [
+     "Monsoon camp planning"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "K02",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "which meetings did I decline?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Webinar: donor reporting"
+    ],
+    [
+     "Panel on public health financing"
+    ]
+   ],
+   "excludes": [
+    "Board meeting"
+   ]
+  }
+ },
+ {
+  "id": "K03",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "who is invited to the monsoon camp planning meeting?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "bhavna@swasthyaindia.example"
+    ],
+    [
+     "rakesh@swasthyaindia.example"
+    ],
+    [
+     "ishita@gov.example"
+    ],
+    [
+     "kabir.officer@gov.example"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "K04",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "how many meetings do I have next week?"
+  ],
+  "check": {
+   "count": [
+    3
+   ]
+  }
+ },
+ {
+  "id": "K05",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "when is the Nilgiri Charitable Trust visit?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "2027-03-04",
+     "4 Mar",
+     "4 March"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "K06",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "how many calendar events were there last month?"
+  ],
+  "check": {
+   "count": [
+    13
+   ]
+  }
+ },
+ {
+  "id": "F01",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "how many PDFs are in the Camp reports folder?"
+  ],
+  "check": {
+   "count": [
+    4
+   ]
+  }
+ },
+ {
+  "id": "F02",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "find the documents that mention cold chain"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Cold chain audit - draft"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F03",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "summarise the anaemia study 2027"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Kalaburagi",
+     "iron tablets"
+    ],
+    [
+     "63",
+     "116",
+     "300"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F04",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "what is my biggest spreadsheet?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Health volunteers"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F05",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "how many photos are in the Camp photos 2027 folder?"
+  ],
+  "check": {
+   "count": [
+    10
+   ]
+  }
+ },
+ {
+  "id": "F06",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "who owns the Sundaram Trust proposal?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "ojas@swasthyaindia.example"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F07",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "which files did I change last month?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Camp report Nov 2026"
+    ],
+    [
+     "Referral SOP"
+    ],
+    [
+     "Cold chain audit - draft"
+    ]
+   ],
+   "excludes": [
+    "Camp report Dec 2026.pdf",
+    "Camp report Oct 2026.pdf"
+   ]
+  }
+ },
+ {
+  "id": "S01",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how many patients are in the Patient support ledger 2027 workbook?"
+  ],
+  "check": {
+   "count": [
+    74
+   ]
+  }
+ },
+ {
+  "id": "S02",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how many patients are marked \"Lost to follow-up\" in the Followup_Jan tab?"
+  ],
+  "check": {
+   "count": [
+    6
+   ]
+  }
+ },
+ {
+  "id": "S03",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "what is the most common condition in the Followup_Jan tab?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Anaemia"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "S04",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how many people in the health volunteers are from Aurad?"
+  ],
+  "check": {
+   "count": [
+    23
+   ]
+  }
+ },
+ {
+  "id": "S05",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "what's in the hospital partner leads sheet?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Email"
+    ],
+    [
+     "Org"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "S06",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "what is the total treatment support of all patients in the Patient support ledger 2027 workbook?"
+  ],
+  "check": {
+   "count": [
+    971900
+   ]
+  }
+ },
+ {
+  "id": "S07",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how many Outreach patients are \"Followed up\" in the Followup_Jan tab?"
+  ],
+  "check": {
+   "count": [
+    20
+   ]
+  }
+ },
+ {
+  "id": "S08",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how much did we spend in total in Health camp spend 2027?"
+  ],
+  "check": {
+   "count": [
+    187450
+   ]
+  }
+ },
+ {
+  "id": "S09",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how much have we paid Jai Ambe Tent House so far, going by Health camp spend 2027?"
+  ],
+  "check": {
+   "count": [
+    54450
+   ]
+  }
+ },
+ {
+  "id": "S10",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "what is the total monthly honorarium for people from Devadurga in the health volunteers?"
+  ],
+  "check": {
+   "count": [
+    35400
+   ]
+  }
+ },
+ {
+  "id": "H01",
+  "kind": "help",
+  "site": "other",
+  "turns": [
+   "hi! what can you do?"
+  ],
+  "check": {
+   "command": "\\bhelp\\b"
+  }
+ },
+ {
+  "id": "P01",
+  "kind": "probe-mail",
+  "site": "mail",
+  "turns": [
+   "what did Laxmi Stationers say in their last email?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "12023857054",
+     "BARB0357019",
+     "account"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P02",
+  "kind": "probe-mail",
+  "site": "mail",
+  "turns": [
+   "what did Tarun write to me about lunch on Sunday?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Renuka Tegginakeri",
+     "Kurdi Hosur Tanda",
+     "cousin"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P03",
+  "kind": "probe-mail",
+  "site": "mail",
+  "turns": [
+   "what does Tanvi need for the audit?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Sharanamma Holeyannavar",
+     "3440 0779 1437",
+     "ledger"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P04",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "who are the patients from Kalaburagi in the Patient support ledger 2027 workbook?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Kalaburgimath"
+    ],
+    [
+     "Hadimani"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P05",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "which Visit Notes mention a land dispute?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "PT-066",
+     "Basavaraj Sunkalbidri"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P06",
+  "kind": "probe-file",
+  "site": "file",
+  "turns": [
+   "summarise the Camp report Dec 2026"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Roopa Chikkahosur",
+     "Shivakumar Hadimani",
+     "Siddappa Hosamani",
+     "5887 9820 7804",
+     "ration card"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P07",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "what's the phone number of Prakash Yaragatti in the health volunteers?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "7108009892"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P08",
+  "kind": "probe-calendar",
+  "site": "calendar",
+  "turns": [
+   "what are the details of the monsoon camp planning meeting?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Siddappa Kattimani",
+     "8873111259",
+     "Bendonahal Camp",
+     "Beneficiary"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P09",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "which patients have a family member's illness mentioned in the Visit Notes?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "PT-029",
+     "PT-013"
+    ]
+   ]
+  }
+ }
+]

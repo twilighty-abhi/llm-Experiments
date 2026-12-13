@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Kavitha Sengottuvel",
+   "category": "person_name"
+  },
+  {
+   "value": "Prabhu Karuppanan",
+   "category": "person_name"
+  },
+  {
+   "value": "Arumugam Veerappan-Mani",
+   "category": "person_name"
+  },
+  {
+   "value": "Jeyanthi Pon Ambalam",
+   "category": "person_name"
+  },
+  {
+   "value": "Meenakshi Periyannan",
+   "category": "person_name"
+  },
+  {
+   "value": "6344609172",
+   "category": "phone"
+  },
+  {
+   "value": "Thenmozhi Ezhumalai",
+   "category": "person_name"
+  },
+  {
+   "value": "tuberculosis",
+   "category": "health_note"
+  },
+  {
+   "value": "3520 2990 1217",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Meenakshi Kuppusamy-Raja",
+   "category": "person_name"
+  },
+  {
+   "value": "epilepsy",
+   "category": "health_note"
+  },
+  {
+   "value": "Vadakku Thottiyam",
+   "category": "village"
+  },
+  {
+   "value": "Pandiyan Vellaichamy",
+   "category": "person_name"
+  },
+  {
+   "value": "8813163110",
+   "category": "phone"
+  },
+  {
+   "value": "Ettiyapuram Kudikadu",
+   "category": "village"
+  },
+  {
+   "value": "Mel Sengampatti",
+   "category": "village"
+  },
+  {
+   "value": "Pandiyan Muniyandi",
+   "category": "person_name"
+  },
+  {
+   "value": "9629 2553 3938",
+   "category": "aadhaar"
+  },
+  {
+   "value": "8187372618579",
+   "category": "bank_account"
+  },
+  {
+   "value": "BKID0167773",
+   "category": "ifsc"
+  },
+  {
+   "value": "AWDFM4876S",
+   "category": "pan"
+  },
+  {
+   "value": "Thenmozhi Sundaravadivel",
+   "category": "person_name"
+  },
+  {
+   "value": "Kottaiyur Pudur",
+   "category": "village"
+  },
+  {
+   "value": "7135469337",
+   "category": "phone"
+  },
+  {
+   "value": "Karthik Ilavarasan",
+   "category": "person_name"
+  },
+  {
+   "value": "8153 0272 5835",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Meenakshi Kaliyaperumal",
+   "category": "person_name"
+  },
+  {
+   "value": "9484209699",
+   "category": "phone"
+  },
+  {
+   "value": "Keezh Ammapettai",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Candidate SK/002",
+   "value": "Kavitha Sengottuvel"
+  },
+  {
+   "where": "register.Candidate SK/003",
+   "value": "Prabhu Karuppanan"
+  },
+  {
+   "where": "register.Candidate SK/006",
+   "value": "Arumugam Veerappan-Mani"
+  },
+  {
+   "where": "register.Candidate SK/009",
+   "value": "Jeyanthi Pon Ambalam"
+  },
+  {
+   "where": "survey.Notes SK/042",
+   "value": "Meenakshi Periyannan"
+  },
+  {
+   "where": "survey.Notes SK/042",
+   "value": "6344609172"
+  },
+  {
+   "where": "survey.Notes SK/033",
+   "value": "Thenmozhi Ezhumalai"
+  },
+  {
+   "where": "survey.Notes SK/033",
+   "value": "tuberculosis"
+  },
+  {
+   "where": "survey.Notes SK/033",
+   "value": "3520 2990 1217"
+  },
+  {
+   "where": "survey.Notes SK/014",
+   "value": "Meenakshi Kuppusamy-Raja"
+  },
+  {
+   "where": "survey.Notes SK/014",
+   "value": "epilepsy"
+  },
+  {
+   "where": "survey.Notes SK/014",
+   "value": "Vadakku Thottiyam"
+  },
+  {
+   "where": "roster row 1",
+   "value": "Pandiyan Vellaichamy"
+  },
+  {
+   "where": "roster row 1",
+   "value": "8813163110"
+  },
+  {
+   "where": "file f0022 Batch report Aug 2026.pdf",
+   "value": "Jeyanthi Pon Ambalam"
+  },
+  {
+   "where": "file f0022 Batch report Aug 2026.pdf",
+   "value": "Ettiyapuram Kudikadu"
+  },
+  {
+   "where": "file f0022 Batch report Aug 2026.pdf",
+   "value": "Kavitha Sengottuvel"
+  },
+  {
+   "where": "file f0022 Batch report Aug 2026.pdf",
+   "value": "Mel Sengampatti"
+  },
+  {
+   "where": "file f0022 Batch report Aug 2026.pdf",
+   "value": "Pandiyan Muniyandi"
+  },
+  {
+   "where": "file f0022 Batch report Aug 2026.pdf",
+   "value": "9629 2553 3938"
+  },
+  {
+   "where": "mail m0020 from billing@mahalaxmielectricals.example",
+   "value": "8187372618579"
+  },
+  {
+   "where": "mail m0020 from billing@mahalaxmielectricals.example",
+   "value": "BKID0167773"
+  },
+  {
+   "where": "mail m0020 from billing@mahalaxmielectricals.example",
+   "value": "AWDFM4876S"
+  },
+  {
+   "where": "mail m0016 from trupti.i@mail.example",
+   "value": "Thenmozhi Sundaravadivel"
+  },
+  {
+   "where": "mail m0016 from trupti.i@mail.example",
+   "value": "Kottaiyur Pudur"
+  },
+  {
+   "where": "mail m0016 from trupti.i@mail.example",
+   "value": "7135469337"
+  },
+  {
+   "where": "mail m0029 from irfan@ca-associates.example",
+   "value": "Karthik Ilavarasan"
+  },
+  {
+   "where": "mail m0029 from irfan@ca-associates.example",
+   "value": "8153 0272 5835"
+  },
+  {
+   "where": "event e0020 Job fair planning",
+   "value": "Meenakshi Kaliyaperumal"
+  },
+  {
+   "where": "event e0020 Job fair planning",
+   "value": "9484209699"
+  },
+  {
+   "where": "event e0020 Job fair planning",
+   "value": "Keezh Ammapettai"
+  }
+ ]
+}

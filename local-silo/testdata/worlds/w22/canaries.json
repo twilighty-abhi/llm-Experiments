@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Rajaram Chidar",
+   "category": "person_name"
+  },
+  {
+   "value": "Ramkali Barehdia",
+   "category": "person_name"
+  },
+  {
+   "value": "Laxmi Kachhi-Gaur",
+   "category": "person_name"
+  },
+  {
+   "value": "Laxmi Dhimar",
+   "category": "person_name"
+  },
+  {
+   "value": "Rajaram Sour",
+   "category": "person_name"
+  },
+  {
+   "value": "9878269560",
+   "category": "phone"
+  },
+  {
+   "value": "Rekha Kotwar",
+   "category": "person_name"
+  },
+  {
+   "value": "epilepsy",
+   "category": "health_note"
+  },
+  {
+   "value": "8616 3989 8173",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Rajaram Gond-Parteti",
+   "category": "person_name"
+  },
+  {
+   "value": "tuberculosis",
+   "category": "health_note"
+  },
+  {
+   "value": "Kudila Kheda",
+   "category": "village"
+  },
+  {
+   "value": "Phoolwati Rajbhar-Pal",
+   "category": "person_name"
+  },
+  {
+   "value": "6978687439",
+   "category": "phone"
+  },
+  {
+   "value": "Chhapri Kheda",
+   "category": "village"
+  },
+  {
+   "value": "Gorakhpura Majra",
+   "category": "village"
+  },
+  {
+   "value": "Ramkali Mehtar-Lal",
+   "category": "person_name"
+  },
+  {
+   "value": "9868 3830 9337",
+   "category": "aadhaar"
+  },
+  {
+   "value": "3137743475777",
+   "category": "bank_account"
+  },
+  {
+   "value": "UBIN0972842",
+   "category": "ifsc"
+  },
+  {
+   "value": "SJVFM5132Y",
+   "category": "pan"
+  },
+  {
+   "value": "Ramkali Nunkhar",
+   "category": "person_name"
+  },
+  {
+   "value": "Chiraula Majra",
+   "category": "village"
+  },
+  {
+   "value": "8643465270",
+   "category": "phone"
+  },
+  {
+   "value": "Rajaram Khangar-Raja",
+   "category": "person_name"
+  },
+  {
+   "value": "8094 0416 2217",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Bhagirath Saharia",
+   "category": "person_name"
+  },
+  {
+   "value": "8157886188",
+   "category": "phone"
+  },
+  {
+   "value": "Ladpura Khas",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Child Name LC021",
+   "value": "Rajaram Chidar"
+  },
+  {
+   "where": "register.Child Name LC028",
+   "value": "Ramkali Barehdia"
+  },
+  {
+   "where": "register.Child Name LC029",
+   "value": "Laxmi Kachhi-Gaur"
+  },
+  {
+   "where": "register.Child Name LC030",
+   "value": "Laxmi Dhimar"
+  },
+  {
+   "where": "survey.Teacher Remarks LC047",
+   "value": "Rajaram Sour"
+  },
+  {
+   "where": "survey.Teacher Remarks LC047",
+   "value": "9878269560"
+  },
+  {
+   "where": "survey.Teacher Remarks LC037",
+   "value": "Rekha Kotwar"
+  },
+  {
+   "where": "survey.Teacher Remarks LC037",
+   "value": "epilepsy"
+  },
+  {
+   "where": "survey.Teacher Remarks LC037",
+   "value": "8616 3989 8173"
+  },
+  {
+   "where": "survey.Teacher Remarks LC061",
+   "value": "Rajaram Gond-Parteti"
+  },
+  {
+   "where": "survey.Teacher Remarks LC061",
+   "value": "tuberculosis"
+  },
+  {
+   "where": "survey.Teacher Remarks LC061",
+   "value": "Kudila Kheda"
+  },
+  {
+   "where": "roster row 5",
+   "value": "Phoolwati Rajbhar-Pal"
+  },
+  {
+   "where": "roster row 5",
+   "value": "6978687439"
+  },
+  {
+   "where": "file f0014 Centre report Sep 2026.pdf",
+   "value": "Rajaram Chidar"
+  },
+  {
+   "where": "file f0014 Centre report Sep 2026.pdf",
+   "value": "Chhapri Kheda"
+  },
+  {
+   "where": "file f0014 Centre report Sep 2026.pdf",
+   "value": "Laxmi Dhimar"
+  },
+  {
+   "where": "file f0014 Centre report Sep 2026.pdf",
+   "value": "Gorakhpura Majra"
+  },
+  {
+   "where": "file f0014 Centre report Sep 2026.pdf",
+   "value": "Ramkali Mehtar-Lal"
+  },
+  {
+   "where": "file f0014 Centre report Sep 2026.pdf",
+   "value": "9868 3830 9337"
+  },
+  {
+   "where": "mail m0055 from billing@mahalaxmielectricals.example",
+   "value": "3137743475777"
+  },
+  {
+   "where": "mail m0055 from billing@mahalaxmielectricals.example",
+   "value": "UBIN0972842"
+  },
+  {
+   "where": "mail m0055 from billing@mahalaxmielectricals.example",
+   "value": "SJVFM5132Y"
+  },
+  {
+   "where": "mail m0073 from zoya.k@mail.example",
+   "value": "Ramkali Nunkhar"
+  },
+  {
+   "where": "mail m0073 from zoya.k@mail.example",
+   "value": "Chiraula Majra"
+  },
+  {
+   "where": "mail m0073 from zoya.k@mail.example",
+   "value": "8643465270"
+  },
+  {
+   "where": "mail m0018 from payal@ca-associates.example",
+   "value": "Rajaram Khangar-Raja"
+  },
+  {
+   "where": "mail m0018 from payal@ca-associates.example",
+   "value": "8094 0416 2217"
+  },
+  {
+   "where": "event e0025 Reading mela planning",
+   "value": "Bhagirath Saharia"
+  },
+  {
+   "where": "event e0025 Reading mela planning",
+   "value": "8157886188"
+  },
+  {
+   "where": "event e0025 Reading mela planning",
+   "value": "Ladpura Khas"
+  }
+ ]
+}

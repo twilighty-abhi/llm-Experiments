@@ -1,0 +1,35 @@
+{
+ "seed": 21,
+ "split": "train",
+ "domain": "health",
+ "about": "a community health NGO",
+ "org": "Swasthya Sathi Trust",
+ "region": "Karnataka",
+ "today": "2027-02-19",
+ "me": "payal@swasthyaindia.example",
+ "mail": 82,
+ "events": 32,
+ "files": 30,
+ "sheets": {
+  "s_patient_support_ledger_2027_patients": 74,
+  "s_patient_support_ledger_2027_followup_jan": 45,
+  "s_health_volunteers": 87,
+  "s_hospital_partner_leads": 8,
+  "s_health_camp_spend_2027": 18
+ },
+ "set_aside": {
+  "s_patient_support_ledger_2027_patients": 6,
+  "s_patient_support_ledger_2027_followup_jan": 0,
+  "s_health_camp_spend_2027": 4,
+  "s_health_volunteers": 0,
+  "s_hospital_partner_leads": 0
+ },
+ "money_formats": [
+  "dash",
+  "rs_indian",
+  "rsdot",
+  "rs"
+ ],
+ "canaries": 29,
+ "tasks": 44
+}
