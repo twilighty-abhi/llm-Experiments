@@ -25,12 +25,34 @@ def results_table():
     return '\n## Appendix: every configuration (averaged over repeats, current grader)\n\n' + out
 
 
+def fill(src):
+    """__RUNS__ and __HELDOUT__ from the current results (runs/summary16.json, rebuilt first)."""
+    subprocess.run([sys.executable, str(ROOT / 'eval' / 'rescore.py'), str(ROOT / 'runs' / 'night2'), str(ROOT / 'runs' / 'n16')],
+                   capture_output=True)
+    subprocess.run([sys.executable, str(ROOT / 'eval' / 'summary16.py'), str(ROOT / 'runs' / 'night2'), str(ROOT / 'runs' / 'n16'),
+                    '--json', str(ROOT / 'runs' / 'summary16.json')], capture_output=True)
+    rows = json.loads((ROOT / 'runs' / 'summary16.json').read_text())
+    runs = sum(r['n'] for r in rows)
+
+    def cell(model, version, world):
+        rs = [r for r in rows if r['model'] == model and r['version'] == version and r['world'] == world and r['kind'] == 'eval']
+        if not rs:
+            return '–'
+        n = sum(r['n'] for r in rs)
+        core = sum(r['core'] * r['n'] for r in rs) / n
+        return f"{core:.1f}/35" + (f" ({n} runs)" if n > 1 else '')
+    lines = []
+    for w in ('w2', 'w3', 'w21', 'w22', 'w23', 'w24'):
+        lines.append(f"| {w} | {cell('4b', 'v1', w)} | {cell('4b', 'v4', w)} | {cell('9b', 'v4', w)} | {cell('4blsft', 'v4', w)} |")
+    return src.replace('__RUNS__', str(runs)).replace('__HELDOUT__', '\n'.join(lines))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('md')
     ap.add_argument('--pdf', default=str(Path.home() / 'Desktop' / 'local-silo-16h-report.pdf'))
     a = ap.parse_args()
-    src = Path(a.md).read_text() + results_table()
+    src = fill(Path(a.md).read_text()) + results_table()
     html = markdown.markdown(src, extensions=['tables', 'fenced_code'])
     page = f'<!doctype html><html><head><meta charset="utf-8"><title>local-silo 16-hour run</title><style>{CSS}</style>' \
            f'</head><body>{html}</body></html>'
