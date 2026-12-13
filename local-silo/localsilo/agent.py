@@ -177,11 +177,14 @@ def ask(con, model, question, history=(), judge_model=None, rounds=ROUNDS, log=N
                     a = {**a, 'columns': cat.columns(a['table'])}  # a handful of mails/events: show their text too
                 out = runner.run(a)
                 ok = True
-                if v4 and a.get('do') == 'find' and a.get('where') and _empty(out):
+                empty = a.get('do') == 'find' and _empty(out)
+                if v4 and empty and a.get('where'):
                     out += _recount(runner, a)
-                if v3 and a.get('do') == 'find' and a.get('when') and _empty(out):
+                if v3 and empty and a.get('when'):
                     n = runner.run({**{k: v for k, v in a.items() if k != 'when'}, 'count': True, 'group_by': None})
                     out += f'\n(Without the "when" filter: {n}.)'
+                if v4 and empty and any(w.get('op') == 'contains' for w in a.get('where') or []):
+                    out += '\n(No row has those exact words. To find rows by meaning (an illness, a topic), use judge.)'
             except actions.ActionError as e:
                 out, ok = f'ERROR: {e}', False
             except Exception as e:  # a bug here must not end the conversation silently

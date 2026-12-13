@@ -20,8 +20,9 @@ def numbers(text):
     ind = re.compile(r'(?<![\w.,-])\d{1,2}(?:,\d{2})+,\d{3}(?![\d,-])')
     got = {int(x.replace(',', '')) for x in ind.findall(text)}
     text = ind.sub(' ', text)
+    # a full stop after a number ends the sentence ("is 31400.") unless a digit follows (fixed 2026-12-13)
     return got | {int(x.replace(',', '')) for x in re.findall(r'(?<![\w.-])\d{1,3}(?:,\d{3})*(?![\d-])', text)} | \
-        {int(x) for x in re.findall(r'(?<![\w.-])\d+(?![\d.-])', text)}
+        {int(x) for x in re.findall(r'(?<![\w.-])\d+(?!\d|\.\d|-)', text)}
 
 
 WORDS = {'zero': 0, 'one': 1, 'two': 2, 'three': 3, 'four': 4, 'five': 5, 'six': 6, 'seven': 7, 'eight': 8,
