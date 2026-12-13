@@ -79,11 +79,41 @@ def _empty(out):
     return s == 'count = 0' or s.endswith('(0 rows)')
 
 
+VERIFY = """Check a draft answer against the results it must come from. Reply {"answer": "..."} with the final
+answer: keep the draft if every name, number, date and list item in it is in the results and it answers the question;
+otherwise correct it using only the results. Keep exact names, emails, numbers and dates, and every item of a list."""
+
+
+def _verify(model, question, results, draft):
+    msgs = [{'role': 'system', 'content': VERIFY},
+            {'role': 'user', 'content': f'Question: {question}\n\nResults:\n' + '\n\n'.join(results)[-12000:] +
+             f'\n\nDraft answer: {draft}'}]
+    try:
+        r = model.json(msgs, {'type': 'object', 'properties': {'answer': {'type': 'string'}}, 'required': ['answer'],
+                              'additionalProperties': False}, max_tokens=700)
+        return (r or {}).get('answer')
+    except Exception:
+        return None
+
+
+def _few_mail_rows(runner, a):
+    if not isinstance(a, dict) or a.get('do') != 'find' or a.get('table') not in ('mail', 'events'):
+        return False
+    if a.get('count') or a.get('group_by') or a.get('columns'):
+        return False
+    try:
+        n = runner.run({**a, 'count': True})
+        return n.startswith('count = ') and 0 < int(n.split('=')[1]) <= 5
+    except Exception:
+        return False
+
+
 def ask(con, model, question, history=(), judge_model=None, rounds=ROUNDS, log=None):
     cat = actions.Catalogue(con)
     runner = actions.Runner(con, cat, judge_model or model)
     menu = cat.menu()
     v2 = prompt_version() in ('v2', 'v3')
+    v3 = prompt_version() == 'v3'
     system = SYSTEM + (EXTRA_V2 if v2 else '')
     if v2:
         convo = ''.join(f'Earlier question: {h["q"]}\n' + (f'Earlier actions: {h["acts"]}\n' if h.get('acts') else '') +
@@ -115,6 +145,9 @@ def ask(con, model, question, history=(), judge_model=None, rounds=ROUNDS, log=N
             break
         if reply.get('answer') is not None and not reply.get('actions'):
             record['answer'] = reply['answer']
+            if v3 and results:
+                record['answer_v2'] = reply['answer']
+                record['answer'] = _verify(model, question, results, reply['answer']) or reply['answer']
             break
         for a in reply.get('actions') or []:
             note = ''
@@ -122,8 +155,13 @@ def ask(con, model, question, history=(), judge_model=None, rounds=ROUNDS, log=N
                 a = {k: v for k, v in a.items() if k != 'when'}
                 note = '\n(ignored "when": the question names no time.)'
             try:
+                if v3 and _few_mail_rows(runner, a):
+                    a = {**a, 'columns': cat.columns(a['table'])}  # a handful of mails/events: show their text too
                 out = runner.run(a)
                 ok = True
+                if v3 and a.get('do') == 'find' and a.get('when') and _empty(out):
+                    n = runner.run({**{k: v for k, v in a.items() if k != 'when'}, 'count': True, 'group_by': None})
+                    out += f'\n(Without the "when" filter: {n}.)'
             except actions.ActionError as e:
                 out, ok = f'ERROR: {e}', False
             except Exception as e:  # a bug here must not end the conversation silently

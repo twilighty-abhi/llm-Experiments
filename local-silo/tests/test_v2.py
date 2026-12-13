@@ -81,6 +81,35 @@ class V2(Store):
         self.assertFalse(agent._empty('count = 2'))
         self.assertFalse(agent._empty('a | b\nx | y\n(1 rows)'))
 
+    def test_v3_verify_replaces_answer(self):
+        act = {'do': 'find', 'table': 'events', 'count': True,
+               'where': [{'column': 'my_response', 'op': '=', 'value': 'declined'}]}
+        rec, seen = self.run_with('v3', [{'actions': [act]}, {'answer': 'You declined 5.'}, {'answer': 'You declined 2.'}])
+        self.assertEqual(rec['answer'], 'You declined 2.')
+        self.assertEqual(rec['answer_v2'], 'You declined 5.')
+        self.assertIn('Draft answer: You declined 5.', seen[2][0][1]['content'])
+
+    def test_v3_recount_without_when(self):
+        rec, _ = self.run_with('v3', [{'actions': [{'do': 'find', 'table': 'events', 'when': 'next_monday',
+                                                    'where': [{'column': 'title', 'op': 'contains', 'value': 'census'}]}]},
+                                      {'answer': 'x'}, {'answer': 'x'}])
+        # the question names a time, so 'when' stays; if it found nothing, the recount note appears
+        t = rec['rounds'][0]['results'][0]['text']
+        if t.strip().endswith('(0 rows)') or '(0 rows)' in t:
+            self.assertIn('Without the "when" filter', t)
+
+    def test_v3_few_mails_show_body(self):
+        seen = []
+
+        def f(msgs, schema):
+            seen.append(1)
+            return ({'actions': [{'do': 'find', 'table': 'mail',
+                                  'where': [{'column': 'from_name', 'op': 'contains', 'value': 'Sai Motors'}]}]}
+                    if len(seen) == 1 else {'answer': 'x'})
+        with env(LOCALSILO_PROMPT='v3'):
+            rec = agent.ask(self.con, llm.Scripted([f, f, f]), 'what did Sai Motors say?')
+        self.assertIn('body', rec['rounds'][0]['results'][0]['action']['columns'])
+
 
 if __name__ == '__main__':
     unittest.main()
