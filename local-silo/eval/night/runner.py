@@ -64,8 +64,9 @@ def fill(qdir, lane):
 # ---------------------------------------------------------------- servers
 class Mac(n2.MacServer):
     def ensure(self, model):
-        n2.GGUF[model] = model_path(model)
-        return super().ensure(model)
+        key = Path(model).stem if model.endswith('.gguf') else model  # a file name, not a path: the log is named by it
+        n2.GGUF[key] = model_path(model)
+        return super().ensure(key)
 
 
 def tp_ensure(model):
