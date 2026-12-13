@@ -348,7 +348,14 @@ class Runner:
         lim = min(int(a.get('limit') or MAX_ROWS), 200)
         total = self.con.execute(f'SELECT count(*) FROM "{t}"{where}', params).fetchone()[0]
         cur = self.con.execute(f'SELECT {", ".join(_q(c) for c in show)} FROM "{t}"{where}{order} LIMIT {lim}', params)
-        return render_rows(show, cur.fetchall(), total, limit=lim)
+        out = render_rows(show, cur.fetchall(), total, limit=lim)
+        nums = [c for c in show if c.endswith('_num')]
+        if nums and total and os.environ.get('LOCALSILO_PROMPT') == 'v4':  # v4: totals done by code, not the model
+            sums = self.con.execute('SELECT ' + ', '.join(f'sum(TRY_CAST({_q(c)} AS DOUBLE))' for c in nums) +
+                                    f' FROM "{t}"{where}', params).fetchone()
+            parts = [f'{c} = {int(v) if v is not None and float(v).is_integer() else v}' for c, v in zip(nums, sums)]
+            out += f'\n(Totals over all {total} matching rows: ' + '; '.join(parts) + '. Use these; do not add up yourself.)'
+        return out
 
     def do_sql(self, a):
         s = str(a.get('sql') or '').strip().rstrip(';')
