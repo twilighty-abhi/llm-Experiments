@@ -145,7 +145,7 @@ def ask(con, model, question, history=(), judge_model=None, rounds=ROUNDS, log=N
             break
         if reply.get('answer') is not None and not reply.get('actions'):
             record['answer'] = reply['answer']
-            if v3 and results:
+            if v3 and results and os.environ.get('LOCALSILO_VERIFY') == '1':
                 record['answer_v2'] = reply['answer']
                 record['answer'] = _verify(model, question, results, reply['answer']) or reply['answer']
             break

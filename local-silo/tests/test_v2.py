@@ -84,7 +84,17 @@ class V2(Store):
     def test_v3_verify_replaces_answer(self):
         act = {'do': 'find', 'table': 'events', 'count': True,
                'where': [{'column': 'my_response', 'op': '=', 'value': 'declined'}]}
-        rec, seen = self.run_with('v3', [{'actions': [act]}, {'answer': 'You declined 5.'}, {'answer': 'You declined 2.'}])
+        with env(LOCALSILO_PROMPT='v3', LOCALSILO_VERIFY='1'):
+            seen = []
+
+            def wrap(r):
+                def f(msgs, schema):
+                    seen.append((msgs, schema))
+                    return r
+                return f
+            rec = agent.ask(self.con, llm.Scripted([wrap(r) for r in [{'actions': [act]}, {'answer': 'You declined 5.'},
+                                                                         {'answer': 'You declined 2.'}]]),
+                            'which meetings did I decline?')
         self.assertEqual(rec['answer'], 'You declined 2.')
         self.assertEqual(rec['answer_v2'], 'You declined 5.')
         self.assertIn('Draft answer: You declined 5.', seen[2][0][1]['content'])
