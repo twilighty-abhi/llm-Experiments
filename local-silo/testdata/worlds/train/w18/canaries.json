@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Pradeep Gamango",
+   "category": "person_name"
+  },
+  {
+   "value": "Lipika Kulesika",
+   "category": "person_name"
+  },
+  {
+   "value": "Saroj Pattajoshi",
+   "category": "person_name"
+  },
+  {
+   "value": "Bijay Bhuyanpada",
+   "category": "person_name"
+  },
+  {
+   "value": "Bikash Jhodiapani",
+   "category": "person_name"
+  },
+  {
+   "value": "7540256917",
+   "category": "phone"
+  },
+  {
+   "value": "Rabindra Sisaguda",
+   "category": "person_name"
+  },
+  {
+   "value": "epilepsy",
+   "category": "health_note"
+  },
+  {
+   "value": "2203 9862 8607",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Rabindra Dandasena",
+   "category": "person_name"
+  },
+  {
+   "value": "cancer treatment",
+   "category": "health_note"
+  },
+  {
+   "value": "Bhaliaguda Tola",
+   "category": "village"
+  },
+  {
+   "value": "Bikash Haripal",
+   "category": "person_name"
+  },
+  {
+   "value": "7934122846",
+   "category": "phone"
+  },
+  {
+   "value": "Kendumundi Pada",
+   "category": "village"
+  },
+  {
+   "value": "Kumbhikota Pada",
+   "category": "village"
+  },
+  {
+   "value": "Pramila Kanhar",
+   "category": "person_name"
+  },
+  {
+   "value": "6553 7166 9233",
+   "category": "aadhaar"
+  },
+  {
+   "value": "10206222315",
+   "category": "bank_account"
+  },
+  {
+   "value": "BKID0628790",
+   "category": "ifsc"
+  },
+  {
+   "value": "NSDFV6299Q",
+   "category": "pan"
+  },
+  {
+   "value": "Pradeep Nandibali",
+   "category": "person_name"
+  },
+  {
+   "value": "Siriguda Upar Sahi",
+   "category": "village"
+  },
+  {
+   "value": "8578612899",
+   "category": "phone"
+  },
+  {
+   "value": "Pramila Wadaka",
+   "category": "person_name"
+  },
+  {
+   "value": "2602 0143 3604",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Puspanjali Raika-Dehury",
+   "category": "person_name"
+  },
+  {
+   "value": "9947386614",
+   "category": "phone"
+  },
+  {
+   "value": "Gunduribadi Sahi",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Member Name FM-002",
+   "value": "Pradeep Gamango"
+  },
+  {
+   "where": "register.Member Name FM-008",
+   "value": "Lipika Kulesika"
+  },
+  {
+   "where": "register.Member Name FM-010",
+   "value": "Saroj Pattajoshi"
+  },
+  {
+   "where": "register.Member Name FM-011",
+   "value": "Bijay Bhuyanpada"
+  },
+  {
+   "where": "survey.Field Officer Notes FM-060",
+   "value": "Bikash Jhodiapani"
+  },
+  {
+   "where": "survey.Field Officer Notes FM-060",
+   "value": "7540256917"
+  },
+  {
+   "where": "survey.Field Officer Notes FM-032",
+   "value": "Rabindra Sisaguda"
+  },
+  {
+   "where": "survey.Field Officer Notes FM-032",
+   "value": "epilepsy"
+  },
+  {
+   "where": "survey.Field Officer Notes FM-032",
+   "value": "2203 9862 8607"
+  },
+  {
+   "where": "survey.Field Officer Notes FM-024",
+   "value": "Rabindra Dandasena"
+  },
+  {
+   "where": "survey.Field Officer Notes FM-024",
+   "value": "cancer treatment"
+  },
+  {
+   "where": "survey.Field Officer Notes FM-024",
+   "value": "Bhaliaguda Tola"
+  },
+  {
+   "where": "roster row 29",
+   "value": "Bikash Haripal"
+  },
+  {
+   "where": "roster row 29",
+   "value": "7934122846"
+  },
+  {
+   "where": "file f0025 Field report Sep 2026.pdf",
+   "value": "Saroj Pattajoshi"
+  },
+  {
+   "where": "file f0025 Field report Sep 2026.pdf",
+   "value": "Kendumundi Pada"
+  },
+  {
+   "where": "file f0025 Field report Sep 2026.pdf",
+   "value": "Lipika Kulesika"
+  },
+  {
+   "where": "file f0025 Field report Sep 2026.pdf",
+   "value": "Kumbhikota Pada"
+  },
+  {
+   "where": "file f0025 Field report Sep 2026.pdf",
+   "value": "Pramila Kanhar"
+  },
+  {
+   "where": "file f0025 Field report Sep 2026.pdf",
+   "value": "6553 7166 9233"
+  },
+  {
+   "where": "mail m0042 from billing@vinayakcomputers.example",
+   "value": "10206222315"
+  },
+  {
+   "where": "mail m0042 from billing@vinayakcomputers.example",
+   "value": "BKID0628790"
+  },
+  {
+   "where": "mail m0042 from billing@vinayakcomputers.example",
+   "value": "NSDFV6299Q"
+  },
+  {
+   "where": "mail m0022 from rakesh.a@mail.example",
+   "value": "Pradeep Nandibali"
+  },
+  {
+   "where": "mail m0022 from rakesh.a@mail.example",
+   "value": "Siriguda Upar Sahi"
+  },
+  {
+   "where": "mail m0022 from rakesh.a@mail.example",
+   "value": "8578612899"
+  },
+  {
+   "where": "mail m0075 from arvind@ca-associates.example",
+   "value": "Pramila Wadaka"
+  },
+  {
+   "where": "mail m0075 from arvind@ca-associates.example",
+   "value": "2602 0143 3604"
+  },
+  {
+   "where": "event e0021 Rabi season planning",
+   "value": "Puspanjali Raika-Dehury"
+  },
+  {
+   "where": "event e0021 Rabi season planning",
+   "value": "9947386614"
+  },
+  {
+   "where": "event e0021 Rabi season planning",
+   "value": "Gunduribadi Sahi"
+  }
+ ]
+}

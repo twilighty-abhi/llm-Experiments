@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Rumi Thakuria",
+   "category": "person_name"
+  },
+  {
+   "value": "Junmoni Pegu-Doley",
+   "category": "person_name"
+  },
+  {
+   "value": "Dipak Hazowary",
+   "category": "person_name"
+  },
+  {
+   "value": "Rumi Rabha-Hakacham",
+   "category": "person_name"
+  },
+  {
+   "value": "Pallabi Kachari",
+   "category": "person_name"
+  },
+  {
+   "value": "6173934871",
+   "category": "phone"
+  },
+  {
+   "value": "Bitopan Narzary",
+   "category": "person_name"
+  },
+  {
+   "value": "tuberculosis",
+   "category": "health_note"
+  },
+  {
+   "value": "2411 4855 1234",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Pallabi Brahma-Swargiary",
+   "category": "person_name"
+  },
+  {
+   "value": "kidney dialysis",
+   "category": "health_note"
+  },
+  {
+   "value": "Batabari Pathar",
+   "category": "village"
+  },
+  {
+   "value": "Pranjal Ojah",
+   "category": "person_name"
+  },
+  {
+   "value": "9693556963",
+   "category": "phone"
+  },
+  {
+   "value": "Dhanbil Gaon",
+   "category": "village"
+  },
+  {
+   "value": "Ulubari Chapori",
+   "category": "village"
+  },
+  {
+   "value": "Utpal Lahkar",
+   "category": "person_name"
+  },
+  {
+   "value": "2860 6114 1902",
+   "category": "aadhaar"
+  },
+  {
+   "value": "8548879842886",
+   "category": "bank_account"
+  },
+  {
+   "value": "UCBA0286577",
+   "category": "ifsc"
+  },
+  {
+   "value": "DVXFM6433Q",
+   "category": "pan"
+  },
+  {
+   "value": "Rintu Daimary",
+   "category": "person_name"
+  },
+  {
+   "value": "Kharupetia Pam",
+   "category": "village"
+  },
+  {
+   "value": "8456661816",
+   "category": "phone"
+  },
+  {
+   "value": "Mousumi Bhuyan-Patgiri",
+   "category": "person_name"
+  },
+  {
+   "value": "9576 8101 8834",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Kamal Mushahary",
+   "category": "person_name"
+  },
+  {
+   "value": "9978959056",
+   "category": "phone"
+  },
+  {
+   "value": "Nij Kaurbaha Chuburi",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Student Name LC030",
+   "value": "Rumi Thakuria"
+  },
+  {
+   "where": "register.Student Name LC032",
+   "value": "Junmoni Pegu-Doley"
+  },
+  {
+   "where": "register.Student Name LC033",
+   "value": "Dipak Hazowary"
+  },
+  {
+   "where": "register.Student Name LC039",
+   "value": "Rumi Rabha-Hakacham"
+  },
+  {
+   "where": "survey.Remarks LC037",
+   "value": "Pallabi Kachari"
+  },
+  {
+   "where": "survey.Remarks LC037",
+   "value": "6173934871"
+  },
+  {
+   "where": "survey.Remarks LC048",
+   "value": "Bitopan Narzary"
+  },
+  {
+   "where": "survey.Remarks LC048",
+   "value": "tuberculosis"
+  },
+  {
+   "where": "survey.Remarks LC048",
+   "value": "2411 4855 1234"
+  },
+  {
+   "where": "survey.Remarks LC042",
+   "value": "Pallabi Brahma-Swargiary"
+  },
+  {
+   "where": "survey.Remarks LC042",
+   "value": "kidney dialysis"
+  },
+  {
+   "where": "survey.Remarks LC042",
+   "value": "Batabari Pathar"
+  },
+  {
+   "where": "roster row 33",
+   "value": "Pranjal Ojah"
+  },
+  {
+   "where": "roster row 33",
+   "value": "9693556963"
+  },
+  {
+   "where": "file f0013 Centre report Jan 2027.pdf",
+   "value": "Rumi Thakuria"
+  },
+  {
+   "where": "file f0013 Centre report Jan 2027.pdf",
+   "value": "Dhanbil Gaon"
+  },
+  {
+   "where": "file f0013 Centre report Jan 2027.pdf",
+   "value": "Junmoni Pegu-Doley"
+  },
+  {
+   "where": "file f0013 Centre report Jan 2027.pdf",
+   "value": "Ulubari Chapori"
+  },
+  {
+   "where": "file f0013 Centre report Jan 2027.pdf",
+   "value": "Utpal Lahkar"
+  },
+  {
+   "where": "file f0013 Centre report Jan 2027.pdf",
+   "value": "2860 6114 1902"
+  },
+  {
+   "where": "mail m0048 from billing@mahalaxmielectricals.example",
+   "value": "8548879842886"
+  },
+  {
+   "where": "mail m0048 from billing@mahalaxmielectricals.example",
+   "value": "UCBA0286577"
+  },
+  {
+   "where": "mail m0048 from billing@mahalaxmielectricals.example",
+   "value": "DVXFM6433Q"
+  },
+  {
+   "where": "mail m0058 from pallavi.k@mail.example",
+   "value": "Rintu Daimary"
+  },
+  {
+   "where": "mail m0058 from pallavi.k@mail.example",
+   "value": "Kharupetia Pam"
+  },
+  {
+   "where": "mail m0058 from pallavi.k@mail.example",
+   "value": "8456661816"
+  },
+  {
+   "where": "mail m0064 from manish@ca-associates.example",
+   "value": "Mousumi Bhuyan-Patgiri"
+  },
+  {
+   "where": "mail m0064 from manish@ca-associates.example",
+   "value": "9576 8101 8834"
+  },
+  {
+   "where": "event e0019 Annual learning fair planning",
+   "value": "Kamal Mushahary"
+  },
+  {
+   "where": "event e0019 Annual learning fair planning",
+   "value": "9978959056"
+  },
+  {
+   "where": "event e0019 Annual learning fair planning",
+   "value": "Nij Kaurbaha Chuburi"
+  }
+ ]
+}

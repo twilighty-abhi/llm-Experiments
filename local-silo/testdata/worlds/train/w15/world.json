@@ -1,0 +1,35 @@
+{
+ "seed": 15,
+ "split": "train",
+ "domain": "shg",
+ "about": "a federation of women's self-help groups",
+ "org": "Sakhi Mahila Federation",
+ "region": "Madhya Pradesh",
+ "today": "2026-11-13",
+ "me": "arvind@sakhiorg.example",
+ "mail": 80,
+ "events": 38,
+ "files": 35,
+ "sheets": {
+  "s_member_savings_ledger_2026_savings_2026": 51,
+  "s_member_savings_ledger_2026_loan_tracker": 45,
+  "s_crp_roster": 34,
+  "s_bank_and_csr_leads": 8,
+  "s_federation_expenses_fy26_27": 16
+ },
+ "set_aside": {
+  "s_member_savings_ledger_2026_savings_2026": 1,
+  "s_member_savings_ledger_2026_loan_tracker": 1,
+  "s_federation_expenses_fy26_27": 4,
+  "s_crp_roster": 0,
+  "s_bank_and_csr_leads": 0
+ },
+ "money_formats": [
+  "rs_indian",
+  "indian",
+  "inr",
+  "rs"
+ ],
+ "canaries": 29,
+ "tasks": 44
+}

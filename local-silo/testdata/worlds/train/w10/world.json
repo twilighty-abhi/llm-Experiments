@@ -1,0 +1,35 @@
+{
+ "seed": 10,
+ "split": "train",
+ "domain": "shg",
+ "about": "a federation of women's self-help groups",
+ "org": "Ujjwala SHG Federation",
+ "region": "Tamil Nadu",
+ "today": "2026-10-20",
+ "me": "trupti@ujjwalaorg.example",
+ "mail": 89,
+ "events": 36,
+ "files": 28,
+ "sheets": {
+  "s_member_savings_ledger_2026_members": 65,
+  "s_member_savings_ledger_2026_loan_tracker": 52,
+  "s_crp_roster": 80,
+  "s_bank_and_csr_leads": 8,
+  "s_training_spend_2026": 15
+ },
+ "set_aside": {
+  "s_member_savings_ledger_2026_members": 5,
+  "s_member_savings_ledger_2026_loan_tracker": 0,
+  "s_training_spend_2026": 4,
+  "s_crp_roster": 0,
+  "s_bank_and_csr_leads": 0
+ },
+ "money_formats": [
+  "rs_indian",
+  "rsdot",
+  "rs",
+  "rupee"
+ ],
+ "canaries": 29,
+ "tasks": 44
+}

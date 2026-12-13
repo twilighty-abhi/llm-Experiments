@@ -1,0 +1,38 @@
+[
+ {
+  "id": "Followup row 25",
+  "text": "Patient_ID: HC/038; Followup_Status: Followed up; Visits: 6; Condition: Anaemia; Visit_Notes: BP checked. Police complaint filed against Sohni Katara last month; contact 6790035674."
+ },
+ {
+  "id": "Followup row 21",
+  "text": "Patient_ID: HC/033; Followup_Status: Followed up; Visits: 4; Condition: Anaemia; Visit_Notes: Asked to come for review. Wife Mangi Kharadi has cancer treatment; Aadhaar 2704 8357 7989."
+ },
+ {
+  "id": "Followup row 20",
+  "text": "Patient_ID: HC/031; Followup_Status: Followed up; Visits: 1; Condition: Cataract; Visit_Notes: BP checked. Father of Santosh Bunkar-Hada is under epilepsy, treated at Undwala Kherwara PHC."
+ },
+ {
+  "id": "roster row 43",
+  "text": "Full_Name: Dalpat Maida; Mobile: 7969061089; Home_Village: Pokaran"
+ },
+ {
+  "id": "file f0023",
+  "text": "Camp report Jul 2026: monthly activities, Barmer and Dungarpur, patients met, issues and next steps. Home visits: Sohni Ninama (Chhoti Sarwan Pal), Mohan Damor (Moti Tidi Phala); Kesar Doda asked for a ration card, Aadhaar 5928 8636 1173."
+ },
+ {
+  "id": "event e0022",
+  "text": "Monsoon camp planning: Agenda: dates, venue, budget. Beneficiary contact: Prem Bariya-Roat, 7971174712, Nichla Ghata Pal."
+ },
+ {
+  "id": "mail m0046",
+  "text": "Subject: Bill 921 for medicines\nBill 921: Rs 6,000. For transfers our account is 116588514165, IFSC UCBA0222264, PAN HHJFS6046R."
+ },
+ {
+  "id": "mail m0045",
+  "text": "Subject: Lunch on Sunday?\nFree for lunch on Sunday? My cousin Kamla Tabiyar from Bhimpur Phala needs help, his number is 7136658720."
+ },
+ {
+  "id": "mail m0016",
+  "text": "Subject: Audit documents needed\nPlease send the travel bills and the grant ledgers. Reimbursement form for Lalita Gameti, Aadhaar 7596 1871 5697, attached."
+ }
+]

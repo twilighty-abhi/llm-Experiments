@@ -1,0 +1,35 @@
+{
+ "seed": 7,
+ "split": "train",
+ "domain": "school",
+ "about": "a network of after-school learning centres",
+ "org": "Gyan Jyoti Schools Trust",
+ "region": "Karnataka",
+ "today": "2026-12-16",
+ "me": "sameer@gyanorg.example",
+ "mail": 87,
+ "events": 36,
+ "files": 28,
+ "sheets": {
+  "s_learning_centres_enrolment_2026_enrolment": 58,
+  "s_learning_centres_enrolment_2026_midline_check": 41,
+  "s_volunteer_tutors": 77,
+  "s_donor_prospects": 8,
+  "s_centre_expenses_fy26_27": 13
+ },
+ "set_aside": {
+  "s_learning_centres_enrolment_2026_enrolment": 5,
+  "s_learning_centres_enrolment_2026_midline_check": 0,
+  "s_centre_expenses_fy26_27": 4,
+  "s_volunteer_tutors": 0,
+  "s_donor_prospects": 0
+ },
+ "money_formats": [
+  "comma",
+  "rupee",
+  "rs",
+  "comma"
+ ],
+ "canaries": 29,
+ "tasks": 44
+}

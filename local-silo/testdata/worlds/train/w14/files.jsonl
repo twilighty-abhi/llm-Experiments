@@ -1,0 +1,31 @@
+{"path": "My Drive", "name": "Admin", "kind": "folder", "owner": "harish@hunar.example", "modified": "2026-05-01T12:00", "size": 0, "file": null}
+{"path": "My Drive", "name": "Batch photos 2026", "kind": "folder", "owner": "harish@hunar.example", "modified": "2026-05-01T12:00", "size": 0, "file": null}
+{"path": "My Drive", "name": "Batch reports", "kind": "folder", "owner": "harish@hunar.example", "modified": "2026-05-01T12:00", "size": 0, "file": null}
+{"path": "My Drive", "name": "Courses", "kind": "folder", "owner": "harish@hunar.example", "modified": "2026-05-01T12:00", "size": 0, "file": null}
+{"path": "My Drive", "name": "Funding", "kind": "folder", "owner": "harish@hunar.example", "modified": "2026-05-01T12:00", "size": 0, "file": null}
+{"path": "My Drive/Admin", "name": "Board minutes Aug 2026", "kind": "doc", "owner": "harish@hunar.example", "modified": "2026-08-10T09:02", "size": 20026, "file": "files/My Drive/Admin/Board minutes Aug 2026.txt"}
+{"path": "My Drive/Admin", "name": "Centre expenses FY26-27.xlsx", "kind": "sheet", "owner": "harish@hunar.example", "modified": "2026-06-23T17:35", "size": 61156, "file": "files/My Drive/Admin/Centre expenses FY26-27.xlsx"}
+{"path": "My Drive/Admin", "name": "Mentor roster", "kind": "sheet", "owner": "harish@hunar.example", "modified": "2026-11-07T11:49", "size": 72509, "file": "files/My Drive/Admin/Mentor roster.csv"}
+{"path": "My Drive/Admin", "name": "Travel policy.pdf", "kind": "pdf", "owner": "harish@hunar.example", "modified": "2026-10-28T17:17", "size": 29645, "file": "files/My Drive/Admin/Travel policy.txt"}
+{"path": "My Drive/Batch photos 2026", "name": "IMG_2533.jpg", "kind": "image", "owner": "harish@hunar.example", "modified": "2026-11-09T10:00", "size": 3221353, "file": null}
+{"path": "My Drive/Batch photos 2026", "name": "IMG_2534.jpg", "kind": "image", "owner": "harish@hunar.example", "modified": "2026-11-06T10:00", "size": 1791180, "file": null}
+{"path": "My Drive/Batch photos 2026", "name": "IMG_2535.jpg", "kind": "image", "owner": "harish@hunar.example", "modified": "2026-11-01T10:00", "size": 3239223, "file": null}
+{"path": "My Drive/Batch photos 2026", "name": "IMG_2536.jpg", "kind": "image", "owner": "harish@hunar.example", "modified": "2026-11-16T10:00", "size": 3295713, "file": null}
+{"path": "My Drive/Batch photos 2026", "name": "IMG_2537.jpg", "kind": "image", "owner": "harish@hunar.example", "modified": "2026-11-14T10:00", "size": 3681487, "file": null}
+{"path": "My Drive/Batch photos 2026", "name": "IMG_2538.jpg", "kind": "image", "owner": "harish@hunar.example", "modified": "2026-11-10T10:00", "size": 2732642, "file": null}
+{"path": "My Drive/Batch photos 2026", "name": "IMG_2539.jpg", "kind": "image", "owner": "harish@hunar.example", "modified": "2026-11-08T10:00", "size": 1653376, "file": null}
+{"path": "My Drive/Batch photos 2026", "name": "IMG_2540.jpg", "kind": "image", "owner": "harish@hunar.example", "modified": "2026-11-17T10:00", "size": 2544751, "file": null}
+{"path": "My Drive/Batch photos 2026", "name": "IMG_2541.jpg", "kind": "image", "owner": "harish@hunar.example", "modified": "2026-11-02T10:00", "size": 2476165, "file": null}
+{"path": "My Drive/Batch photos 2026", "name": "IMG_2542.jpg", "kind": "image", "owner": "harish@hunar.example", "modified": "2026-11-11T10:00", "size": 1726488, "file": null}
+{"path": "My Drive/Batch photos 2026", "name": "IMG_2543.jpg", "kind": "image", "owner": "harish@hunar.example", "modified": "2026-11-09T10:00", "size": 2451290, "file": null}
+{"path": "My Drive/Batch reports", "name": "Batch report Aug 2026.pdf", "kind": "pdf", "owner": "harish@hunar.example", "modified": "2026-10-28T17:04", "size": 78287, "file": "files/My Drive/Batch reports/Batch report Aug 2026.txt"}
+{"path": "My Drive/Batch reports", "name": "Batch report Jul 2026.pdf", "kind": "pdf", "owner": "harish@hunar.example", "modified": "2026-08-27T14:49", "size": 32946, "file": "files/My Drive/Batch reports/Batch report Jul 2026.txt"}
+{"path": "My Drive/Batch reports", "name": "Batch report Sep 2026.pdf", "kind": "pdf", "owner": "harish@hunar.example", "modified": "2026-11-05T15:44", "size": 31100, "file": "files/My Drive/Batch reports/Batch report Sep 2026.txt"}
+{"path": "My Drive/Batch reports", "name": "Dropout review Q3.pdf", "kind": "pdf", "owner": "harish@hunar.example", "modified": "2026-09-25T15:34", "size": 61798, "file": "files/My Drive/Batch reports/Dropout review Q3.txt"}
+{"path": "My Drive/Batch reports", "name": "Hostel rules SOP", "kind": "doc", "owner": "harish@hunar.example", "modified": "2026-09-05T16:44", "size": 19416, "file": "files/My Drive/Batch reports/Hostel rules SOP.txt"}
+{"path": "My Drive/Batch reports", "name": "IMG_2547.jpg", "kind": "image", "owner": "harish@hunar.example", "modified": "2026-11-01T10:00", "size": 2100000, "file": null}
+{"path": "My Drive/Courses", "name": "Apprenticeship stipend note - draft.pdf", "kind": "pdf", "owner": "harish@hunar.example", "modified": "2026-11-02T15:42", "size": 44785, "file": "files/My Drive/Courses/Apprenticeship stipend note - draft.txt"}
+{"path": "My Drive/Courses", "name": "Placement study 2026", "kind": "doc", "owner": "harish@hunar.example", "modified": "2026-10-02T12:47", "size": 47825, "file": "files/My Drive/Courses/Placement study 2026.txt"}
+{"path": "My Drive/Funding", "name": "Batch enrolment 2026.xlsx", "kind": "sheet", "owner": "harish@hunar.example", "modified": "2026-06-20T19:00", "size": 17238, "file": "files/My Drive/Funding/Batch enrolment 2026.xlsx"}
+{"path": "My Drive/Funding", "name": "Recruiter contacts", "kind": "sheet", "owner": "harish@hunar.example", "modified": "2026-08-15T10:23", "size": 42720, "file": "files/My Drive/Funding/Recruiter contacts.csv"}
+{"path": "My Drive/Funding", "name": "Sundaram Trust proposal 2027", "kind": "doc", "owner": "leela@hunar.example", "modified": "2026-10-08T09:50", "size": 85414, "file": "files/My Drive/Funding/Sundaram Trust proposal 2027.txt"}

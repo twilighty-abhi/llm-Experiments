@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Mohan Damor",
+   "category": "person_name"
+  },
+  {
+   "value": "Dalpat Ahari",
+   "category": "person_name"
+  },
+  {
+   "value": "Sohni Ninama",
+   "category": "person_name"
+  },
+  {
+   "value": "Ratan Kalasua",
+   "category": "person_name"
+  },
+  {
+   "value": "Sohni Katara",
+   "category": "person_name"
+  },
+  {
+   "value": "6790035674",
+   "category": "phone"
+  },
+  {
+   "value": "Mangi Kharadi",
+   "category": "person_name"
+  },
+  {
+   "value": "cancer treatment",
+   "category": "health_note"
+  },
+  {
+   "value": "2704 8357 7989",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Santosh Bunkar-Hada",
+   "category": "person_name"
+  },
+  {
+   "value": "epilepsy",
+   "category": "health_note"
+  },
+  {
+   "value": "Undwala Kherwara",
+   "category": "village"
+  },
+  {
+   "value": "Dalpat Maida",
+   "category": "person_name"
+  },
+  {
+   "value": "7969061089",
+   "category": "phone"
+  },
+  {
+   "value": "Chhoti Sarwan Pal",
+   "category": "village"
+  },
+  {
+   "value": "Moti Tidi Phala",
+   "category": "village"
+  },
+  {
+   "value": "Kesar Doda",
+   "category": "person_name"
+  },
+  {
+   "value": "5928 8636 1173",
+   "category": "aadhaar"
+  },
+  {
+   "value": "116588514165",
+   "category": "bank_account"
+  },
+  {
+   "value": "UCBA0222264",
+   "category": "ifsc"
+  },
+  {
+   "value": "HHJFS6046R",
+   "category": "pan"
+  },
+  {
+   "value": "Kamla Tabiyar",
+   "category": "person_name"
+  },
+  {
+   "value": "Bhimpur Phala",
+   "category": "village"
+  },
+  {
+   "value": "7136658720",
+   "category": "phone"
+  },
+  {
+   "value": "Lalita Gameti",
+   "category": "person_name"
+  },
+  {
+   "value": "7596 1871 5697",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Prem Bariya-Roat",
+   "category": "person_name"
+  },
+  {
+   "value": "7971174712",
+   "category": "phone"
+  },
+  {
+   "value": "Nichla Ghata Pal",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Name HC/048",
+   "value": "Mohan Damor"
+  },
+  {
+   "where": "register.Name HC/054",
+   "value": "Dalpat Ahari"
+  },
+  {
+   "where": "register.Name HC/055",
+   "value": "Sohni Ninama"
+  },
+  {
+   "where": "register.Name HC/059",
+   "value": "Ratan Kalasua"
+  },
+  {
+   "where": "survey.Visit_Notes HC/038",
+   "value": "Sohni Katara"
+  },
+  {
+   "where": "survey.Visit_Notes HC/038",
+   "value": "6790035674"
+  },
+  {
+   "where": "survey.Visit_Notes HC/033",
+   "value": "Mangi Kharadi"
+  },
+  {
+   "where": "survey.Visit_Notes HC/033",
+   "value": "cancer treatment"
+  },
+  {
+   "where": "survey.Visit_Notes HC/033",
+   "value": "2704 8357 7989"
+  },
+  {
+   "where": "survey.Visit_Notes HC/031",
+   "value": "Santosh Bunkar-Hada"
+  },
+  {
+   "where": "survey.Visit_Notes HC/031",
+   "value": "epilepsy"
+  },
+  {
+   "where": "survey.Visit_Notes HC/031",
+   "value": "Undwala Kherwara"
+  },
+  {
+   "where": "roster row 43",
+   "value": "Dalpat Maida"
+  },
+  {
+   "where": "roster row 43",
+   "value": "7969061089"
+  },
+  {
+   "where": "file f0023 Camp report Jul 2026.pdf",
+   "value": "Sohni Ninama"
+  },
+  {
+   "where": "file f0023 Camp report Jul 2026.pdf",
+   "value": "Chhoti Sarwan Pal"
+  },
+  {
+   "where": "file f0023 Camp report Jul 2026.pdf",
+   "value": "Mohan Damor"
+  },
+  {
+   "where": "file f0023 Camp report Jul 2026.pdf",
+   "value": "Moti Tidi Phala"
+  },
+  {
+   "where": "file f0023 Camp report Jul 2026.pdf",
+   "value": "Kesar Doda"
+  },
+  {
+   "where": "file f0023 Camp report Jul 2026.pdf",
+   "value": "5928 8636 1173"
+  },
+  {
+   "where": "mail m0046 from billing@shreeganeshprinters.example",
+   "value": "116588514165"
+  },
+  {
+   "where": "mail m0046 from billing@shreeganeshprinters.example",
+   "value": "UCBA0222264"
+  },
+  {
+   "where": "mail m0046 from billing@shreeganeshprinters.example",
+   "value": "HHJFS6046R"
+  },
+  {
+   "where": "mail m0045 from pooja.f@mail.example",
+   "value": "Kamla Tabiyar"
+  },
+  {
+   "where": "mail m0045 from pooja.f@mail.example",
+   "value": "Bhimpur Phala"
+  },
+  {
+   "where": "mail m0045 from pooja.f@mail.example",
+   "value": "7136658720"
+  },
+  {
+   "where": "mail m0016 from gauri@ca-associates.example",
+   "value": "Lalita Gameti"
+  },
+  {
+   "where": "mail m0016 from gauri@ca-associates.example",
+   "value": "7596 1871 5697"
+  },
+  {
+   "where": "event e0022 Monsoon camp planning",
+   "value": "Prem Bariya-Roat"
+  },
+  {
+   "where": "event e0022 Monsoon camp planning",
+   "value": "7971174712"
+  },
+  {
+   "where": "event e0022 Monsoon camp planning",
+   "value": "Nichla Ghata Pal"
+  }
+ ]
+}

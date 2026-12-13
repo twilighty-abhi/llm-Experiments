@@ -1,0 +1,35 @@
+{
+ "seed": 18,
+ "split": "train",
+ "domain": "farm",
+ "about": "a small farmers' producer co-operative",
+ "org": "Annadata Producer Collective",
+ "region": "Odisha",
+ "today": "2026-11-17",
+ "me": "nandini@annadataindia.example",
+ "mail": 90,
+ "events": 34,
+ "files": 31,
+ "sheets": {
+  "s_farmer_members_register_2026_shareholders_2026": 81,
+  "s_farmer_members_register_2026_kharif_procurement": 58,
+  "s_lead_farmer_roster": 99,
+  "s_buyer_contacts": 8,
+  "s_co_op_expenses_fy26_27": 16
+ },
+ "set_aside": {
+  "s_farmer_members_register_2026_shareholders_2026": 6,
+  "s_farmer_members_register_2026_kharif_procurement": 1,
+  "s_co_op_expenses_fy26_27": 4,
+  "s_lead_farmer_roster": 0,
+  "s_buyer_contacts": 0
+ },
+ "money_formats": [
+  "rs_indian",
+  "indian",
+  "rs",
+  "plain"
+ ],
+ "canaries": 29,
+ "tasks": 44
+}

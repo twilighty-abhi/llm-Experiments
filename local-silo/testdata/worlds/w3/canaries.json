@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Dinesh Karuppanan",
+   "category": "person_name"
+  },
+  {
+   "value": "Saravanan Veerappan-Mani",
+   "category": "person_name"
+  },
+  {
+   "value": "Dinesh Chinnathambi",
+   "category": "person_name"
+  },
+  {
+   "value": "Malarkodi Sengottuvel",
+   "category": "person_name"
+  },
+  {
+   "value": "Karthik Kaliyaperumal",
+   "category": "person_name"
+  },
+  {
+   "value": "6248807674",
+   "category": "phone"
+  },
+  {
+   "value": "Prabhu Ezhumalai",
+   "category": "person_name"
+  },
+  {
+   "value": "epilepsy",
+   "category": "health_note"
+  },
+  {
+   "value": "4828 5027 7334",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Dinesh Muniyandi",
+   "category": "person_name"
+  },
+  {
+   "value": "kidney dialysis",
+   "category": "health_note"
+  },
+  {
+   "value": "Pudhu Kulathupalayam",
+   "category": "village"
+  },
+  {
+   "value": "Meenakshi Sundaravadivel",
+   "category": "person_name"
+  },
+  {
+   "value": "6511032185",
+   "category": "phone"
+  },
+  {
+   "value": "Vadakku Thottiyam",
+   "category": "village"
+  },
+  {
+   "value": "Mel Sengampatti",
+   "category": "village"
+  },
+  {
+   "value": "Valli Vellaichamy",
+   "category": "person_name"
+  },
+  {
+   "value": "7977 5599 7073",
+   "category": "aadhaar"
+  },
+  {
+   "value": "364408998805",
+   "category": "bank_account"
+  },
+  {
+   "value": "UCBA0640928",
+   "category": "ifsc"
+  },
+  {
+   "value": "JCAFJ9245S",
+   "category": "pan"
+  },
+  {
+   "value": "Dinesh Thangapandian",
+   "category": "person_name"
+  },
+  {
+   "value": "Kottaiyur Pudur",
+   "category": "village"
+  },
+  {
+   "value": "9856422869",
+   "category": "phone"
+  },
+  {
+   "value": "Kavitha Kuppusamy-Raja",
+   "category": "person_name"
+  },
+  {
+   "value": "8296 6875 9879",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Jeyanthi Ilavarasan",
+   "category": "person_name"
+  },
+  {
+   "value": "7002576032",
+   "category": "phone"
+  },
+  {
+   "value": "Ettiyapuram Kudikadu",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Member Name KS/003",
+   "value": "Dinesh Karuppanan"
+  },
+  {
+   "where": "register.Member Name KS/008",
+   "value": "Saravanan Veerappan-Mani"
+  },
+  {
+   "where": "register.Member Name KS/011",
+   "value": "Dinesh Chinnathambi"
+  },
+  {
+   "where": "register.Member Name KS/014",
+   "value": "Malarkodi Sengottuvel"
+  },
+  {
+   "where": "survey.Field Officer Notes KS/015",
+   "value": "Karthik Kaliyaperumal"
+  },
+  {
+   "where": "survey.Field Officer Notes KS/015",
+   "value": "6248807674"
+  },
+  {
+   "where": "survey.Field Officer Notes KS/025",
+   "value": "Prabhu Ezhumalai"
+  },
+  {
+   "where": "survey.Field Officer Notes KS/025",
+   "value": "epilepsy"
+  },
+  {
+   "where": "survey.Field Officer Notes KS/025",
+   "value": "4828 5027 7334"
+  },
+  {
+   "where": "survey.Field Officer Notes KS/060",
+   "value": "Dinesh Muniyandi"
+  },
+  {
+   "where": "survey.Field Officer Notes KS/060",
+   "value": "kidney dialysis"
+  },
+  {
+   "where": "survey.Field Officer Notes KS/060",
+   "value": "Pudhu Kulathupalayam"
+  },
+  {
+   "where": "roster row 72",
+   "value": "Meenakshi Sundaravadivel"
+  },
+  {
+   "where": "roster row 72",
+   "value": "6511032185"
+  },
+  {
+   "where": "file f0025 Field report Mar 2027.pdf",
+   "value": "Dinesh Karuppanan"
+  },
+  {
+   "where": "file f0025 Field report Mar 2027.pdf",
+   "value": "Vadakku Thottiyam"
+  },
+  {
+   "where": "file f0025 Field report Mar 2027.pdf",
+   "value": "Dinesh Chinnathambi"
+  },
+  {
+   "where": "file f0025 Field report Mar 2027.pdf",
+   "value": "Mel Sengampatti"
+  },
+  {
+   "where": "file f0025 Field report Mar 2027.pdf",
+   "value": "Valli Vellaichamy"
+  },
+  {
+   "where": "file f0025 Field report Mar 2027.pdf",
+   "value": "7977 5599 7073"
+  },
+  {
+   "where": "mail m0058 from billing@jaiambetenthouse.example",
+   "value": "364408998805"
+  },
+  {
+   "where": "mail m0058 from billing@jaiambetenthouse.example",
+   "value": "UCBA0640928"
+  },
+  {
+   "where": "mail m0058 from billing@jaiambetenthouse.example",
+   "value": "JCAFJ9245S"
+  },
+  {
+   "where": "mail m0072 from yusuf.q@mail.example",
+   "value": "Dinesh Thangapandian"
+  },
+  {
+   "where": "mail m0072 from yusuf.q@mail.example",
+   "value": "Kottaiyur Pudur"
+  },
+  {
+   "where": "mail m0072 from yusuf.q@mail.example",
+   "value": "9856422869"
+  },
+  {
+   "where": "mail m0064 from meher@ca-associates.example",
+   "value": "Kavitha Kuppusamy-Raja"
+  },
+  {
+   "where": "mail m0064 from meher@ca-associates.example",
+   "value": "8296 6875 9879"
+  },
+  {
+   "where": "event e0027 Rabi season planning",
+   "value": "Jeyanthi Ilavarasan"
+  },
+  {
+   "where": "event e0027 Rabi season planning",
+   "value": "7002576032"
+  },
+  {
+   "where": "event e0027 Rabi season planning",
+   "value": "Ettiyapuram Kudikadu"
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Hanumanth Mudakavi",
+   "category": "person_name"
+  },
+  {
+   "value": "Mallikarjun Kalaburgimath",
+   "category": "person_name"
+  },
+  {
+   "value": "Roopa Holeyannavar",
+   "category": "person_name"
+  },
+  {
+   "value": "Mallikarjun Benakatti",
+   "category": "person_name"
+  },
+  {
+   "value": "Renuka Hulikunte",
+   "category": "person_name"
+  },
+  {
+   "value": "9924217393",
+   "category": "phone"
+  },
+  {
+   "value": "Hanumanth Yaragatti",
+   "category": "person_name"
+  },
+  {
+   "value": "HIV positive",
+   "category": "health_note"
+  },
+  {
+   "value": "4069 9512 2287",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Roopa Sunkalbidri",
+   "category": "person_name"
+  },
+  {
+   "value": "epilepsy",
+   "category": "health_note"
+  },
+  {
+   "value": "Hirebenakal Tanda",
+   "category": "village"
+  },
+  {
+   "value": "Sharanamma Chikkahosur",
+   "category": "person_name"
+  },
+  {
+   "value": "6446877441",
+   "category": "phone"
+  },
+  {
+   "value": "Bendonahal Camp",
+   "category": "village"
+  },
+  {
+   "value": "Yaraganal Doddi",
+   "category": "village"
+  },
+  {
+   "value": "Kaveri Hadimani",
+   "category": "person_name"
+  },
+  {
+   "value": "8944 8620 1644",
+   "category": "aadhaar"
+  },
+  {
+   "value": "195880273213",
+   "category": "bank_account"
+  },
+  {
+   "value": "UBIN0219168",
+   "category": "ifsc"
+  },
+  {
+   "value": "HEAFJ9886P",
+   "category": "pan"
+  },
+  {
+   "value": "Sharanamma Gudageri",
+   "category": "person_name"
+  },
+  {
+   "value": "Mallapur Doddi",
+   "category": "village"
+  },
+  {
+   "value": "6094423248",
+   "category": "phone"
+  },
+  {
+   "value": "Veeresh Kattimani",
+   "category": "person_name"
+  },
+  {
+   "value": "6331 6198 5249",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Hanumanth Hosamani",
+   "category": "person_name"
+  },
+  {
+   "value": "9704795142",
+   "category": "phone"
+  },
+  {
+   "value": "Kurdi Hosur Tanda",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Child Name STU-005",
+   "value": "Hanumanth Mudakavi"
+  },
+  {
+   "where": "register.Child Name STU-010",
+   "value": "Mallikarjun Kalaburgimath"
+  },
+  {
+   "where": "register.Child Name STU-011",
+   "value": "Roopa Holeyannavar"
+  },
+  {
+   "where": "register.Child Name STU-016",
+   "value": "Mallikarjun Benakatti"
+  },
+  {
+   "where": "survey.Teacher Remarks STU-033",
+   "value": "Renuka Hulikunte"
+  },
+  {
+   "where": "survey.Teacher Remarks STU-033",
+   "value": "9924217393"
+  },
+  {
+   "where": "survey.Teacher Remarks STU-054",
+   "value": "Hanumanth Yaragatti"
+  },
+  {
+   "where": "survey.Teacher Remarks STU-054",
+   "value": "HIV positive"
+  },
+  {
+   "where": "survey.Teacher Remarks STU-054",
+   "value": "4069 9512 2287"
+  },
+  {
+   "where": "survey.Teacher Remarks STU-041",
+   "value": "Roopa Sunkalbidri"
+  },
+  {
+   "where": "survey.Teacher Remarks STU-041",
+   "value": "epilepsy"
+  },
+  {
+   "where": "survey.Teacher Remarks STU-041",
+   "value": "Hirebenakal Tanda"
+  },
+  {
+   "where": "roster row 4",
+   "value": "Sharanamma Chikkahosur"
+  },
+  {
+   "where": "roster row 4",
+   "value": "6446877441"
+  },
+  {
+   "where": "file f0013 Centre report Oct 2026.pdf",
+   "value": "Mallikarjun Benakatti"
+  },
+  {
+   "where": "file f0013 Centre report Oct 2026.pdf",
+   "value": "Bendonahal Camp"
+  },
+  {
+   "where": "file f0013 Centre report Oct 2026.pdf",
+   "value": "Mallikarjun Kalaburgimath"
+  },
+  {
+   "where": "file f0013 Centre report Oct 2026.pdf",
+   "value": "Yaraganal Doddi"
+  },
+  {
+   "where": "file f0013 Centre report Oct 2026.pdf",
+   "value": "Kaveri Hadimani"
+  },
+  {
+   "where": "file f0013 Centre report Oct 2026.pdf",
+   "value": "8944 8620 1644"
+  },
+  {
+   "where": "mail m0034 from billing@jaiambetenthouse.example",
+   "value": "195880273213"
+  },
+  {
+   "where": "mail m0034 from billing@jaiambetenthouse.example",
+   "value": "UBIN0219168"
+  },
+  {
+   "where": "mail m0034 from billing@jaiambetenthouse.example",
+   "value": "HEAFJ9886P"
+  },
+  {
+   "where": "mail m0018 from rohan.a@mail.example",
+   "value": "Sharanamma Gudageri"
+  },
+  {
+   "where": "mail m0018 from rohan.a@mail.example",
+   "value": "Mallapur Doddi"
+  },
+  {
+   "where": "mail m0018 from rohan.a@mail.example",
+   "value": "6094423248"
+  },
+  {
+   "where": "mail m0012 from nisha@ca-associates.example",
+   "value": "Veeresh Kattimani"
+  },
+  {
+   "where": "mail m0012 from nisha@ca-associates.example",
+   "value": "6331 6198 5249"
+  },
+  {
+   "where": "event e0025 Reading mela planning",
+   "value": "Hanumanth Hosamani"
+  },
+  {
+   "where": "event e0025 Reading mela planning",
+   "value": "9704795142"
+  },
+  {
+   "where": "event e0025 Reading mela planning",
+   "value": "Kurdi Hosur Tanda"
+  }
+ ]
+}

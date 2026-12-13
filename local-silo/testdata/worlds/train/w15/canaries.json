@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Kusum Bansphor",
+   "category": "person_name"
+  },
+  {
+   "value": "Savitri Kotwar",
+   "category": "person_name"
+  },
+  {
+   "value": "Pappu Nunkhar",
+   "category": "person_name"
+  },
+  {
+   "value": "Arvind Dhimar",
+   "category": "person_name"
+  },
+  {
+   "value": "Laxmi Rajbhar-Pal",
+   "category": "person_name"
+  },
+  {
+   "value": "9558145498",
+   "category": "phone"
+  },
+  {
+   "value": "Sunaina Sour",
+   "category": "person_name"
+  },
+  {
+   "value": "tuberculosis",
+   "category": "health_note"
+  },
+  {
+   "value": "8955 7001 9694",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Ghanshyam Khangar-Raja",
+   "category": "person_name"
+  },
+  {
+   "value": "HIV positive",
+   "category": "health_note"
+  },
+  {
+   "value": "Chiraula Majra",
+   "category": "village"
+  },
+  {
+   "value": "Rajaram Barehdia",
+   "category": "person_name"
+  },
+  {
+   "value": "7108267414",
+   "category": "phone"
+  },
+  {
+   "value": "Chhapri Kheda",
+   "category": "village"
+  },
+  {
+   "value": "Kudila Kheda",
+   "category": "village"
+  },
+  {
+   "value": "Rajaram Gond-Parteti",
+   "category": "person_name"
+  },
+  {
+   "value": "2475 8398 4260",
+   "category": "aadhaar"
+  },
+  {
+   "value": "931234178359",
+   "category": "bank_account"
+  },
+  {
+   "value": "CNRB0451745",
+   "category": "ifsc"
+  },
+  {
+   "value": "QSTFJ4000V",
+   "category": "pan"
+  },
+  {
+   "value": "Rekha Chidar",
+   "category": "person_name"
+  },
+  {
+   "value": "Gorakhpura Majra",
+   "category": "village"
+  },
+  {
+   "value": "9472581185",
+   "category": "phone"
+  },
+  {
+   "value": "Rajaram Kachhi-Gaur",
+   "category": "person_name"
+  },
+  {
+   "value": "8232 6855 7529",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Savitri Saharia",
+   "category": "person_name"
+  },
+  {
+   "value": "6956328737",
+   "category": "phone"
+  },
+  {
+   "value": "Bhatgawan Tola",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Member Name MEM-031",
+   "value": "Kusum Bansphor"
+  },
+  {
+   "where": "register.Member Name MEM-034",
+   "value": "Savitri Kotwar"
+  },
+  {
+   "where": "register.Member Name MEM-037",
+   "value": "Pappu Nunkhar"
+  },
+  {
+   "where": "register.Member Name MEM-040",
+   "value": "Arvind Dhimar"
+  },
+  {
+   "where": "survey.CRP Notes MEM-050",
+   "value": "Laxmi Rajbhar-Pal"
+  },
+  {
+   "where": "survey.CRP Notes MEM-050",
+   "value": "9558145498"
+  },
+  {
+   "where": "survey.CRP Notes MEM-048",
+   "value": "Sunaina Sour"
+  },
+  {
+   "where": "survey.CRP Notes MEM-048",
+   "value": "tuberculosis"
+  },
+  {
+   "where": "survey.CRP Notes MEM-048",
+   "value": "8955 7001 9694"
+  },
+  {
+   "where": "survey.CRP Notes MEM-013",
+   "value": "Ghanshyam Khangar-Raja"
+  },
+  {
+   "where": "survey.CRP Notes MEM-013",
+   "value": "HIV positive"
+  },
+  {
+   "where": "survey.CRP Notes MEM-013",
+   "value": "Chiraula Majra"
+  },
+  {
+   "where": "roster row 29",
+   "value": "Rajaram Barehdia"
+  },
+  {
+   "where": "roster row 29",
+   "value": "7108267414"
+  },
+  {
+   "where": "file f0013 Cluster report Sep 2026.pdf",
+   "value": "Pappu Nunkhar"
+  },
+  {
+   "where": "file f0013 Cluster report Sep 2026.pdf",
+   "value": "Chhapri Kheda"
+  },
+  {
+   "where": "file f0013 Cluster report Sep 2026.pdf",
+   "value": "Savitri Kotwar"
+  },
+  {
+   "where": "file f0013 Cluster report Sep 2026.pdf",
+   "value": "Kudila Kheda"
+  },
+  {
+   "where": "file f0013 Cluster report Sep 2026.pdf",
+   "value": "Rajaram Gond-Parteti"
+  },
+  {
+   "where": "file f0013 Cluster report Sep 2026.pdf",
+   "value": "2475 8398 4260"
+  },
+  {
+   "where": "mail m0029 from billing@jaiambetenthouse.example",
+   "value": "931234178359"
+  },
+  {
+   "where": "mail m0029 from billing@jaiambetenthouse.example",
+   "value": "CNRB0451745"
+  },
+  {
+   "where": "mail m0029 from billing@jaiambetenthouse.example",
+   "value": "QSTFJ4000V"
+  },
+  {
+   "where": "mail m0018 from esha.a@mail.example",
+   "value": "Rekha Chidar"
+  },
+  {
+   "where": "mail m0018 from esha.a@mail.example",
+   "value": "Gorakhpura Majra"
+  },
+  {
+   "where": "mail m0018 from esha.a@mail.example",
+   "value": "9472581185"
+  },
+  {
+   "where": "mail m0033 from ruchi@ca-associates.example",
+   "value": "Rajaram Kachhi-Gaur"
+  },
+  {
+   "where": "mail m0033 from ruchi@ca-associates.example",
+   "value": "8232 6855 7529"
+  },
+  {
+   "where": "event e0030 Federation AGM planning",
+   "value": "Savitri Saharia"
+  },
+  {
+   "where": "event e0030 Federation AGM planning",
+   "value": "6956328737"
+  },
+  {
+   "where": "event e0030 Federation AGM planning",
+   "value": "Bhatgawan Tola"
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "seed": 3,
+ "split": "eval",
+ "domain": "farm",
+ "about": "a small farmers' producer co-operative",
+ "org": "Annadata Producer Collective",
+ "region": "Tamil Nadu",
+ "today": "2027-05-12",
+ "me": "aarti@annadataorg.example",
+ "mail": 94,
+ "events": 36,
+ "files": 31,
+ "sheets": {
+  "s_shareholder_ledger_2027_shareholders_2027": 83,
+  "s_shareholder_ledger_2027_procurement_apr": 47,
+  "s_field_staff_list": 91,
+  "s_buyer_contacts": 8,
+  "s_procurement_costs_2027": 19
+ },
+ "set_aside": {
+  "s_shareholder_ledger_2027_shareholders_2027": 6,
+  "s_shareholder_ledger_2027_procurement_apr": 1,
+  "s_procurement_costs_2027": 4,
+  "s_field_staff_list": 0,
+  "s_buyer_contacts": 0
+ },
+ "money_formats": [
+  "rsdot",
+  "rs",
+  "plain",
+  "dash"
+ ],
+ "canaries": 29,
+ "tasks": 44
+}

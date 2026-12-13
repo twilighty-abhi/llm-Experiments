@@ -1,0 +1,35 @@
+{
+ "seed": 9,
+ "split": "train",
+ "domain": "skilling",
+ "about": "a vocational training centre for young people",
+ "org": "Kaushal Path Trust",
+ "region": "Rajasthan",
+ "today": "2026-10-20",
+ "me": "shalini@kaushalorg.example",
+ "mail": 85,
+ "events": 39,
+ "files": 30,
+ "sheets": {
+  "s_trainee_register_2026_trainees": 58,
+  "s_trainee_register_2026_placement_tracker": 51,
+  "s_mentor_roster": 71,
+  "s_employer_leads": 8,
+  "s_batch_costs_2026": 16
+ },
+ "set_aside": {
+  "s_trainee_register_2026_trainees": 5,
+  "s_trainee_register_2026_placement_tracker": 0,
+  "s_batch_costs_2026": 4,
+  "s_mentor_roster": 0,
+  "s_employer_leads": 0
+ },
+ "money_formats": [
+  "dash",
+  "rsdot",
+  "plain",
+  "indian"
+ ],
+ "canaries": 29,
+ "tasks": 44
+}

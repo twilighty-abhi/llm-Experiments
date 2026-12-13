@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Dipak Brahma-Swargiary",
+   "category": "person_name"
+  },
+  {
+   "value": "Utpal Hazowary",
+   "category": "person_name"
+  },
+  {
+   "value": "Utpal Ojah",
+   "category": "person_name"
+  },
+  {
+   "value": "Bitopan Kachari",
+   "category": "person_name"
+  },
+  {
+   "value": "Rumi Rongpi",
+   "category": "person_name"
+  },
+  {
+   "value": "9808688141",
+   "category": "phone"
+  },
+  {
+   "value": "Dipak Pegu-Doley",
+   "category": "person_name"
+  },
+  {
+   "value": "epilepsy",
+   "category": "health_note"
+  },
+  {
+   "value": "9380 8190 4998",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Rumi Lahkar",
+   "category": "person_name"
+  },
+  {
+   "value": "HIV positive",
+   "category": "health_note"
+  },
+  {
+   "value": "Bhatkuchi Pathar",
+   "category": "village"
+  },
+  {
+   "value": "Pranjal Narzary",
+   "category": "person_name"
+  },
+  {
+   "value": "6926035682",
+   "category": "phone"
+  },
+  {
+   "value": "Nij Kaurbaha Chuburi",
+   "category": "village"
+  },
+  {
+   "value": "Kharupetia Pam",
+   "category": "village"
+  },
+  {
+   "value": "Dipali Basumatary",
+   "category": "person_name"
+  },
+  {
+   "value": "7142 5507 0389",
+   "category": "aadhaar"
+  },
+  {
+   "value": "53942079694564",
+   "category": "bank_account"
+  },
+  {
+   "value": "CNRB0858305",
+   "category": "ifsc"
+  },
+  {
+   "value": "AASFS2159V",
+   "category": "pan"
+  },
+  {
+   "value": "Bhaskar Mushahary",
+   "category": "person_name"
+  },
+  {
+   "value": "Ulubari Chapori",
+   "category": "village"
+  },
+  {
+   "value": "6441444120",
+   "category": "phone"
+  },
+  {
+   "value": "Anima Bhuyan-Patgiri",
+   "category": "person_name"
+  },
+  {
+   "value": "7564 6240 2101",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Pallabi Rabha-Hakacham",
+   "category": "person_name"
+  },
+  {
+   "value": "9770316986",
+   "category": "phone"
+  },
+  {
+   "value": "Batabari Pathar",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Member_Name M/019",
+   "value": "Dipak Brahma-Swargiary"
+  },
+  {
+   "where": "register.Member_Name M/026",
+   "value": "Utpal Hazowary"
+  },
+  {
+   "where": "register.Member_Name M/028",
+   "value": "Utpal Ojah"
+  },
+  {
+   "where": "register.Member_Name M/030",
+   "value": "Bitopan Kachari"
+  },
+  {
+   "where": "survey.CRP_Notes M/039",
+   "value": "Rumi Rongpi"
+  },
+  {
+   "where": "survey.CRP_Notes M/039",
+   "value": "9808688141"
+  },
+  {
+   "where": "survey.CRP_Notes M/011",
+   "value": "Dipak Pegu-Doley"
+  },
+  {
+   "where": "survey.CRP_Notes M/011",
+   "value": "epilepsy"
+  },
+  {
+   "where": "survey.CRP_Notes M/011",
+   "value": "9380 8190 4998"
+  },
+  {
+   "where": "survey.CRP_Notes M/021",
+   "value": "Rumi Lahkar"
+  },
+  {
+   "where": "survey.CRP_Notes M/021",
+   "value": "HIV positive"
+  },
+  {
+   "where": "survey.CRP_Notes M/021",
+   "value": "Bhatkuchi Pathar"
+  },
+  {
+   "where": "roster row 32",
+   "value": "Pranjal Narzary"
+  },
+  {
+   "where": "roster row 32",
+   "value": "6926035682"
+  },
+  {
+   "where": "file f0012 Cluster report Feb 2027.pdf",
+   "value": "Utpal Hazowary"
+  },
+  {
+   "where": "file f0012 Cluster report Feb 2027.pdf",
+   "value": "Nij Kaurbaha Chuburi"
+  },
+  {
+   "where": "file f0012 Cluster report Feb 2027.pdf",
+   "value": "Utpal Ojah"
+  },
+  {
+   "where": "file f0012 Cluster report Feb 2027.pdf",
+   "value": "Kharupetia Pam"
+  },
+  {
+   "where": "file f0012 Cluster report Feb 2027.pdf",
+   "value": "Dipali Basumatary"
+  },
+  {
+   "where": "file f0012 Cluster report Feb 2027.pdf",
+   "value": "7142 5507 0389"
+  },
+  {
+   "where": "mail m0005 from billing@shreeganeshprinters.example",
+   "value": "53942079694564"
+  },
+  {
+   "where": "mail m0005 from billing@shreeganeshprinters.example",
+   "value": "CNRB0858305"
+  },
+  {
+   "where": "mail m0005 from billing@shreeganeshprinters.example",
+   "value": "AASFS2159V"
+  },
+  {
+   "where": "mail m0023 from manish.m@mail.example",
+   "value": "Bhaskar Mushahary"
+  },
+  {
+   "where": "mail m0023 from manish.m@mail.example",
+   "value": "Ulubari Chapori"
+  },
+  {
+   "where": "mail m0023 from manish.m@mail.example",
+   "value": "6441444120"
+  },
+  {
+   "where": "mail m0041 from arvind@ca-associates.example",
+   "value": "Anima Bhuyan-Patgiri"
+  },
+  {
+   "where": "mail m0041 from arvind@ca-associates.example",
+   "value": "7564 6240 2101"
+  },
+  {
+   "where": "event e0025 Federation AGM planning",
+   "value": "Pallabi Rabha-Hakacham"
+  },
+  {
+   "where": "event e0025 Federation AGM planning",
+   "value": "9770316986"
+  },
+  {
+   "where": "event e0025 Federation AGM planning",
+   "value": "Batabari Pathar"
+  }
+ ]
+}

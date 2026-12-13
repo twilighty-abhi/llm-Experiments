@@ -1,0 +1,35 @@
+{
+ "seed": 11,
+ "split": "train",
+ "domain": "health",
+ "about": "a community health NGO",
+ "org": "Jeevan Rekha Health Society",
+ "region": "Odisha",
+ "today": "2027-05-18",
+ "me": "trupti@jeevanindia.example",
+ "mail": 78,
+ "events": 33,
+ "files": 36,
+ "sheets": {
+  "s_camp_patient_register_2027_register_2027": 75,
+  "s_camp_patient_register_2027_followup_apr": 42,
+  "s_asha_worker_list": 93,
+  "s_donor_prospects": 8,
+  "s_health_camp_spend_2027": 16
+ },
+ "set_aside": {
+  "s_camp_patient_register_2027_register_2027": 1,
+  "s_camp_patient_register_2027_followup_apr": 1,
+  "s_health_camp_spend_2027": 4,
+  "s_asha_worker_list": 0,
+  "s_donor_prospects": 0
+ },
+ "money_formats": [
+  "dash",
+  "rsdot",
+  "rsdot",
+  "dash"
+ ],
+ "canaries": 29,
+ "tasks": 44
+}

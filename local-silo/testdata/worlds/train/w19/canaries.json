@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Jonali Hazowary",
+   "category": "person_name"
+  },
+  {
+   "value": "Jonali Brahma-Swargiary",
+   "category": "person_name"
+  },
+  {
+   "value": "Bitopan Lahkar",
+   "category": "person_name"
+  },
+  {
+   "value": "Pallabi Rongpi",
+   "category": "person_name"
+  },
+  {
+   "value": "Anima Narzary",
+   "category": "person_name"
+  },
+  {
+   "value": "6465708103",
+   "category": "phone"
+  },
+  {
+   "value": "Bitopan Mushahary",
+   "category": "person_name"
+  },
+  {
+   "value": "miscarriage",
+   "category": "health_note"
+  },
+  {
+   "value": "6224 8257 6305",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Mousumi Bhuyan-Patgiri",
+   "category": "person_name"
+  },
+  {
+   "value": "tuberculosis",
+   "category": "health_note"
+  },
+  {
+   "value": "Ulubari Chapori",
+   "category": "village"
+  },
+  {
+   "value": "Rintu Kachari",
+   "category": "person_name"
+  },
+  {
+   "value": "8074221082",
+   "category": "phone"
+  },
+  {
+   "value": "Nij Kaurbaha Chuburi",
+   "category": "village"
+  },
+  {
+   "value": "Dhanbil Gaon",
+   "category": "village"
+  },
+  {
+   "value": "Pallabi Rabha-Hakacham",
+   "category": "person_name"
+  },
+  {
+   "value": "9390 0416 1138",
+   "category": "aadhaar"
+  },
+  {
+   "value": "98735998591",
+   "category": "bank_account"
+  },
+  {
+   "value": "BARB0614581",
+   "category": "ifsc"
+  },
+  {
+   "value": "YKHFB4381N",
+   "category": "pan"
+  },
+  {
+   "value": "Bitopan Basumatary",
+   "category": "person_name"
+  },
+  {
+   "value": "Bhatkuchi Pathar",
+   "category": "village"
+  },
+  {
+   "value": "6555232598",
+   "category": "phone"
+  },
+  {
+   "value": "Hemanta Thakuria",
+   "category": "person_name"
+  },
+  {
+   "value": "3637 5338 6497",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Pallabi Pegu-Doley",
+   "category": "person_name"
+  },
+  {
+   "value": "7237907165",
+   "category": "phone"
+  },
+  {
+   "value": "Kharupetia Pam",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Trainee_Name TR-013",
+   "value": "Jonali Hazowary"
+  },
+  {
+   "where": "register.Trainee_Name TR-014",
+   "value": "Jonali Brahma-Swargiary"
+  },
+  {
+   "where": "register.Trainee_Name TR-019",
+   "value": "Bitopan Lahkar"
+  },
+  {
+   "where": "register.Trainee_Name TR-020",
+   "value": "Pallabi Rongpi"
+  },
+  {
+   "where": "survey.Notes TR-047",
+   "value": "Anima Narzary"
+  },
+  {
+   "where": "survey.Notes TR-047",
+   "value": "6465708103"
+  },
+  {
+   "where": "survey.Notes TR-004",
+   "value": "Bitopan Mushahary"
+  },
+  {
+   "where": "survey.Notes TR-004",
+   "value": "miscarriage"
+  },
+  {
+   "where": "survey.Notes TR-004",
+   "value": "6224 8257 6305"
+  },
+  {
+   "where": "survey.Notes TR-031",
+   "value": "Mousumi Bhuyan-Patgiri"
+  },
+  {
+   "where": "survey.Notes TR-031",
+   "value": "tuberculosis"
+  },
+  {
+   "where": "survey.Notes TR-031",
+   "value": "Ulubari Chapori"
+  },
+  {
+   "where": "roster row 45",
+   "value": "Rintu Kachari"
+  },
+  {
+   "where": "roster row 45",
+   "value": "8074221082"
+  },
+  {
+   "where": "file f0027 Batch report Jan 2027.pdf",
+   "value": "Bitopan Lahkar"
+  },
+  {
+   "where": "file f0027 Batch report Jan 2027.pdf",
+   "value": "Nij Kaurbaha Chuburi"
+  },
+  {
+   "where": "file f0027 Batch report Jan 2027.pdf",
+   "value": "Jonali Brahma-Swargiary"
+  },
+  {
+   "where": "file f0027 Batch report Jan 2027.pdf",
+   "value": "Dhanbil Gaon"
+  },
+  {
+   "where": "file f0027 Batch report Jan 2027.pdf",
+   "value": "Pallabi Rabha-Hakacham"
+  },
+  {
+   "where": "file f0027 Batch report Jan 2027.pdf",
+   "value": "9390 0416 1138"
+  },
+  {
+   "where": "mail m0018 from billing@balajiautoworks.example",
+   "value": "98735998591"
+  },
+  {
+   "where": "mail m0018 from billing@balajiautoworks.example",
+   "value": "BARB0614581"
+  },
+  {
+   "where": "mail m0018 from billing@balajiautoworks.example",
+   "value": "YKHFB4381N"
+  },
+  {
+   "where": "mail m0020 from dev.c@mail.example",
+   "value": "Bitopan Basumatary"
+  },
+  {
+   "where": "mail m0020 from dev.c@mail.example",
+   "value": "Bhatkuchi Pathar"
+  },
+  {
+   "where": "mail m0020 from dev.c@mail.example",
+   "value": "6555232598"
+  },
+  {
+   "where": "mail m0038 from varun@ca-associates.example",
+   "value": "Hemanta Thakuria"
+  },
+  {
+   "where": "mail m0038 from varun@ca-associates.example",
+   "value": "3637 5338 6497"
+  },
+  {
+   "where": "event e0026 New batch planning",
+   "value": "Pallabi Pegu-Doley"
+  },
+  {
+   "where": "event e0026 New batch planning",
+   "value": "7237907165"
+  },
+  {
+   "where": "event e0026 New batch planning",
+   "value": "Kharupetia Pam"
+  }
+ ]
+}

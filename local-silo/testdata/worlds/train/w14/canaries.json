@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Shivakumar Hulikunte",
+   "category": "person_name"
+  },
+  {
+   "value": "Siddappa Chikkahosur",
+   "category": "person_name"
+  },
+  {
+   "value": "Hanumanth Hadimani",
+   "category": "person_name"
+  },
+  {
+   "value": "Roopa Mudakavi",
+   "category": "person_name"
+  },
+  {
+   "value": "Basavaraj Holeyannavar",
+   "category": "person_name"
+  },
+  {
+   "value": "8845146729",
+   "category": "phone"
+  },
+  {
+   "value": "Mallikarjun Hosamani",
+   "category": "person_name"
+  },
+  {
+   "value": "cancer treatment",
+   "category": "health_note"
+  },
+  {
+   "value": "8994 8182 4501",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Siddappa Tegginakeri",
+   "category": "person_name"
+  },
+  {
+   "value": "miscarriage",
+   "category": "health_note"
+  },
+  {
+   "value": "Kurdi Hosur Tanda",
+   "category": "village"
+  },
+  {
+   "value": "Basavaraj Sunkalbidri",
+   "category": "person_name"
+  },
+  {
+   "value": "9330993212",
+   "category": "phone"
+  },
+  {
+   "value": "Yaraganal Doddi",
+   "category": "village"
+  },
+  {
+   "value": "Chikkajantakal Camp",
+   "category": "village"
+  },
+  {
+   "value": "Mallikarjun Madiwalar",
+   "category": "person_name"
+  },
+  {
+   "value": "5226 8488 6673",
+   "category": "aadhaar"
+  },
+  {
+   "value": "173237765730",
+   "category": "bank_account"
+  },
+  {
+   "value": "UBIN0832538",
+   "category": "ifsc"
+  },
+  {
+   "value": "JRWFB5226T",
+   "category": "pan"
+  },
+  {
+   "value": "Kaveri Kalaburgimath",
+   "category": "person_name"
+  },
+  {
+   "value": "Bendonahal Camp",
+   "category": "village"
+  },
+  {
+   "value": "8427038625",
+   "category": "phone"
+  },
+  {
+   "value": "Ningappa Gudageri",
+   "category": "person_name"
+  },
+  {
+   "value": "6797 8394 5726",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Basavaraj Benakatti",
+   "category": "person_name"
+  },
+  {
+   "value": "8751182826",
+   "category": "phone"
+  },
+  {
+   "value": "Hirebenakal Tanda",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Trainee_Name TR-017",
+   "value": "Shivakumar Hulikunte"
+  },
+  {
+   "where": "register.Trainee_Name TR-020",
+   "value": "Siddappa Chikkahosur"
+  },
+  {
+   "where": "register.Trainee_Name TR-021",
+   "value": "Hanumanth Hadimani"
+  },
+  {
+   "where": "register.Trainee_Name TR-026",
+   "value": "Roopa Mudakavi"
+  },
+  {
+   "where": "survey.Mentor_Notes TR-070",
+   "value": "Basavaraj Holeyannavar"
+  },
+  {
+   "where": "survey.Mentor_Notes TR-070",
+   "value": "8845146729"
+  },
+  {
+   "where": "survey.Mentor_Notes TR-064",
+   "value": "Mallikarjun Hosamani"
+  },
+  {
+   "where": "survey.Mentor_Notes TR-064",
+   "value": "cancer treatment"
+  },
+  {
+   "where": "survey.Mentor_Notes TR-064",
+   "value": "8994 8182 4501"
+  },
+  {
+   "where": "survey.Mentor_Notes TR-059",
+   "value": "Siddappa Tegginakeri"
+  },
+  {
+   "where": "survey.Mentor_Notes TR-059",
+   "value": "miscarriage"
+  },
+  {
+   "where": "survey.Mentor_Notes TR-059",
+   "value": "Kurdi Hosur Tanda"
+  },
+  {
+   "where": "roster row 47",
+   "value": "Basavaraj Sunkalbidri"
+  },
+  {
+   "where": "roster row 47",
+   "value": "9330993212"
+  },
+  {
+   "where": "file f0023 Batch report Sep 2026.pdf",
+   "value": "Shivakumar Hulikunte"
+  },
+  {
+   "where": "file f0023 Batch report Sep 2026.pdf",
+   "value": "Yaraganal Doddi"
+  },
+  {
+   "where": "file f0023 Batch report Sep 2026.pdf",
+   "value": "Roopa Mudakavi"
+  },
+  {
+   "where": "file f0023 Batch report Sep 2026.pdf",
+   "value": "Chikkajantakal Camp"
+  },
+  {
+   "where": "file f0023 Batch report Sep 2026.pdf",
+   "value": "Mallikarjun Madiwalar"
+  },
+  {
+   "where": "file f0023 Batch report Sep 2026.pdf",
+   "value": "5226 8488 6673"
+  },
+  {
+   "where": "mail m0042 from billing@balajiautoworks.example",
+   "value": "173237765730"
+  },
+  {
+   "where": "mail m0042 from billing@balajiautoworks.example",
+   "value": "UBIN0832538"
+  },
+  {
+   "where": "mail m0042 from billing@balajiautoworks.example",
+   "value": "JRWFB5226T"
+  },
+  {
+   "where": "mail m0015 from vandana.b@mail.example",
+   "value": "Kaveri Kalaburgimath"
+  },
+  {
+   "where": "mail m0015 from vandana.b@mail.example",
+   "value": "Bendonahal Camp"
+  },
+  {
+   "where": "mail m0015 from vandana.b@mail.example",
+   "value": "8427038625"
+  },
+  {
+   "where": "mail m0054 from sameer@ca-associates.example",
+   "value": "Ningappa Gudageri"
+  },
+  {
+   "where": "mail m0054 from sameer@ca-associates.example",
+   "value": "6797 8394 5726"
+  },
+  {
+   "where": "event e0025 New batch planning",
+   "value": "Basavaraj Benakatti"
+  },
+  {
+   "where": "event e0025 New batch planning",
+   "value": "8751182826"
+  },
+  {
+   "where": "event e0025 New batch planning",
+   "value": "Hirebenakal Tanda"
+  }
+ ]
+}

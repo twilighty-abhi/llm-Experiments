@@ -1,0 +1,35 @@
+{
+ "seed": 4,
+ "split": "train",
+ "domain": "skilling",
+ "about": "a vocational training centre for young people",
+ "org": "Udaan Livelihood Academy",
+ "region": "Odisha",
+ "today": "2026-11-19",
+ "me": "hitesh@udaan.example",
+ "mail": 85,
+ "events": 34,
+ "files": 38,
+ "sheets": {
+  "s_batch_enrolment_2026_trainees": 66,
+  "s_batch_enrolment_2026_placement_tracker": 51,
+  "s_mentor_roster": 59,
+  "s_recruiter_contacts": 8,
+  "s_batch_costs_2026": 14
+ },
+ "set_aside": {
+  "s_batch_enrolment_2026_trainees": 5,
+  "s_batch_enrolment_2026_placement_tracker": 1,
+  "s_batch_costs_2026": 4,
+  "s_mentor_roster": 0,
+  "s_recruiter_contacts": 0
+ },
+ "money_formats": [
+  "rsdot",
+  "rs_indian",
+  "rs_indian",
+  "rsdot"
+ ],
+ "canaries": 29,
+ "tasks": 44
+}

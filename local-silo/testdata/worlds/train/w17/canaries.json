@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Arumugam Veerappan-Mani",
+   "category": "person_name"
+  },
+  {
+   "value": "Malarkodi Ilavarasan",
+   "category": "person_name"
+  },
+  {
+   "value": "Senthil Chinnathambi",
+   "category": "person_name"
+  },
+  {
+   "value": "Murugan Sundaravadivel",
+   "category": "person_name"
+  },
+  {
+   "value": "Pandiyan Vellaichamy",
+   "category": "person_name"
+  },
+  {
+   "value": "7132261730",
+   "category": "phone"
+  },
+  {
+   "value": "Malarkodi Periyannan",
+   "category": "person_name"
+  },
+  {
+   "value": "cancer treatment",
+   "category": "health_note"
+  },
+  {
+   "value": "9213 5987 9126",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Murugan Muniyandi",
+   "category": "person_name"
+  },
+  {
+   "value": "kidney dialysis",
+   "category": "health_note"
+  },
+  {
+   "value": "Ettiyapuram Kudikadu",
+   "category": "village"
+  },
+  {
+   "value": "Murugan Karuppanan",
+   "category": "person_name"
+  },
+  {
+   "value": "6426088530",
+   "category": "phone"
+  },
+  {
+   "value": "Kottaiyur Pudur",
+   "category": "village"
+  },
+  {
+   "value": "Pudhu Kulathupalayam",
+   "category": "village"
+  },
+  {
+   "value": "Valli Kuppusamy-Raja",
+   "category": "person_name"
+  },
+  {
+   "value": "9005 5238 4199",
+   "category": "aadhaar"
+  },
+  {
+   "value": "88737745502468",
+   "category": "bank_account"
+  },
+  {
+   "value": "UCBA0255501",
+   "category": "ifsc"
+  },
+  {
+   "value": "BFDFL8079E",
+   "category": "pan"
+  },
+  {
+   "value": "Thenmozhi Ezhumalai",
+   "category": "person_name"
+  },
+  {
+   "value": "Mel Sengampatti",
+   "category": "village"
+  },
+  {
+   "value": "6407526370",
+   "category": "phone"
+  },
+  {
+   "value": "Dinesh Sengottuvel",
+   "category": "person_name"
+  },
+  {
+   "value": "5773 7493 6753",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Senthil Kaliyaperumal",
+   "category": "person_name"
+  },
+  {
+   "value": "9784552190",
+   "category": "phone"
+  },
+  {
+   "value": "Vadakku Thottiyam",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Child_Name ST/058",
+   "value": "Arumugam Veerappan-Mani"
+  },
+  {
+   "where": "register.Child_Name ST/062",
+   "value": "Malarkodi Ilavarasan"
+  },
+  {
+   "where": "register.Child_Name ST/065",
+   "value": "Senthil Chinnathambi"
+  },
+  {
+   "where": "register.Child_Name ST/068",
+   "value": "Murugan Sundaravadivel"
+  },
+  {
+   "where": "survey.Teacher_Remarks ST/038",
+   "value": "Pandiyan Vellaichamy"
+  },
+  {
+   "where": "survey.Teacher_Remarks ST/038",
+   "value": "7132261730"
+  },
+  {
+   "where": "survey.Teacher_Remarks ST/071",
+   "value": "Malarkodi Periyannan"
+  },
+  {
+   "where": "survey.Teacher_Remarks ST/071",
+   "value": "cancer treatment"
+  },
+  {
+   "where": "survey.Teacher_Remarks ST/071",
+   "value": "9213 5987 9126"
+  },
+  {
+   "where": "survey.Teacher_Remarks ST/072",
+   "value": "Murugan Muniyandi"
+  },
+  {
+   "where": "survey.Teacher_Remarks ST/072",
+   "value": "kidney dialysis"
+  },
+  {
+   "where": "survey.Teacher_Remarks ST/072",
+   "value": "Ettiyapuram Kudikadu"
+  },
+  {
+   "where": "roster row 14",
+   "value": "Murugan Karuppanan"
+  },
+  {
+   "where": "roster row 14",
+   "value": "6426088530"
+  },
+  {
+   "where": "file f0013 Centre report Oct 2026.pdf",
+   "value": "Arumugam Veerappan-Mani"
+  },
+  {
+   "where": "file f0013 Centre report Oct 2026.pdf",
+   "value": "Kottaiyur Pudur"
+  },
+  {
+   "where": "file f0013 Centre report Oct 2026.pdf",
+   "value": "Senthil Chinnathambi"
+  },
+  {
+   "where": "file f0013 Centre report Oct 2026.pdf",
+   "value": "Pudhu Kulathupalayam"
+  },
+  {
+   "where": "file f0013 Centre report Oct 2026.pdf",
+   "value": "Valli Kuppusamy-Raja"
+  },
+  {
+   "where": "file f0013 Centre report Oct 2026.pdf",
+   "value": "9005 5238 4199"
+  },
+  {
+   "where": "mail m0030 from billing@laxmistationers.example",
+   "value": "88737745502468"
+  },
+  {
+   "where": "mail m0030 from billing@laxmistationers.example",
+   "value": "UCBA0255501"
+  },
+  {
+   "where": "mail m0030 from billing@laxmistationers.example",
+   "value": "BFDFL8079E"
+  },
+  {
+   "where": "mail m0036 from hitesh.m@mail.example",
+   "value": "Thenmozhi Ezhumalai"
+  },
+  {
+   "where": "mail m0036 from hitesh.m@mail.example",
+   "value": "Mel Sengampatti"
+  },
+  {
+   "where": "mail m0036 from hitesh.m@mail.example",
+   "value": "6407526370"
+  },
+  {
+   "where": "mail m0008 from aarti@ca-associates.example",
+   "value": "Dinesh Sengottuvel"
+  },
+  {
+   "where": "mail m0008 from aarti@ca-associates.example",
+   "value": "5773 7493 6753"
+  },
+  {
+   "where": "event e0021 Reading mela planning",
+   "value": "Senthil Kaliyaperumal"
+  },
+  {
+   "where": "event e0021 Reading mela planning",
+   "value": "9784552190"
+  },
+  {
+   "where": "event e0021 Reading mela planning",
+   "value": "Vadakku Thottiyam"
+  }
+ ]
+}

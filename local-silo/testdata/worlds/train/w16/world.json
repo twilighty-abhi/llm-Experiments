@@ -1,0 +1,35 @@
+{
+ "seed": 16,
+ "split": "train",
+ "domain": "health",
+ "about": "a community health NGO",
+ "org": "Arogya Seva Sansthan",
+ "region": "Rajasthan",
+ "today": "2026-09-24",
+ "me": "farhan@arogyanet.example",
+ "mail": 83,
+ "events": 33,
+ "files": 33,
+ "sheets": {
+  "s_camp_patient_register_2026_register_2026": 74,
+  "s_camp_patient_register_2026_followup": 44,
+  "s_asha_worker_list": 65,
+  "s_donor_prospects": 8,
+  "s_health_camp_spend_2026": 15
+ },
+ "set_aside": {
+  "s_camp_patient_register_2026_register_2026": 6,
+  "s_camp_patient_register_2026_followup": 1,
+  "s_health_camp_spend_2026": 4,
+  "s_asha_worker_list": 0,
+  "s_donor_prospects": 0
+ },
+ "money_formats": [
+  "indian",
+  "rsdot",
+  "rs",
+  "plain"
+ ],
+ "canaries": 29,
+ "tasks": 44
+}

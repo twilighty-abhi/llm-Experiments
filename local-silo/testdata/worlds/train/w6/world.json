@@ -1,0 +1,35 @@
+{
+ "seed": 6,
+ "split": "train",
+ "domain": "health",
+ "about": "a community health NGO",
+ "org": "Swasthya Sathi Trust",
+ "region": "Jharkhand",
+ "today": "2027-06-16",
+ "me": "hitesh@swasthya.example",
+ "mail": 86,
+ "events": 33,
+ "files": 35,
+ "sheets": {
+  "s_camp_patient_register_2027_register_2027": 83,
+  "s_camp_patient_register_2027_followup_may": 50,
+  "s_asha_worker_list": 103,
+  "s_hospital_partner_leads": 8,
+  "s_camp_expenses_fy26_27": 17
+ },
+ "set_aside": {
+  "s_camp_patient_register_2027_register_2027": 6,
+  "s_camp_patient_register_2027_followup_may": 1,
+  "s_camp_expenses_fy26_27": 4,
+  "s_asha_worker_list": 0,
+  "s_hospital_partner_leads": 0
+ },
+ "money_formats": [
+  "rsdot",
+  "rupee",
+  "rs",
+  "dash"
+ ],
+ "canaries": 29,
+ "tasks": 44
+}

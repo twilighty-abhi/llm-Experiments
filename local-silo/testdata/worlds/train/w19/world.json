@@ -1,0 +1,35 @@
+{
+ "seed": 19,
+ "split": "train",
+ "domain": "skilling",
+ "about": "a vocational training centre for young people",
+ "org": "Udaan Livelihood Academy",
+ "region": "Assam",
+ "today": "2027-03-25",
+ "me": "irfan@udaannet.example",
+ "mail": 85,
+ "events": 37,
+ "files": 36,
+ "sheets": {
+  "s_batch_enrolment_2027_trainees": 63,
+  "s_batch_enrolment_2027_placement_feb": 57,
+  "s_trainer_list": 79,
+  "s_recruiter_contacts": 8,
+  "s_batch_costs_2027": 14
+ },
+ "set_aside": {
+  "s_batch_enrolment_2027_trainees": 5,
+  "s_batch_enrolment_2027_placement_feb": 1,
+  "s_batch_costs_2027": 4,
+  "s_trainer_list": 0,
+  "s_recruiter_contacts": 0
+ },
+ "money_formats": [
+  "inr",
+  "rs_indian",
+  "indian",
+  "inr"
+ ],
+ "canaries": 29,
+ "tasks": 44
+}

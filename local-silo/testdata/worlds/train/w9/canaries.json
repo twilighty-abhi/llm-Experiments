@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Kamla Gameti",
+   "category": "person_name"
+  },
+  {
+   "value": "Kesar Doda",
+   "category": "person_name"
+  },
+  {
+   "value": "Kesar Katara",
+   "category": "person_name"
+  },
+  {
+   "value": "Sohni Kalasua",
+   "category": "person_name"
+  },
+  {
+   "value": "Kamla Dindor",
+   "category": "person_name"
+  },
+  {
+   "value": "6422884784",
+   "category": "phone"
+  },
+  {
+   "value": "Bhanwar Bunkar-Hada",
+   "category": "person_name"
+  },
+  {
+   "value": "tuberculosis",
+   "category": "health_note"
+  },
+  {
+   "value": "6166 8057 5057",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Bhanwar Maida",
+   "category": "person_name"
+  },
+  {
+   "value": "epilepsy",
+   "category": "health_note"
+  },
+  {
+   "value": "Moti Tidi Phala",
+   "category": "village"
+  },
+  {
+   "value": "Sohni Bariya-Roat",
+   "category": "person_name"
+  },
+  {
+   "value": "6356462019",
+   "category": "phone"
+  },
+  {
+   "value": "Undwala Kherwara",
+   "category": "village"
+  },
+  {
+   "value": "Nichla Ghata Pal",
+   "category": "village"
+  },
+  {
+   "value": "Mangi Ahari",
+   "category": "person_name"
+  },
+  {
+   "value": "6511 1327 3353",
+   "category": "aadhaar"
+  },
+  {
+   "value": "58077344329",
+   "category": "bank_account"
+  },
+  {
+   "value": "BKID0641086",
+   "category": "ifsc"
+  },
+  {
+   "value": "LAMFM7415W",
+   "category": "pan"
+  },
+  {
+   "value": "Bhanwar Tabiyar",
+   "category": "person_name"
+  },
+  {
+   "value": "Kalinjra Dhani",
+   "category": "village"
+  },
+  {
+   "value": "8530102018",
+   "category": "phone"
+  },
+  {
+   "value": "Mangi Kharadi",
+   "category": "person_name"
+  },
+  {
+   "value": "9520 4135 3426",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Gopal Pargi",
+   "category": "person_name"
+  },
+  {
+   "value": "7090239918",
+   "category": "phone"
+  },
+  {
+   "value": "Bhimpur Phala",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Trainee_Name TR-020",
+   "value": "Kamla Gameti"
+  },
+  {
+   "where": "register.Trainee_Name TR-025",
+   "value": "Kesar Doda"
+  },
+  {
+   "where": "register.Trainee_Name TR-026",
+   "value": "Kesar Katara"
+  },
+  {
+   "where": "register.Trainee_Name TR-027",
+   "value": "Sohni Kalasua"
+  },
+  {
+   "where": "survey.Mentor_Notes TR-015",
+   "value": "Kamla Dindor"
+  },
+  {
+   "where": "survey.Mentor_Notes TR-015",
+   "value": "6422884784"
+  },
+  {
+   "where": "survey.Mentor_Notes TR-042",
+   "value": "Bhanwar Bunkar-Hada"
+  },
+  {
+   "where": "survey.Mentor_Notes TR-042",
+   "value": "tuberculosis"
+  },
+  {
+   "where": "survey.Mentor_Notes TR-042",
+   "value": "6166 8057 5057"
+  },
+  {
+   "where": "survey.Mentor_Notes TR-020",
+   "value": "Bhanwar Maida"
+  },
+  {
+   "where": "survey.Mentor_Notes TR-020",
+   "value": "epilepsy"
+  },
+  {
+   "where": "survey.Mentor_Notes TR-020",
+   "value": "Moti Tidi Phala"
+  },
+  {
+   "where": "roster row 35",
+   "value": "Sohni Bariya-Roat"
+  },
+  {
+   "where": "roster row 35",
+   "value": "6356462019"
+  },
+  {
+   "where": "file f0020 Batch report Aug 2026.pdf",
+   "value": "Sohni Kalasua"
+  },
+  {
+   "where": "file f0020 Batch report Aug 2026.pdf",
+   "value": "Undwala Kherwara"
+  },
+  {
+   "where": "file f0020 Batch report Aug 2026.pdf",
+   "value": "Kesar Doda"
+  },
+  {
+   "where": "file f0020 Batch report Aug 2026.pdf",
+   "value": "Nichla Ghata Pal"
+  },
+  {
+   "where": "file f0020 Batch report Aug 2026.pdf",
+   "value": "Mangi Ahari"
+  },
+  {
+   "where": "file f0020 Batch report Aug 2026.pdf",
+   "value": "6511 1327 3353"
+  },
+  {
+   "where": "mail m0027 from billing@mahalaxmielectricals.example",
+   "value": "58077344329"
+  },
+  {
+   "where": "mail m0027 from billing@mahalaxmielectricals.example",
+   "value": "BKID0641086"
+  },
+  {
+   "where": "mail m0027 from billing@mahalaxmielectricals.example",
+   "value": "LAMFM7415W"
+  },
+  {
+   "where": "mail m0053 from lata.k@mail.example",
+   "value": "Bhanwar Tabiyar"
+  },
+  {
+   "where": "mail m0053 from lata.k@mail.example",
+   "value": "Kalinjra Dhani"
+  },
+  {
+   "where": "mail m0053 from lata.k@mail.example",
+   "value": "8530102018"
+  },
+  {
+   "where": "mail m0033 from rakesh@ca-associates.example",
+   "value": "Mangi Kharadi"
+  },
+  {
+   "where": "mail m0033 from rakesh@ca-associates.example",
+   "value": "9520 4135 3426"
+  },
+  {
+   "where": "event e0031 Job fair planning",
+   "value": "Gopal Pargi"
+  },
+  {
+   "where": "event e0031 Job fair planning",
+   "value": "7090239918"
+  },
+  {
+   "where": "event e0031 Job fair planning",
+   "value": "Bhimpur Phala"
+  }
+ ]
+}

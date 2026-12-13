@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Dinesh Aind",
+   "category": "person_name"
+  },
+  {
+   "value": "Basanti Dungdung",
+   "category": "person_name"
+  },
+  {
+   "value": "Rinki Horo-Bodra",
+   "category": "person_name"
+  },
+  {
+   "value": "Anita Kandulna",
+   "category": "person_name"
+  },
+  {
+   "value": "Birsa Kerketta",
+   "category": "person_name"
+  },
+  {
+   "value": "9726719807",
+   "category": "phone"
+  },
+  {
+   "value": "Dinesh Barla-Topno",
+   "category": "person_name"
+  },
+  {
+   "value": "epilepsy",
+   "category": "health_note"
+  },
+  {
+   "value": "5208 2910 0988",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Anita Jojowar",
+   "category": "person_name"
+  },
+  {
+   "value": "kidney dialysis",
+   "category": "health_note"
+  },
+  {
+   "value": "Jaradih Toli",
+   "category": "village"
+  },
+  {
+   "value": "Anita Surin",
+   "category": "person_name"
+  },
+  {
+   "value": "6677294945",
+   "category": "phone"
+  },
+  {
+   "value": "Hesatu Dumbitoli",
+   "category": "village"
+  },
+  {
+   "value": "Bijuldih Tanr",
+   "category": "village"
+  },
+  {
+   "value": "Etwa Purty",
+   "category": "person_name"
+  },
+  {
+   "value": "3415 5074 8934",
+   "category": "aadhaar"
+  },
+  {
+   "value": "89194871994",
+   "category": "bank_account"
+  },
+  {
+   "value": "IOBA0481219",
+   "category": "ifsc"
+  },
+  {
+   "value": "PTQFM6490S",
+   "category": "pan"
+  },
+  {
+   "value": "Mangal Tuti",
+   "category": "person_name"
+  },
+  {
+   "value": "Rengarih Kondtoli",
+   "category": "village"
+  },
+  {
+   "value": "7125596877",
+   "category": "phone"
+  },
+  {
+   "value": "Sunita Hembrom-Kisku",
+   "category": "person_name"
+  },
+  {
+   "value": "5927 2029 3611",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Sushila Soreng",
+   "category": "person_name"
+  },
+  {
+   "value": "8118298451",
+   "category": "phone"
+  },
+  {
+   "value": "Kotam Bartoli",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Member M/015",
+   "value": "Dinesh Aind"
+  },
+  {
+   "where": "register.Member M/024",
+   "value": "Basanti Dungdung"
+  },
+  {
+   "where": "register.Member M/025",
+   "value": "Rinki Horo-Bodra"
+  },
+  {
+   "where": "register.Member M/028",
+   "value": "Anita Kandulna"
+  },
+  {
+   "where": "survey.Notes M/002",
+   "value": "Birsa Kerketta"
+  },
+  {
+   "where": "survey.Notes M/002",
+   "value": "9726719807"
+  },
+  {
+   "where": "survey.Notes M/025",
+   "value": "Dinesh Barla-Topno"
+  },
+  {
+   "where": "survey.Notes M/025",
+   "value": "epilepsy"
+  },
+  {
+   "where": "survey.Notes M/025",
+   "value": "5208 2910 0988"
+  },
+  {
+   "where": "survey.Notes M/032",
+   "value": "Anita Jojowar"
+  },
+  {
+   "where": "survey.Notes M/032",
+   "value": "kidney dialysis"
+  },
+  {
+   "where": "survey.Notes M/032",
+   "value": "Jaradih Toli"
+  },
+  {
+   "where": "roster row 64",
+   "value": "Anita Surin"
+  },
+  {
+   "where": "roster row 64",
+   "value": "6677294945"
+  },
+  {
+   "where": "file f0013 Cluster report Sep 2026.pdf",
+   "value": "Anita Kandulna"
+  },
+  {
+   "where": "file f0013 Cluster report Sep 2026.pdf",
+   "value": "Hesatu Dumbitoli"
+  },
+  {
+   "where": "file f0013 Cluster report Sep 2026.pdf",
+   "value": "Rinki Horo-Bodra"
+  },
+  {
+   "where": "file f0013 Cluster report Sep 2026.pdf",
+   "value": "Bijuldih Tanr"
+  },
+  {
+   "where": "file f0013 Cluster report Sep 2026.pdf",
+   "value": "Etwa Purty"
+  },
+  {
+   "where": "file f0013 Cluster report Sep 2026.pdf",
+   "value": "3415 5074 8934"
+  },
+  {
+   "where": "mail m0060 from billing@mahalaxmielectricals.example",
+   "value": "89194871994"
+  },
+  {
+   "where": "mail m0060 from billing@mahalaxmielectricals.example",
+   "value": "IOBA0481219"
+  },
+  {
+   "where": "mail m0060 from billing@mahalaxmielectricals.example",
+   "value": "PTQFM6490S"
+  },
+  {
+   "where": "mail m0052 from meher.b@mail.example",
+   "value": "Mangal Tuti"
+  },
+  {
+   "where": "mail m0052 from meher.b@mail.example",
+   "value": "Rengarih Kondtoli"
+  },
+  {
+   "where": "mail m0052 from meher.b@mail.example",
+   "value": "7125596877"
+  },
+  {
+   "where": "mail m0068 from varun@ca-associates.example",
+   "value": "Sunita Hembrom-Kisku"
+  },
+  {
+   "where": "mail m0068 from varun@ca-associates.example",
+   "value": "5927 2029 3611"
+  },
+  {
+   "where": "event e0024 Federation AGM planning",
+   "value": "Sushila Soreng"
+  },
+  {
+   "where": "event e0024 Federation AGM planning",
+   "value": "8118298451"
+  },
+  {
+   "where": "event e0024 Federation AGM planning",
+   "value": "Kotam Bartoli"
+  }
+ ]
+}

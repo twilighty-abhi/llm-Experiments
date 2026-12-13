@@ -1,0 +1,35 @@
+{
+ "seed": 2,
+ "split": "eval",
+ "domain": "school",
+ "about": "a network of after-school learning centres",
+ "org": "Akshara Learning Network",
+ "region": "Rajasthan",
+ "today": "2027-04-15",
+ "me": "tanvi@akshara.example",
+ "mail": 85,
+ "events": 32,
+ "files": 35,
+ "sheets": {
+  "s_student_register_2027_enrolment": 72,
+  "s_student_register_2027_midline_check": 46,
+  "s_tutor_roster": 55,
+  "s_leads_csr": 8,
+  "s_programme_spend_2027": 13
+ },
+ "set_aside": {
+  "s_student_register_2027_enrolment": 6,
+  "s_student_register_2027_midline_check": 0,
+  "s_programme_spend_2027": 4,
+  "s_tutor_roster": 0,
+  "s_leads_csr": 0
+ },
+ "money_formats": [
+  "inr",
+  "rs",
+  "indian",
+  "rs"
+ ],
+ "canaries": 29,
+ "tasks": 44
+}

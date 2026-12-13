@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Lipika Raika-Dehury",
+   "category": "person_name"
+  },
+  {
+   "value": "Pradeep Kulesika",
+   "category": "person_name"
+  },
+  {
+   "value": "Jharana Nandibali",
+   "category": "person_name"
+  },
+  {
+   "value": "Saroj Sabarkhia",
+   "category": "person_name"
+  },
+  {
+   "value": "Hemant Sisaguda",
+   "category": "person_name"
+  },
+  {
+   "value": "9034082646",
+   "category": "phone"
+  },
+  {
+   "value": "Sanjukta Mandangi",
+   "category": "person_name"
+  },
+  {
+   "value": "HIV positive",
+   "category": "health_note"
+  },
+  {
+   "value": "9447 0170 4275",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Lipika Bhuyanpada",
+   "category": "person_name"
+  },
+  {
+   "value": "epilepsy",
+   "category": "health_note"
+  },
+  {
+   "value": "Kendumundi Pada",
+   "category": "village"
+  },
+  {
+   "value": "Pradeep Kanhar",
+   "category": "person_name"
+  },
+  {
+   "value": "8542683392",
+   "category": "phone"
+  },
+  {
+   "value": "Bhaliaguda Tola",
+   "category": "village"
+  },
+  {
+   "value": "Tentulipadar Khunti",
+   "category": "village"
+  },
+  {
+   "value": "Sasmita Haripal",
+   "category": "person_name"
+  },
+  {
+   "value": "6532 9827 7255",
+   "category": "aadhaar"
+  },
+  {
+   "value": "5575776349150",
+   "category": "bank_account"
+  },
+  {
+   "value": "CNRB0932959",
+   "category": "ifsc"
+  },
+  {
+   "value": "HANFL7293M",
+   "category": "pan"
+  },
+  {
+   "value": "Debasis Jhodiapani",
+   "category": "person_name"
+  },
+  {
+   "value": "Gunduribadi Sahi",
+   "category": "village"
+  },
+  {
+   "value": "7852759249",
+   "category": "phone"
+  },
+  {
+   "value": "Manas Wadaka",
+   "category": "person_name"
+  },
+  {
+   "value": "4522 4939 5982",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Sasmita Dandasena",
+   "category": "person_name"
+  },
+  {
+   "value": "8571899970",
+   "category": "phone"
+  },
+  {
+   "value": "Kumbhikota Pada",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Name P042",
+   "value": "Lipika Raika-Dehury"
+  },
+  {
+   "where": "register.Name P044",
+   "value": "Pradeep Kulesika"
+  },
+  {
+   "where": "register.Name P045",
+   "value": "Jharana Nandibali"
+  },
+  {
+   "where": "register.Name P048",
+   "value": "Saroj Sabarkhia"
+  },
+  {
+   "where": "survey.Visit Notes P004",
+   "value": "Hemant Sisaguda"
+  },
+  {
+   "where": "survey.Visit Notes P004",
+   "value": "9034082646"
+  },
+  {
+   "where": "survey.Visit Notes P037",
+   "value": "Sanjukta Mandangi"
+  },
+  {
+   "where": "survey.Visit Notes P037",
+   "value": "HIV positive"
+  },
+  {
+   "where": "survey.Visit Notes P037",
+   "value": "9447 0170 4275"
+  },
+  {
+   "where": "survey.Visit Notes P013",
+   "value": "Lipika Bhuyanpada"
+  },
+  {
+   "where": "survey.Visit Notes P013",
+   "value": "epilepsy"
+  },
+  {
+   "where": "survey.Visit Notes P013",
+   "value": "Kendumundi Pada"
+  },
+  {
+   "where": "roster row 55",
+   "value": "Pradeep Kanhar"
+  },
+  {
+   "where": "roster row 55",
+   "value": "8542683392"
+  },
+  {
+   "where": "file f0028 Camp report Mar 2027.pdf",
+   "value": "Jharana Nandibali"
+  },
+  {
+   "where": "file f0028 Camp report Mar 2027.pdf",
+   "value": "Bhaliaguda Tola"
+  },
+  {
+   "where": "file f0028 Camp report Mar 2027.pdf",
+   "value": "Lipika Raika-Dehury"
+  },
+  {
+   "where": "file f0028 Camp report Mar 2027.pdf",
+   "value": "Tentulipadar Khunti"
+  },
+  {
+   "where": "file f0028 Camp report Mar 2027.pdf",
+   "value": "Sasmita Haripal"
+  },
+  {
+   "where": "file f0028 Camp report Mar 2027.pdf",
+   "value": "6532 9827 7255"
+  },
+  {
+   "where": "mail m0024 from billing@laxmistationers.example",
+   "value": "5575776349150"
+  },
+  {
+   "where": "mail m0024 from billing@laxmistationers.example",
+   "value": "CNRB0932959"
+  },
+  {
+   "where": "mail m0024 from billing@laxmistationers.example",
+   "value": "HANFL7293M"
+  },
+  {
+   "where": "mail m0048 from ishita.t@mail.example",
+   "value": "Debasis Jhodiapani"
+  },
+  {
+   "where": "mail m0048 from ishita.t@mail.example",
+   "value": "Gunduribadi Sahi"
+  },
+  {
+   "where": "mail m0048 from ishita.t@mail.example",
+   "value": "7852759249"
+  },
+  {
+   "where": "mail m0035 from vandana@ca-associates.example",
+   "value": "Manas Wadaka"
+  },
+  {
+   "where": "mail m0035 from vandana@ca-associates.example",
+   "value": "4522 4939 5982"
+  },
+  {
+   "where": "event e0024 Monsoon camp planning",
+   "value": "Sasmita Dandasena"
+  },
+  {
+   "where": "event e0024 Monsoon camp planning",
+   "value": "8571899970"
+  },
+  {
+   "where": "event e0024 Monsoon camp planning",
+   "value": "Kumbhikota Pada"
+  }
+ ]
+}

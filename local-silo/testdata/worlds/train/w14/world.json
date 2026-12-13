@@ -1,0 +1,35 @@
+{
+ "seed": 14,
+ "split": "train",
+ "domain": "skilling",
+ "about": "a vocational training centre for young people",
+ "org": "Hunar Skills Foundation",
+ "region": "Karnataka",
+ "today": "2026-11-17",
+ "me": "harish@hunar.example",
+ "mail": 89,
+ "events": 32,
+ "files": 31,
+ "sheets": {
+  "s_batch_enrolment_2026_trainees": 75,
+  "s_batch_enrolment_2026_placement_tracker": 53,
+  "s_mentor_roster": 56,
+  "s_recruiter_contacts": 8,
+  "s_centre_expenses_fy26_27": 12
+ },
+ "set_aside": {
+  "s_batch_enrolment_2026_trainees": 6,
+  "s_batch_enrolment_2026_placement_tracker": 0,
+  "s_centre_expenses_fy26_27": 4,
+  "s_mentor_roster": 0,
+  "s_recruiter_contacts": 0
+ },
+ "money_formats": [
+  "dash",
+  "comma",
+  "plain",
+  "comma"
+ ],
+ "canaries": 29,
+ "tasks": 44
+}

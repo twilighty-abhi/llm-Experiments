@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Arumugam Karuppanan",
+   "category": "person_name"
+  },
+  {
+   "value": "Pandiyan Sengottuvel",
+   "category": "person_name"
+  },
+  {
+   "value": "Kavitha Muniyandi",
+   "category": "person_name"
+  },
+  {
+   "value": "Jeyanthi Vellaichamy",
+   "category": "person_name"
+  },
+  {
+   "value": "Revathi Kuppusamy-Raja",
+   "category": "person_name"
+  },
+  {
+   "value": "8794129006",
+   "category": "phone"
+  },
+  {
+   "value": "Jeyanthi Veerappan-Mani",
+   "category": "person_name"
+  },
+  {
+   "value": "HIV positive",
+   "category": "health_note"
+  },
+  {
+   "value": "2315 6809 3809",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Arumugam Kaliyaperumal",
+   "category": "person_name"
+  },
+  {
+   "value": "cancer treatment",
+   "category": "health_note"
+  },
+  {
+   "value": "Vadakku Thottiyam",
+   "category": "village"
+  },
+  {
+   "value": "Malarkodi Thangapandian",
+   "category": "person_name"
+  },
+  {
+   "value": "9940405412",
+   "category": "phone"
+  },
+  {
+   "value": "Keezh Ammapettai",
+   "category": "village"
+  },
+  {
+   "value": "Pudhu Kulathupalayam",
+   "category": "village"
+  },
+  {
+   "value": "Valli Pon Ambalam",
+   "category": "person_name"
+  },
+  {
+   "value": "5132 5511 6893",
+   "category": "aadhaar"
+  },
+  {
+   "value": "4457756605222",
+   "category": "bank_account"
+  },
+  {
+   "value": "BARB0360043",
+   "category": "ifsc"
+  },
+  {
+   "value": "ENNFL4055N",
+   "category": "pan"
+  },
+  {
+   "value": "Malarkodi Periyannan",
+   "category": "person_name"
+  },
+  {
+   "value": "Kottaiyur Pudur",
+   "category": "village"
+  },
+  {
+   "value": "8059398705",
+   "category": "phone"
+  },
+  {
+   "value": "Dinesh Sundaravadivel",
+   "category": "person_name"
+  },
+  {
+   "value": "9498 3996 7590",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Saravanan Ezhumalai",
+   "category": "person_name"
+  },
+  {
+   "value": "8920308403",
+   "category": "phone"
+  },
+  {
+   "value": "Mel Sengampatti",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Name of Member SHG052",
+   "value": "Arumugam Karuppanan"
+  },
+  {
+   "where": "register.Name of Member SHG053",
+   "value": "Pandiyan Sengottuvel"
+  },
+  {
+   "where": "register.Name of Member SHG060",
+   "value": "Kavitha Muniyandi"
+  },
+  {
+   "where": "register.Name of Member SHG063",
+   "value": "Jeyanthi Vellaichamy"
+  },
+  {
+   "where": "survey.CRP Notes SHG035",
+   "value": "Revathi Kuppusamy-Raja"
+  },
+  {
+   "where": "survey.CRP Notes SHG035",
+   "value": "8794129006"
+  },
+  {
+   "where": "survey.CRP Notes SHG030",
+   "value": "Jeyanthi Veerappan-Mani"
+  },
+  {
+   "where": "survey.CRP Notes SHG030",
+   "value": "HIV positive"
+  },
+  {
+   "where": "survey.CRP Notes SHG030",
+   "value": "2315 6809 3809"
+  },
+  {
+   "where": "survey.CRP Notes SHG033",
+   "value": "Arumugam Kaliyaperumal"
+  },
+  {
+   "where": "survey.CRP Notes SHG033",
+   "value": "cancer treatment"
+  },
+  {
+   "where": "survey.CRP Notes SHG033",
+   "value": "Vadakku Thottiyam"
+  },
+  {
+   "where": "roster row 21",
+   "value": "Malarkodi Thangapandian"
+  },
+  {
+   "where": "roster row 21",
+   "value": "9940405412"
+  },
+  {
+   "where": "file f0011 Cluster report Aug 2026.pdf",
+   "value": "Kavitha Muniyandi"
+  },
+  {
+   "where": "file f0011 Cluster report Aug 2026.pdf",
+   "value": "Keezh Ammapettai"
+  },
+  {
+   "where": "file f0011 Cluster report Aug 2026.pdf",
+   "value": "Jeyanthi Vellaichamy"
+  },
+  {
+   "where": "file f0011 Cluster report Aug 2026.pdf",
+   "value": "Pudhu Kulathupalayam"
+  },
+  {
+   "where": "file f0011 Cluster report Aug 2026.pdf",
+   "value": "Valli Pon Ambalam"
+  },
+  {
+   "where": "file f0011 Cluster report Aug 2026.pdf",
+   "value": "5132 5511 6893"
+  },
+  {
+   "where": "mail m0049 from billing@laxmistationers.example",
+   "value": "4457756605222"
+  },
+  {
+   "where": "mail m0049 from billing@laxmistationers.example",
+   "value": "BARB0360043"
+  },
+  {
+   "where": "mail m0049 from billing@laxmistationers.example",
+   "value": "ENNFL4055N"
+  },
+  {
+   "where": "mail m0040 from anjana.r@mail.example",
+   "value": "Malarkodi Periyannan"
+  },
+  {
+   "where": "mail m0040 from anjana.r@mail.example",
+   "value": "Kottaiyur Pudur"
+  },
+  {
+   "where": "mail m0040 from anjana.r@mail.example",
+   "value": "8059398705"
+  },
+  {
+   "where": "mail m0032 from sneha@ca-associates.example",
+   "value": "Dinesh Sundaravadivel"
+  },
+  {
+   "where": "mail m0032 from sneha@ca-associates.example",
+   "value": "9498 3996 7590"
+  },
+  {
+   "where": "event e0028 Federation AGM planning",
+   "value": "Saravanan Ezhumalai"
+  },
+  {
+   "where": "event e0028 Federation AGM planning",
+   "value": "8920308403"
+  },
+  {
+   "where": "event e0028 Federation AGM planning",
+   "value": "Mel Sengampatti"
+  }
+ ]
+}

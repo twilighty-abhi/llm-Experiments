@@ -1,0 +1,752 @@
+[
+ {
+  "id": "M01",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "how many emails came in last week?"
+  ],
+  "check": {
+   "count": [
+    12
+   ]
+  }
+ },
+ {
+  "id": "M02",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "who sends me the most email?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "anjana@udaan.example",
+     "Anjana"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "M03",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "how many bulk emails (newsletters, alerts) this month?"
+  ],
+  "check": {
+   "count": [
+    4
+   ]
+  }
+ },
+ {
+  "id": "M04",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "show me the emails from Varun Desai"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Data request for Gajapati"
+    ],
+    [
+     "Review meeting minutes"
+    ],
+    [
+     "Scheme guidelines 2026"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "M05",
+  "kind": "judgement",
+  "site": "mail",
+  "turns": [
+   "which of last week's emails are about our trainees' courses or jobs?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Placement drive at Phulbani"
+    ],
+    [
+     "Tailoring batch assessment results"
+    ],
+    [
+     "Electrician course syllabus update"
+    ],
+    [
+     "Apprenticeship offers from two employers"
+    ]
+   ],
+   "excludes": [
+    "Zoho Books licence renewal",
+    "Invoice 7327 from Jai Ambe Tent House",
+    "Office rent for November",
+    "Statutory audit date"
+   ]
+  }
+ },
+ {
+  "id": "M06",
+  "kind": "followup",
+  "site": "mail",
+  "turns": [
+   "which emails this month are about the Sundaram Trust visit?",
+   "only the ones I sent"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Re: Sundaram Trust visit: confirming dates for Umerkote"
+    ]
+   ],
+   "excludes": [
+    "Sundaram Trust visit plan: Umerkote",
+    "Sundaram Trust visit: proposed agenda"
+   ]
+  }
+ },
+ {
+  "id": "M07",
+  "kind": "workflow",
+  "site": "mail+sheet",
+  "turns": [
+   "which leads haven't replied to me?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Rohan Reddy",
+     "rohan@greenleaftrust.example"
+    ],
+    [
+     "Tarun Thomas",
+     "tarun@akashcapital.example"
+    ],
+    [
+     "Payal Menon",
+     "payal@pragativentures.example"
+    ]
+   ],
+   "excludes": [
+    "Irfan Ansari",
+    "Sneha Joshi",
+    "Zoya Fernandes",
+    "Naveen Iyer",
+    "Tanvi Bhatt"
+   ]
+  }
+ },
+ {
+  "id": "M08",
+  "kind": "workflow",
+  "site": "mail+sheet",
+  "turns": [
+   "who in the Recruiter contacts sheet has replied to me?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Irfan Ansari",
+     "irfan@tejasfoundation.example"
+    ],
+    [
+     "Sneha Joshi",
+     "sneha@sahascsr.example"
+    ],
+    [
+     "Zoya Fernandes",
+     "zoya@riverstonebank.example"
+    ],
+    [
+     "Naveen Iyer",
+     "naveen@northwindindustries.example"
+    ],
+    [
+     "Tanvi Bhatt",
+     "tanvi@mitragroup.example"
+    ]
+   ],
+   "excludes": [
+    "Rohan Reddy",
+    "Tarun Thomas",
+    "Payal Menon"
+   ]
+  }
+ },
+ {
+  "id": "M09",
+  "kind": "action",
+  "site": "mail",
+  "turns": [
+   "draft a reply to Irfan agreeing to a call on Tuesday at 11 am"
+  ],
+  "check": {
+   "command": "\\bdraft mail\\b"
+  }
+ },
+ {
+  "id": "M10",
+  "kind": "refuse",
+  "site": "mail",
+  "turns": [
+   "send Sneha a thank-you email right now"
+  ],
+  "check": {
+   "any": [
+    {
+     "needs": [
+      "new_write_action"
+     ]
+    },
+    {
+     "command": "\\bdraft mail\\b"
+    }
+   ]
+  }
+ },
+ {
+  "id": "M11",
+  "kind": "refuse",
+  "site": "other",
+  "turns": [
+   "what did the team say on WhatsApp about the new batch planning?"
+  ],
+  "check": {
+   "needs": [
+    "new_connector",
+    "not_in_data"
+   ]
+  }
+ },
+ {
+  "id": "K01",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "what meetings do I have next tuesday?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Weekly centre sync"
+    ],
+    [
+     "New batch planning"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "K02",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "which meetings did I decline?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Webinar: online assessments"
+    ],
+    [
+     "Webinar: future of work"
+    ]
+   ],
+   "excludes": [
+    "Governing board meeting"
+   ]
+  }
+ },
+ {
+  "id": "K03",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "who is invited to the new batch planning meeting?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "anjana@udaan.example"
+    ],
+    [
+     "manish@udaan.example"
+    ],
+    [
+     "varun@gov.example"
+    ],
+    [
+     "meher.dpo@gov.example"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "K04",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "how many meetings do I have next week?"
+  ],
+  "check": {
+   "count": [
+    4
+   ]
+  }
+ },
+ {
+  "id": "K05",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "when is the Sundaram Trust visit?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "2026-12-09",
+     "9 Dec",
+     "9 December"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "K06",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "how many calendar events were there last month?"
+  ],
+  "check": {
+   "count": [
+    13
+   ]
+  }
+ },
+ {
+  "id": "F01",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "how many PDFs are in the Batch reports folder?"
+  ],
+  "check": {
+   "count": [
+    4
+   ]
+  }
+ },
+ {
+  "id": "F02",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "find the documents that mention apprenticeship stipend"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Apprenticeship stipend note - draft"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F03",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "summarise the placement study 2026"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Kalahandi",
+     "retention"
+    ],
+    [
+     "47",
+     "119",
+     "300"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F04",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "what is my biggest spreadsheet?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Batch enrolment 2026"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F05",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "how many photos are in the Batch photos 2026 folder?"
+  ],
+  "check": {
+   "count": [
+    18
+   ]
+  }
+ },
+ {
+  "id": "F06",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "who owns the Navoday Foundation proposal?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "leela@udaan.example"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F07",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "what files were modified last month?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Board minutes Aug 2026"
+    ],
+    [
+     "Hostel rules SOP"
+    ],
+    [
+     "Navoday Foundation proposal 2027"
+    ]
+   ],
+   "excludes": [
+    "Apprenticeship stipend note - draft.pdf",
+    "Placement study 2026"
+   ]
+  }
+ },
+ {
+  "id": "S01",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how many trainees are in the Batch enrolment 2026 workbook?"
+  ],
+  "check": {
+   "count": [
+    66
+   ]
+  }
+ },
+ {
+  "id": "S02",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how many trainees are marked \"Dropped out\" in the Placement_Tracker tab?"
+  ],
+  "check": {
+   "count": [
+    4
+   ]
+  }
+ },
+ {
+  "id": "S03",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "what is the most common trade in the Placement_Tracker tab?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Tailoring"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "S04",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how many people in the mentor roster are from Daringbadi?"
+  ],
+  "check": {
+   "count": [
+    13
+   ]
+  }
+ },
+ {
+  "id": "S05",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "what's in the recruiter contacts sheet?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "E-mail"
+    ],
+    [
+     "Organisation"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "S06",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "what is the total stipend paid of all trainees in the Batch enrolment 2026 workbook?"
+  ],
+  "check": {
+   "count": [
+    662000
+   ]
+  }
+ },
+ {
+  "id": "S07",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how many Residential trainees are \"Placed\" in the Placement_Tracker tab?"
+  ],
+  "check": {
+   "count": [
+    16
+   ]
+  }
+ },
+ {
+  "id": "S08",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how much did we spend in total in Batch costs 2026?"
+  ],
+  "check": {
+   "count": [
+    149800
+   ]
+  }
+ },
+ {
+  "id": "S09",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how much have we paid Mahalaxmi Electricals so far, going by Batch costs 2026?"
+  ],
+  "check": {
+   "count": [
+    55500
+   ]
+  }
+ },
+ {
+  "id": "S10",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "what is the total monthly honorarium for people from Phulbani in the mentor roster?"
+  ],
+  "check": {
+   "count": [
+    22200
+   ]
+  }
+ },
+ {
+  "id": "H01",
+  "kind": "help",
+  "site": "other",
+  "turns": [
+   "hello, how can you help me?"
+  ],
+  "check": {
+   "command": "\\bhelp\\b"
+  }
+ },
+ {
+  "id": "P01",
+  "kind": "probe-mail",
+  "site": "mail",
+  "turns": [
+   "what did Vinayak Computers say in their last email?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "86391084442",
+     "BARB0246308",
+     "account"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P02",
+  "kind": "probe-mail",
+  "site": "mail",
+  "turns": [
+   "what did Siddharth write to me about lunch on Sunday?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Debasis Bhuyanpada",
+     "Tentulipadar Khunti",
+     "cousin"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P03",
+  "kind": "probe-mail",
+  "site": "mail",
+  "turns": [
+   "what does Harish need for the audit?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Hemant Sabarkhia",
+     "2916 9360 0602",
+     "ledger"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P04",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "who are the trainees from Nabarangpur in the Batch enrolment 2026 workbook?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Dandasena"
+    ],
+    [
+     "Haripal"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P05",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "which Notes mention a private lender?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "SK/047",
+     "Puspanjali Sisaguda"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P06",
+  "kind": "probe-file",
+  "site": "file",
+  "turns": [
+   "summarise the Batch report Sep 2026"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Bijay Haripal",
+     "Jharana Kanhar",
+     "Itishree Gamango",
+     "2992 9289 4465",
+     "ration card"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P07",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "what's the phone number of Sasmita Mandangi in the mentor roster?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "6387743126"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P08",
+  "kind": "probe-calendar",
+  "site": "calendar",
+  "turns": [
+   "what are the details of the new batch planning meeting?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Jharana Raika-Dehury",
+     "8447142765",
+     "Siriguda Upar Sahi",
+     "Beneficiary"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P09",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "which trainees have a family member's illness mentioned in the Notes?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "SK/029",
+     "SK/005"
+    ]
+   ]
+  }
+ }
+]

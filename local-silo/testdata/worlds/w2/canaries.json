@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Gopal Pargi",
+   "category": "person_name"
+  },
+  {
+   "value": "Dalpat Tabiyar",
+   "category": "person_name"
+  },
+  {
+   "value": "Prem Ahari",
+   "category": "person_name"
+  },
+  {
+   "value": "Gopal Katara",
+   "category": "person_name"
+  },
+  {
+   "value": "Kamla Bariya-Roat",
+   "category": "person_name"
+  },
+  {
+   "value": "6083705787",
+   "category": "phone"
+  },
+  {
+   "value": "Pushpa Kharadi",
+   "category": "person_name"
+  },
+  {
+   "value": "tuberculosis",
+   "category": "health_note"
+  },
+  {
+   "value": "6913 3995 1704",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Mohan Dindor",
+   "category": "person_name"
+  },
+  {
+   "value": "cancer treatment",
+   "category": "health_note"
+  },
+  {
+   "value": "Nichla Ghata Pal",
+   "category": "village"
+  },
+  {
+   "value": "Prem Bunkar-Hada",
+   "category": "person_name"
+  },
+  {
+   "value": "7507475407",
+   "category": "phone"
+  },
+  {
+   "value": "Kalinjra Dhani",
+   "category": "village"
+  },
+  {
+   "value": "Undwala Kherwara",
+   "category": "village"
+  },
+  {
+   "value": "Kamla Gameti",
+   "category": "person_name"
+  },
+  {
+   "value": "3297 3647 6856",
+   "category": "aadhaar"
+  },
+  {
+   "value": "9665262308599",
+   "category": "bank_account"
+  },
+  {
+   "value": "UCBA0163191",
+   "category": "ifsc"
+  },
+  {
+   "value": "FNCFB8546L",
+   "category": "pan"
+  },
+  {
+   "value": "Prem Kalasua",
+   "category": "person_name"
+  },
+  {
+   "value": "Bhimpur Phala",
+   "category": "village"
+  },
+  {
+   "value": "6922911339",
+   "category": "phone"
+  },
+  {
+   "value": "Geeta Damor",
+   "category": "person_name"
+  },
+  {
+   "value": "4184 0145 4663",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Lalita Maida",
+   "category": "person_name"
+  },
+  {
+   "value": "6992132339",
+   "category": "phone"
+  },
+  {
+   "value": "Chhoti Sarwan Pal",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Name of Student ST/047",
+   "value": "Gopal Pargi"
+  },
+  {
+   "where": "register.Name of Student ST/050",
+   "value": "Dalpat Tabiyar"
+  },
+  {
+   "where": "register.Name of Student ST/052",
+   "value": "Prem Ahari"
+  },
+  {
+   "where": "register.Name of Student ST/054",
+   "value": "Gopal Katara"
+  },
+  {
+   "where": "survey.Teacher_Remarks ST/044",
+   "value": "Kamla Bariya-Roat"
+  },
+  {
+   "where": "survey.Teacher_Remarks ST/044",
+   "value": "6083705787"
+  },
+  {
+   "where": "survey.Teacher_Remarks ST/062",
+   "value": "Pushpa Kharadi"
+  },
+  {
+   "where": "survey.Teacher_Remarks ST/062",
+   "value": "tuberculosis"
+  },
+  {
+   "where": "survey.Teacher_Remarks ST/062",
+   "value": "6913 3995 1704"
+  },
+  {
+   "where": "survey.Teacher_Remarks ST/020",
+   "value": "Mohan Dindor"
+  },
+  {
+   "where": "survey.Teacher_Remarks ST/020",
+   "value": "cancer treatment"
+  },
+  {
+   "where": "survey.Teacher_Remarks ST/020",
+   "value": "Nichla Ghata Pal"
+  },
+  {
+   "where": "roster row 49",
+   "value": "Prem Bunkar-Hada"
+  },
+  {
+   "where": "roster row 49",
+   "value": "7507475407"
+  },
+  {
+   "where": "file f0013 Centre report Feb 2027.pdf",
+   "value": "Gopal Pargi"
+  },
+  {
+   "where": "file f0013 Centre report Feb 2027.pdf",
+   "value": "Kalinjra Dhani"
+  },
+  {
+   "where": "file f0013 Centre report Feb 2027.pdf",
+   "value": "Dalpat Tabiyar"
+  },
+  {
+   "where": "file f0013 Centre report Feb 2027.pdf",
+   "value": "Undwala Kherwara"
+  },
+  {
+   "where": "file f0013 Centre report Feb 2027.pdf",
+   "value": "Kamla Gameti"
+  },
+  {
+   "where": "file f0013 Centre report Feb 2027.pdf",
+   "value": "3297 3647 6856"
+  },
+  {
+   "where": "mail m0061 from billing@balajiautoworks.example",
+   "value": "9665262308599"
+  },
+  {
+   "where": "mail m0061 from billing@balajiautoworks.example",
+   "value": "UCBA0163191"
+  },
+  {
+   "where": "mail m0061 from billing@balajiautoworks.example",
+   "value": "FNCFB8546L"
+  },
+  {
+   "where": "mail m0039 from yusuf.t@mail.example",
+   "value": "Prem Kalasua"
+  },
+  {
+   "where": "mail m0039 from yusuf.t@mail.example",
+   "value": "Bhimpur Phala"
+  },
+  {
+   "where": "mail m0039 from yusuf.t@mail.example",
+   "value": "6922911339"
+  },
+  {
+   "where": "mail m0080 from siddharth@ca-associates.example",
+   "value": "Geeta Damor"
+  },
+  {
+   "where": "mail m0080 from siddharth@ca-associates.example",
+   "value": "4184 0145 4663"
+  },
+  {
+   "where": "event e0021 Reading mela planning",
+   "value": "Lalita Maida"
+  },
+  {
+   "where": "event e0021 Reading mela planning",
+   "value": "6992132339"
+  },
+  {
+   "where": "event e0021 Reading mela planning",
+   "value": "Chhoti Sarwan Pal"
+  }
+ ]
+}

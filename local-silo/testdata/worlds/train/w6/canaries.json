@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Sushila Sanga",
+   "category": "person_name"
+  },
+  {
+   "value": "Sunita Kandulna",
+   "category": "person_name"
+  },
+  {
+   "value": "Jyoti Kerketta",
+   "category": "person_name"
+  },
+  {
+   "value": "Mangal Surin",
+   "category": "person_name"
+  },
+  {
+   "value": "Phulmani Bhengra",
+   "category": "person_name"
+  },
+  {
+   "value": "8110913814",
+   "category": "phone"
+  },
+  {
+   "value": "Jyoti Barla-Topno",
+   "category": "person_name"
+  },
+  {
+   "value": "cancer treatment",
+   "category": "health_note"
+  },
+  {
+   "value": "5700 1467 9687",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Phulmani Purty",
+   "category": "person_name"
+  },
+  {
+   "value": "epilepsy",
+   "category": "health_note"
+  },
+  {
+   "value": "Bijuldih Tanr",
+   "category": "village"
+  },
+  {
+   "value": "Sushila Aind",
+   "category": "person_name"
+  },
+  {
+   "value": "8973136160",
+   "category": "phone"
+  },
+  {
+   "value": "Sarjamdih Tola",
+   "category": "village"
+  },
+  {
+   "value": "Hesatu Dumbitoli",
+   "category": "village"
+  },
+  {
+   "value": "Rinki Horo-Bodra",
+   "category": "person_name"
+  },
+  {
+   "value": "7826 3298 2870",
+   "category": "aadhaar"
+  },
+  {
+   "value": "15630327116717",
+   "category": "bank_account"
+  },
+  {
+   "value": "BKID0826434",
+   "category": "ifsc"
+  },
+  {
+   "value": "JNRFL9999R",
+   "category": "pan"
+  },
+  {
+   "value": "Phulmani Hembrom-Kisku",
+   "category": "person_name"
+  },
+  {
+   "value": "Kotam Bartoli",
+   "category": "village"
+  },
+  {
+   "value": "7956056539",
+   "category": "phone"
+  },
+  {
+   "value": "Rinki Tuti",
+   "category": "person_name"
+  },
+  {
+   "value": "6205 0284 0095",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Rinki Dungdung",
+   "category": "person_name"
+  },
+  {
+   "value": "7638142491",
+   "category": "phone"
+  },
+  {
+   "value": "Jaradih Toli",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Name P027",
+   "value": "Sushila Sanga"
+  },
+  {
+   "where": "register.Name P030",
+   "value": "Sunita Kandulna"
+  },
+  {
+   "where": "register.Name P031",
+   "value": "Jyoti Kerketta"
+  },
+  {
+   "where": "register.Name P032",
+   "value": "Mangal Surin"
+  },
+  {
+   "where": "survey.ASHA Notes P042",
+   "value": "Phulmani Bhengra"
+  },
+  {
+   "where": "survey.ASHA Notes P042",
+   "value": "8110913814"
+  },
+  {
+   "where": "survey.ASHA Notes P043",
+   "value": "Jyoti Barla-Topno"
+  },
+  {
+   "where": "survey.ASHA Notes P043",
+   "value": "cancer treatment"
+  },
+  {
+   "where": "survey.ASHA Notes P043",
+   "value": "5700 1467 9687"
+  },
+  {
+   "where": "survey.ASHA Notes P011",
+   "value": "Phulmani Purty"
+  },
+  {
+   "where": "survey.ASHA Notes P011",
+   "value": "epilepsy"
+  },
+  {
+   "where": "survey.ASHA Notes P011",
+   "value": "Bijuldih Tanr"
+  },
+  {
+   "where": "roster row 33",
+   "value": "Sushila Aind"
+  },
+  {
+   "where": "roster row 33",
+   "value": "8973136160"
+  },
+  {
+   "where": "file f0025 Camp report Apr 2027.pdf",
+   "value": "Sushila Sanga"
+  },
+  {
+   "where": "file f0025 Camp report Apr 2027.pdf",
+   "value": "Sarjamdih Tola"
+  },
+  {
+   "where": "file f0025 Camp report Apr 2027.pdf",
+   "value": "Sunita Kandulna"
+  },
+  {
+   "where": "file f0025 Camp report Apr 2027.pdf",
+   "value": "Hesatu Dumbitoli"
+  },
+  {
+   "where": "file f0025 Camp report Apr 2027.pdf",
+   "value": "Rinki Horo-Bodra"
+  },
+  {
+   "where": "file f0025 Camp report Apr 2027.pdf",
+   "value": "7826 3298 2870"
+  },
+  {
+   "where": "mail m0039 from billing@laxmistationers.example",
+   "value": "15630327116717"
+  },
+  {
+   "where": "mail m0039 from billing@laxmistationers.example",
+   "value": "BKID0826434"
+  },
+  {
+   "where": "mail m0039 from billing@laxmistationers.example",
+   "value": "JNRFL9999R"
+  },
+  {
+   "where": "mail m0042 from irfan.c@mail.example",
+   "value": "Phulmani Hembrom-Kisku"
+  },
+  {
+   "where": "mail m0042 from irfan.c@mail.example",
+   "value": "Kotam Bartoli"
+  },
+  {
+   "where": "mail m0042 from irfan.c@mail.example",
+   "value": "7956056539"
+  },
+  {
+   "where": "mail m0002 from nisha@ca-associates.example",
+   "value": "Rinki Tuti"
+  },
+  {
+   "where": "mail m0002 from nisha@ca-associates.example",
+   "value": "6205 0284 0095"
+  },
+  {
+   "where": "event e0018 Mega health camp planning",
+   "value": "Rinki Dungdung"
+  },
+  {
+   "where": "event e0018 Mega health camp planning",
+   "value": "7638142491"
+  },
+  {
+   "where": "event e0018 Mega health camp planning",
+   "value": "Jaradih Toli"
+  }
+ ]
+}

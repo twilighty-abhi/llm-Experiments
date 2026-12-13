@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Sushila Hembrom-Kisku",
+   "category": "person_name"
+  },
+  {
+   "value": "Basanti Kerketta",
+   "category": "person_name"
+  },
+  {
+   "value": "Basanti Soreng",
+   "category": "person_name"
+  },
+  {
+   "value": "Etwa Surin",
+   "category": "person_name"
+  },
+  {
+   "value": "Pinki Dungdung",
+   "category": "person_name"
+  },
+  {
+   "value": "6303828237",
+   "category": "phone"
+  },
+  {
+   "value": "Phulmani Sanga",
+   "category": "person_name"
+  },
+  {
+   "value": "HIV positive",
+   "category": "health_note"
+  },
+  {
+   "value": "2898 1153 4254",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Rinki Aind",
+   "category": "person_name"
+  },
+  {
+   "value": "cancer treatment",
+   "category": "health_note"
+  },
+  {
+   "value": "Rengarih Kondtoli",
+   "category": "village"
+  },
+  {
+   "value": "Basanti Tuti",
+   "category": "person_name"
+  },
+  {
+   "value": "8751630011",
+   "category": "phone"
+  },
+  {
+   "value": "Bijuldih Tanr",
+   "category": "village"
+  },
+  {
+   "value": "Sarjamdih Tola",
+   "category": "village"
+  },
+  {
+   "value": "Anita Jojowar",
+   "category": "person_name"
+  },
+  {
+   "value": "3884 1700 4640",
+   "category": "aadhaar"
+  },
+  {
+   "value": "18497970613795",
+   "category": "bank_account"
+  },
+  {
+   "value": "PUNB0392652",
+   "category": "ifsc"
+  },
+  {
+   "value": "EHEFV4398Q",
+   "category": "pan"
+  },
+  {
+   "value": "Sunita Purty",
+   "category": "person_name"
+  },
+  {
+   "value": "Jaradih Toli",
+   "category": "village"
+  },
+  {
+   "value": "6431933423",
+   "category": "phone"
+  },
+  {
+   "value": "Dinesh Barla-Topno",
+   "category": "person_name"
+  },
+  {
+   "value": "4138 7758 5313",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Rinki Kandulna",
+   "category": "person_name"
+  },
+  {
+   "value": "9626061034",
+   "category": "phone"
+  },
+  {
+   "value": "Hesatu Dumbitoli",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Member_Name FM-049",
+   "value": "Sushila Hembrom-Kisku"
+  },
+  {
+   "where": "register.Member_Name FM-052",
+   "value": "Basanti Kerketta"
+  },
+  {
+   "where": "register.Member_Name FM-055",
+   "value": "Basanti Soreng"
+  },
+  {
+   "where": "register.Member_Name FM-062",
+   "value": "Etwa Surin"
+  },
+  {
+   "where": "survey.Notes FM-038",
+   "value": "Pinki Dungdung"
+  },
+  {
+   "where": "survey.Notes FM-038",
+   "value": "6303828237"
+  },
+  {
+   "where": "survey.Notes FM-027",
+   "value": "Phulmani Sanga"
+  },
+  {
+   "where": "survey.Notes FM-027",
+   "value": "HIV positive"
+  },
+  {
+   "where": "survey.Notes FM-027",
+   "value": "2898 1153 4254"
+  },
+  {
+   "where": "survey.Notes FM-058",
+   "value": "Rinki Aind"
+  },
+  {
+   "where": "survey.Notes FM-058",
+   "value": "cancer treatment"
+  },
+  {
+   "where": "survey.Notes FM-058",
+   "value": "Rengarih Kondtoli"
+  },
+  {
+   "where": "roster row 15",
+   "value": "Basanti Tuti"
+  },
+  {
+   "where": "roster row 15",
+   "value": "8751630011"
+  },
+  {
+   "where": "file f0023 Field report Oct 2026.pdf",
+   "value": "Etwa Surin"
+  },
+  {
+   "where": "file f0023 Field report Oct 2026.pdf",
+   "value": "Bijuldih Tanr"
+  },
+  {
+   "where": "file f0023 Field report Oct 2026.pdf",
+   "value": "Sushila Hembrom-Kisku"
+  },
+  {
+   "where": "file f0023 Field report Oct 2026.pdf",
+   "value": "Sarjamdih Tola"
+  },
+  {
+   "where": "file f0023 Field report Oct 2026.pdf",
+   "value": "Anita Jojowar"
+  },
+  {
+   "where": "file f0023 Field report Oct 2026.pdf",
+   "value": "3884 1700 4640"
+  },
+  {
+   "where": "mail m0042 from billing@vinayakcomputers.example",
+   "value": "18497970613795"
+  },
+  {
+   "where": "mail m0042 from billing@vinayakcomputers.example",
+   "value": "PUNB0392652"
+  },
+  {
+   "where": "mail m0042 from billing@vinayakcomputers.example",
+   "value": "EHEFV4398Q"
+  },
+  {
+   "where": "mail m0025 from naveen.b@mail.example",
+   "value": "Sunita Purty"
+  },
+  {
+   "where": "mail m0025 from naveen.b@mail.example",
+   "value": "Jaradih Toli"
+  },
+  {
+   "where": "mail m0025 from naveen.b@mail.example",
+   "value": "6431933423"
+  },
+  {
+   "where": "mail m0003 from tanvi@ca-associates.example",
+   "value": "Dinesh Barla-Topno"
+  },
+  {
+   "where": "mail m0003 from tanvi@ca-associates.example",
+   "value": "4138 7758 5313"
+  },
+  {
+   "where": "event e0024 Rabi season planning",
+   "value": "Rinki Kandulna"
+  },
+  {
+   "where": "event e0024 Rabi season planning",
+   "value": "9626061034"
+  },
+  {
+   "where": "event e0024 Rabi season planning",
+   "value": "Hesatu Dumbitoli"
+  }
+ ]
+}

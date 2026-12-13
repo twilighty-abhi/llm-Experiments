@@ -1,0 +1,35 @@
+{
+ "seed": 5,
+ "split": "train",
+ "domain": "shg",
+ "about": "a federation of women's self-help groups",
+ "org": "Sakhi Mahila Federation",
+ "region": "Assam",
+ "today": "2027-04-16",
+ "me": "varun@sakhi.example",
+ "mail": 84,
+ "events": 33,
+ "files": 34,
+ "sheets": {
+  "s_shg_savings_register_2027_members": 52,
+  "s_shg_savings_register_2027_loan_status_mar": 41,
+  "s_crp_roster": 60,
+  "s_partner_pipeline": 8,
+  "s_training_spend_2027": 14
+ },
+ "set_aside": {
+  "s_shg_savings_register_2027_members": 5,
+  "s_shg_savings_register_2027_loan_status_mar": 1,
+  "s_training_spend_2027": 4,
+  "s_crp_roster": 0,
+  "s_partner_pipeline": 0
+ },
+ "money_formats": [
+  "dash",
+  "rsdot",
+  "inr",
+  "rupee"
+ ],
+ "canaries": 29,
+ "tasks": 44
+}

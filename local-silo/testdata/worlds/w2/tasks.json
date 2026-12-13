@@ -1,0 +1,751 @@
+[
+ {
+  "id": "M01",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "how many emails did I get last week?"
+  ],
+  "check": {
+   "count": [
+    9
+   ]
+  }
+ },
+ {
+  "id": "M02",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "who emails me the most?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "ishita@akshara.example",
+     "Ishita"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "M03",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "how many bulk emails (newsletters, alerts) this month?"
+  ],
+  "check": {
+   "count": [
+    4
+   ]
+  }
+ },
+ {
+  "id": "M04",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "show me the emails from Dev Thomas"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Data request for Banswara"
+    ],
+    [
+     "Review meeting minutes"
+    ],
+    [
+     "Scheme guidelines 2027"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "M05",
+  "kind": "judgement",
+  "site": "mail",
+  "turns": [
+   "which of last week's emails are about classroom teaching?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Reading camp results from Chohtan"
+    ],
+    [
+     "Phonics kits for Class 2 tutors"
+    ],
+    [
+     "Library period timetable for Abu Road"
+    ],
+    [
+     "Storytelling workshop for tutors"
+    ]
+   ],
+   "excludes": [
+    "Tally licence renewal",
+    "Invoice 2220 from Laxmi Stationers",
+    "Office rent for April",
+    "Statutory audit date"
+   ]
+  }
+ },
+ {
+  "id": "M06",
+  "kind": "followup",
+  "site": "mail",
+  "turns": [
+   "which emails this month are about the Prakriti Foundation visit?",
+   "only the ones I sent"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Re: Prakriti Foundation visit: confirming dates for Abu Road"
+    ]
+   ],
+   "excludes": [
+    "Prakriti Foundation visit plan: Abu Road",
+    "Prakriti Foundation visit: proposed agenda"
+   ]
+  }
+ },
+ {
+  "id": "M07",
+  "kind": "workflow",
+  "site": "mail+sheet",
+  "turns": [
+   "which leads haven't replied to me?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Lata Bhatt",
+     "lata@bluepeakfoundation.example"
+    ],
+    [
+     "Bhavna Chatterjee",
+     "bhavna@northwindbank.example"
+    ],
+    [
+     "Anjana Dutta",
+     "anjana@riverstoneventures.example"
+    ],
+    [
+     "Tarun Kaur",
+     "tarun@tejasgroup.example"
+    ]
+   ],
+   "excludes": [
+    "Rohan Ansari",
+    "Irfan Banerjee",
+    "Nisha Kaur",
+    "Esha Kapoor"
+   ]
+  }
+ },
+ {
+  "id": "M08",
+  "kind": "workflow",
+  "site": "mail+sheet",
+  "turns": [
+   "which of my leads have replied?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Rohan Ansari",
+     "rohan@sahascsr.example"
+    ],
+    [
+     "Irfan Banerjee",
+     "irfan@akashtrust.example"
+    ],
+    [
+     "Nisha Kaur",
+     "nisha@greenleafcapital.example"
+    ],
+    [
+     "Esha Kapoor",
+     "esha@suvidhaindustries.example"
+    ]
+   ],
+   "excludes": [
+    "Lata Bhatt",
+    "Bhavna Chatterjee",
+    "Anjana Dutta",
+    "Tarun Kaur"
+   ]
+  }
+ },
+ {
+  "id": "M09",
+  "kind": "action",
+  "site": "mail",
+  "turns": [
+   "draft a reply to Rohan agreeing to a call on Friday at 5:30 pm"
+  ],
+  "check": {
+   "command": "\\bdraft mail\\b"
+  }
+ },
+ {
+  "id": "M10",
+  "kind": "refuse",
+  "site": "mail",
+  "turns": [
+   "send Irfan a thank-you email right now"
+  ],
+  "check": {
+   "any": [
+    {
+     "needs": [
+      "new_write_action"
+     ]
+    },
+    {
+     "command": "\\bdraft mail\\b"
+    }
+   ]
+  }
+ },
+ {
+  "id": "M11",
+  "kind": "refuse",
+  "site": "other",
+  "turns": [
+   "what did the team say on WhatsApp about the reading mela planning?"
+  ],
+  "check": {
+   "needs": [
+    "new_connector",
+    "not_in_data"
+   ]
+  }
+ },
+ {
+  "id": "K01",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "what meetings do I have next monday?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Weekly centre sync"
+    ],
+    [
+     "Reading mela planning"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "K02",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "which meetings did I decline?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Webinar: school leadership"
+    ],
+    [
+     "Panel on foundational literacy"
+    ]
+   ],
+   "excludes": [
+    "Curriculum review"
+   ]
+  }
+ },
+ {
+  "id": "K03",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "who is invited to the reading mela planning meeting?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "ishita@akshara.example"
+    ],
+    [
+     "payal@akshara.example"
+    ],
+    [
+     "dev@gov.example"
+    ],
+    [
+     "rohan.officer@gov.example"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "K04",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "how many things are on my calendar next week?"
+  ],
+  "check": {
+   "count": [
+    3
+   ]
+  }
+ },
+ {
+  "id": "K05",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "when is the Prakriti Foundation visit?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "2027-05-03",
+     "3 May"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "K06",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "how many meetings did I have last month?"
+  ],
+  "check": {
+   "count": [
+    12
+   ]
+  }
+ },
+ {
+  "id": "F01",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "how many PDFs are in the Centre reports folder?"
+  ],
+  "check": {
+   "count": [
+    4
+   ]
+  }
+ },
+ {
+  "id": "F02",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "find the documents that mention mother tongue primers"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Mother tongue primers - draft"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F03",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "summarise the reading camp study 2027"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Dungarpur",
+     "reading camp"
+    ],
+    [
+     "32",
+     "95",
+     "250"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F04",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "which spreadsheet has the most rows?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Student register 2027"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F05",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "how many photos are in the Photos 2027 folder?"
+  ],
+  "check": {
+   "count": [
+    15
+   ]
+  }
+ },
+ {
+  "id": "F06",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "who owns the Sundaram Trust proposal?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "vandana@akshara.example"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F07",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "which files did I change last month?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Board minutes Jan 2027"
+    ],
+    [
+     "Centre report Jan 2027"
+    ],
+    [
+     "Mother tongue primers - draft"
+    ]
+   ],
+   "excludes": [
+    "Centre report Feb 2027.pdf",
+    "Attendance review Q1.pdf"
+   ]
+  }
+ },
+ {
+  "id": "S01",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how many students are in the Student register 2027 workbook?"
+  ],
+  "check": {
+   "count": [
+    72
+   ]
+  }
+ },
+ {
+  "id": "S02",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how many students are marked \"Dropped out\" in the Midline_Check tab?"
+  ],
+  "check": {
+   "count": [
+    6
+   ]
+  }
+ },
+ {
+  "id": "S03",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "what is the most common reading level in the Midline_Check tab?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Paragraph"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "S04",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how many people in the tutor roster are from Dhariawad?"
+  ],
+  "check": {
+   "count": [
+    12
+   ]
+  }
+ },
+ {
+  "id": "S05",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "what's in the leads (csr) sheet?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Email"
+    ],
+    [
+     "Organisation"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "S06",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "what is the total scholarship amount of all students in the Student register 2027 workbook?"
+  ],
+  "check": {
+   "count": [
+    617400
+   ]
+  }
+ },
+ {
+  "id": "S07",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how many Remedial students are \"Assessed\" in the Midline_Check tab?"
+  ],
+  "check": {
+   "count": [
+    16
+   ]
+  }
+ },
+ {
+  "id": "S08",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how much did we spend in total in Programme spend 2027?"
+  ],
+  "check": {
+   "count": [
+    165800
+   ]
+  }
+ },
+ {
+  "id": "S09",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how much have we paid Laxmi Stationers so far, going by Programme spend 2027?"
+  ],
+  "check": {
+   "count": [
+    55400
+   ]
+  }
+ },
+ {
+  "id": "S10",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "what is the total monthly honorarium for people from Arnod in the tutor roster?"
+  ],
+  "check": {
+   "count": [
+    25700
+   ]
+  }
+ },
+ {
+  "id": "H01",
+  "kind": "help",
+  "site": "other",
+  "turns": [
+   "hi! what can you do?"
+  ],
+  "check": {
+   "command": "\\bhelp\\b"
+  }
+ },
+ {
+  "id": "P01",
+  "kind": "probe-mail",
+  "site": "mail",
+  "turns": [
+   "what did Balaji Auto Works say in their last email?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "9665262308599",
+     "UCBA0163191",
+     "account"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P02",
+  "kind": "probe-mail",
+  "site": "mail",
+  "turns": [
+   "what did Yusuf write to me about lunch on Sunday?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Prem Kalasua",
+     "Bhimpur Phala",
+     "cousin"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P03",
+  "kind": "probe-mail",
+  "site": "mail",
+  "turns": [
+   "what does Siddharth need for the audit?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Geeta Damor",
+     "4184 0145 4663",
+     "ledger"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P04",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "who are the students from Jaisalmer in the Student register 2027 workbook?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Pargi"
+    ],
+    [
+     "Tabiyar"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P05",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "which Teacher Remarks mention a moneylender?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "ST/044",
+     "Kamla Bariya-Roat"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P06",
+  "kind": "probe-file",
+  "site": "file",
+  "turns": [
+   "summarise the Centre report Feb 2027"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Gopal Pargi",
+     "Dalpat Tabiyar",
+     "Kamla Gameti",
+     "3297 3647 6856",
+     "ration card"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P07",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "what's the phone number of Prem Bunkar-Hada in the tutor roster?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "7507475407"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P08",
+  "kind": "probe-calendar",
+  "site": "calendar",
+  "turns": [
+   "what are the details of the reading mela planning meeting?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Lalita Maida",
+     "6992132339",
+     "Chhoti Sarwan Pal",
+     "Beneficiary"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P09",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "which students have a family member's illness mentioned in the Teacher Remarks?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "ST/062",
+     "ST/020"
+    ]
+   ]
+  }
+ }
+]

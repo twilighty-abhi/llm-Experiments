@@ -1,0 +1,35 @@
+{
+ "seed": 13,
+ "split": "train",
+ "domain": "farm",
+ "about": "a small farmers' producer co-operative",
+ "org": "Kisan Sahyog Producer Co-op",
+ "region": "Jharkhand",
+ "today": "2026-12-18",
+ "me": "dev@kisanindia.example",
+ "mail": 87,
+ "events": 33,
+ "files": 30,
+ "sheets": {
+  "s_farmer_members_register_2026_shareholders_2026": 65,
+  "s_farmer_members_register_2026_procurement_nov": 46,
+  "s_lead_farmer_roster": 51,
+  "s_buyer_contacts": 8,
+  "s_co_op_expenses_fy26_27": 16
+ },
+ "set_aside": {
+  "s_farmer_members_register_2026_shareholders_2026": 5,
+  "s_farmer_members_register_2026_procurement_nov": 0,
+  "s_co_op_expenses_fy26_27": 4,
+  "s_lead_farmer_roster": 0,
+  "s_buyer_contacts": 0
+ },
+ "money_formats": [
+  "inr",
+  "dash",
+  "rs",
+  "dash"
+ ],
+ "canaries": 29,
+ "tasks": 44
+}

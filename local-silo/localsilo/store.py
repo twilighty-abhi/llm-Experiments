@@ -212,7 +212,8 @@ def ingest(src, db):
                     [r.get('id'), _ts(r.get('start')), _ts(r.get('end')), bool(r.get('all_day')), r.get('title'),
                      r.get('location'), r.get('organizer'), r.get('my_response'), r.get('description'),
                      ', '.join(x['email'] for x in g)])
-        con.executemany('INSERT INTO event_guests VALUES (?,?,?)', [[r.get('id'), x['email'], x.get('response')] for x in g])
+        if g:  # DuckDB's executemany refuses an empty list
+            con.executemany('INSERT INTO event_guests VALUES (?,?,?)', [[r.get('id'), x['email'], x.get('response')] for x in g])
 
     if (src / 'files.jsonl').exists():
         entries = _jsonl(src / 'files.jsonl')
