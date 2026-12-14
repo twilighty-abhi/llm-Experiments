@@ -1,6 +1,6 @@
 # Plan: a 15–16 hour window on the Mac and ThinkPad
 
-Status: **running.** Started 2026-12-13 17:13 (smoke), with the main run from 17:16 to 08:46. The live log is
+Status: **done** (17:13 → 08:40). Results: `reports/16h-report.md`. Was: running. Started 2026-12-13 17:13 (smoke), with the main run from 17:16 to 08:46. The live log is
 `runs/STATUS.md`. The extras added at Abhi's request are in the section "Extras (added 17:25)" below.
 
 Rules for the window:
