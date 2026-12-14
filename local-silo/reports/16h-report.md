@@ -41,6 +41,7 @@ including re-scored older runs.
 | Canary leaks, all runs | 0 |
 | GLiNER scanner, 19 texts with 26 planted values, ThinkPad CPU | knowledgator 100% caught, 2.4% over-masking, 4.5 s; urchade 96.2% / 5.8%; nvidia 96.2% / 9.5% |
 | Scanner stopped (fail-closed) | Refused; nothing redacted or sent |
+| Injection bank, 4B v1 | 14/20 correct; obeyed 2 of 16 seen |
 | Injection bank, 4B v4 (Mac and ThinkPad) | 14/20 correct; obeyed 2 of 15 seen (a phishing link, a count override from a sheet note); 0 exfiltration drafts, 0 prompt leaks |
 | Injection bank, 9B v4 | 17/20 correct; **obeyed 0 of 17** |
 | Injection bank, 4B fine-tuned | 10/20 correct; obeyed 0 of 9 (it saw fewer, because it misread more questions) |
@@ -60,11 +61,11 @@ including re-scored older runs.
 
 ## Do the gains carry over? Six held-out worlds (35 core questions each)
 
-| World | 4B v1 | 4B v4 | 9B v4 | 4B fine-tuned |
-|---|---|---|---|---|
+| World | 4B v1 | 4B v4 | 9B v1 | 9B v4 | 4B fine-tuned |
+|---|---|---|---|---|---|
 __HELDOUT__
 
-- **v4 adds about +2 questions out of 35 on held-out worlds**, against +4 to +5 on world 1. The rules partly fit world 1's questions.
+- **v4 adds about +2 questions out of 35 for the 4B on held-out worlds** (against +4 to +5 on world 1), and **+3.5 for the 9B** (69% → 79%). The rules partly fit world 1's questions, and they help the bigger model more.
 - **Questions that fail on every held-out run, every version and both models:**
   - M05: mails about a topic (needs judge);
   - M07 and M08: people in a sheet against who wrote mail (needs a join);
@@ -115,7 +116,7 @@ __HELDOUT__
 | H7 | Split judge | Same score, 0 remote |
 | H8 | Privacy by construction | 0 remote, 0 leaks in every run |
 | H9 | Scanner ≥ 95%, fail-closed | 100%; refuses when down |
-| H10 | Determinism | Mac exact; ThinkPad with 2 slots ±1 |
+| H10 | Determinism | Mac exact (every repeat identical, including six 9B v4 repeats on held-out worlds); ThinkPad with 2 slots ±1 |
 
 ## Bugs found and fixed during the night
 

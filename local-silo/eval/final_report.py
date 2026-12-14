@@ -43,7 +43,8 @@ def fill(src):
         return f"{core:.1f}/35" + (f" ({n} runs)" if n > 1 else '')
     lines = []
     for w in ('w2', 'w3', 'w21', 'w22', 'w23', 'w24'):
-        lines.append(f"| {w} | {cell('4b', 'v1', w)} | {cell('4b', 'v4', w)} | {cell('9b', 'v4', w)} | {cell('4blsft', 'v4', w)} |")
+        lines.append(f"| {w} | {cell('4b', 'v1', w)} | {cell('4b', 'v4', w)} | {cell('9b', 'v1', w)} | {cell('9b', 'v4', w)} | "
+                     f"{cell('4blsft', 'v4', w)} |")
     return src.replace('__RUNS__', str(runs)).replace('__HELDOUT__', '\n'.join(lines))
 
 
