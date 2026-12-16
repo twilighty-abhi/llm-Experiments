@@ -9,7 +9,9 @@ accurately enough to rely on. No data leaves your own machines.
 - the same order of score on your real data, checked by you;
 - fast enough on a laptop: under 30 s per question.
 
-## Where we are (2026-12-13)
+## Where we are (2026-12-13; update 2026-12-16)
+
+- **2026-12-16:** stages 1–5b done on synthetic data. LoRA v2 (own graded-correct runs + oracle) is the default 4B candidate: 83% held-out, injection bank 15/20, 0 planted instructions obeyed, 10 s per question. See `reports/n17-report.md`. Next: a second self-training round, 9B distillation, a wider generator, then stage 6.
 
 | Done | Result |
 |---|---|

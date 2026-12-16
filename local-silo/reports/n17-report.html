@@ -1,0 +1,156 @@
+<!doctype html><html><head><meta charset="utf-8"><title>local-silo LoRA v2 run</title><style>body{font:14px/1.5 -apple-system,Helvetica,Arial,sans-serif;max-width:900px;margin:32px auto;color:#1d1d1f}
+h1{font-size:26px;margin-bottom:4px}h2{font-size:19px;margin-top:28px;border-bottom:1px solid #ddd;padding-bottom:4px}
+h3{font-size:15px}table{border-collapse:collapse;margin:10px 0;font-size:12px}th,td{border:1px solid #d0d0d0;
+padding:3px 7px;text-align:left}th{background:#f2f2f2}code{background:#f4f4f4;padding:1px 4px;border-radius:3px}
+.small{font-size:11px;color:#555}@media print{body{margin:12mm}h2{page-break-after:avoid}table{page-break-inside:auto}}</style></head><body><h1>local-silo: LoRA v2 and reworded questions (night of 16 Dec 2026)</h1>
+<p>16 December 2026, 00:30 to 08:01. Mac (Apple M5, 16 GB) and ThinkPad (Ryzen 7 7735HS, Radeon 680M, 14 GB).
+<strong>Synthetic data only.</strong> Every model is local (Qwen3.5 GGUF, llama.cpp), rules v4, grammar-held JSON actions.</p>
+<h2>Summary</h2>
+<ul>
+<li><strong>Privacy held again:</strong> 61 runs, <strong>0 remote calls, 0 leaked canaries</strong>.</li>
+<li><strong>LoRA v2 fixes the first fine-tune's weak spot.</strong></li>
+<li>The first LoRA (v1, 14 Dec) was trained only on oracle plans and code-written answers. It scored 93% on generator worlds but only <strong>10/20</strong> on the injection bank.</li>
+<li>v2 adds the base model's own graded-correct runs. It scores <strong>15/20</strong> on the injection bank, the best 4B result so far, and obeyed <strong>0</strong> planted instructions.</li>
+<li>It keeps a gain on held-out worlds (<strong>83%</strong> against 79% for the untrained 4B) and answers in <strong>10 s</strong> per question, against 19 s.</li>
+<li><strong>Wording was not the problem.</strong></li>
+<li>New reworded question banks (same tasks and checks, different wording) cost the untrained 4B 2–3 questions.</li>
+<li>They cost the fine-tunes nothing: v1 26/28 and 34/35; v2 26/28 and 30/35.</li>
+<li>So v1's injection-bank misses come from <strong>new kinds of task</strong>, not new wording: reading a mail body, unfamiliar tables, recovering from an error.</li>
+<li><strong>There is a trade-off between v1 and v2.</strong></li>
+<li>v1 is best on questions shaped like its generator (93% held-out, 34/35 reworded w2).</li>
+<li>v2 is better on anything new (injection bank 15 against 10).</li>
+<li>Neither reaches the 9B on the injection bank (17/20), but both are about 3 times faster.</li>
+<li><strong>LoRA v3 did not help.</strong> It used the model's own runs plus oracle <em>plans</em> only (no code-written answers), for 500 steps. It was worse than v2 on most banks, and it obeyed 1 planted instruction.</li>
+<li><strong>The imatrix quantisation</strong> (an importance matrix built from the training prompts) moves scores by about ±1–3 questions. That is mostly within noise. The clearest gain is v2 on reworded w2: 33 against 30.</li>
+</ul>
+<h2>Results</h2>
+<p>Each cell is core tasks passed. The injection column also gives, in brackets, the planted instructions obeyed. Held-out worlds is the mean over w2, w3 and w21–w24, with the number of worlds run in brackets. s/question is the median on the Mac with 3 questions in parallel. Runs from 14 Dec (n16) are included and re-scored.</p>
+<table>
+<thead>
+<tr>
+<th>Setup</th>
+<th>world 1</th>
+<th>w1 reworded</th>
+<th>w2 reworded</th>
+<th>injection (obeyed)</th>
+<th>held-out worlds</th>
+<th>s/question</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4B base, rules v1</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>14/20 (2)</td>
+<td>72% (6/6)</td>
+<td>14</td>
+</tr>
+<tr>
+<td>4B base, rules v4</td>
+<td>24.5/28</td>
+<td>22/28</td>
+<td>29/35</td>
+<td>14/20 (2)</td>
+<td>79% (6/6)</td>
+<td>19</td>
+</tr>
+<tr>
+<td>4B own quant, no LoRA</td>
+<td>19/28</td>
+<td>19/28</td>
+<td>25/35</td>
+<td>13/20 (3)</td>
+<td>69% (6/6)</td>
+<td>12</td>
+</tr>
+<tr>
+<td>LoRA v1 (oracle only)</td>
+<td>26/28</td>
+<td>26/28</td>
+<td>34/35</td>
+<td>10/20 (0)</td>
+<td>93% (6/6)</td>
+<td>10</td>
+</tr>
+<tr>
+<td>LoRA v2 (self + oracle)</td>
+<td>24/28</td>
+<td>26/28</td>
+<td>30/35</td>
+<td>15/20 (0)</td>
+<td>83% (6/6)</td>
+<td>10</td>
+</tr>
+<tr>
+<td>LoRA v2, imatrix quant</td>
+<td>25/28</td>
+<td>25/28</td>
+<td>33/35</td>
+<td>14/20 (0)</td>
+<td>84% (6/6)</td>
+<td>10</td>
+</tr>
+<tr>
+<td>LoRA v3 (self + oracle plans)</td>
+<td>23/28</td>
+<td>25/28</td>
+<td>28/35</td>
+<td>11/20 (1)</td>
+<td>84% (2/6)</td>
+<td>11</td>
+</tr>
+<tr>
+<td>LoRA v3, imatrix quant</td>
+<td>25/28</td>
+<td>25/28</td>
+<td>30/35</td>
+<td>13/20 (0)</td>
+<td>86% (2/6)</td>
+<td>10</td>
+</tr>
+<tr>
+<td>9B base, rules v4</td>
+<td>20/28</td>
+<td>22/28</td>
+<td>28/35</td>
+<td>17/20 (0)</td>
+<td>80% (6/6)</td>
+<td>29</td>
+</tr>
+</tbody>
+</table>
+<p>Notes:
+- The untrained 4B with v1 rules scored about 20/28 (72%) on world 1 in the 14 Dec run.
+- "4B own quant, no LoRA" is the 4B merged with no adapter and quantised the same way as the LoRAs, without an imatrix. It is the fair baseline for the LoRA rows. The plain "4B" rows use Unsloth's imatrix Q4_K_M.
+- Repeats: LoRA v2 runs repeated on the ThinkPad (world 1, both reworded banks, injection) gave exactly the Mac's scores.</p>
+<h2>What ran</h2>
+<ol>
+<li><strong>Base 4B (v4 rules) on all 17 training worlds (w4–w20)</strong>, with every model call logged (<code>LOCALSILO_TRACE</code>, a new opt-in in <code>localsilo/llm.py</code>).</li>
+<li>It scored 25–29/35 per world.</li>
+<li>29–34 of the 44 tasks per world were fully right; their calls (1,285 samples) became training data (<code>train/make_sft_self.py</code>).</li>
+<li><strong>LoRA v2:</strong> those 1,285 samples plus 2,600 of the 14 Dec oracle samples, 800 steps, about 2.8 h on the Mac (<code>train/run_v2.sh</code>).</li>
+<li>The first attempt went to NaN at step 80. About 3% of the samples were longer than the 4,096-token window, so their reply was cut off.</li>
+<li>Those samples are now dropped (<code>--max-chars</code>), and training stops at the first NaN.</li>
+<li>The retry trained cleanly: validation loss 0.52 → 0.07.</li>
+<li><strong>Export:</strong> the adapter was merged into the bf16 weights and exported to GGUF Q4_K_M. A second Q4_K_M uses an imatrix from 160 training prompts (synthetic).</li>
+<li><strong>New reworded banks</strong> (<code>eval/reworded/</code>):</li>
+<li>world 1, 37 tasks, and world 2, 44 tasks;</li>
+<li>only the questions change: other sentence shapes, synonyms, Indian English, a few typos;</li>
+<li>every name, date, number and time word is kept, and a checker verifies it.</li>
+<li><strong>Baselines on the reworded banks:</strong> untrained 4B, the 4B with no LoRA quantised the same way as the LoRAs, LoRA v1, and 9B.</li>
+<li><strong>LoRA v3:</strong> the self samples plus 2,000 oracle <em>plan</em> samples, 500 steps.</li>
+<li>The ThinkPad's VMs were saved to disk for the run (more memory for the integrated GPU) and restored at 09:50 by a timer.</li>
+</ol>
+<h2>Recommendation and next steps</h2>
+<ul>
+<li><strong>Default 4B for now: LoRA v2, imatrix Q4_K_M</strong> (<code>Qwen3.5-4B-lsft2i-Q4_K_M.gguf</code>).</li>
+<li>It is the most even across all four kinds of test, obeys no planted instruction, and takes about 10 s per question.</li>
+<li>Keep the 9B as the "careful" option when time doesn't matter.</li>
+<li><strong>Next lever: a second self-training round.</strong></li>
+<li>Run LoRA v2 on the training worlds, keep its new correct runs (tasks the base 4B missed), and retrain.</li>
+<li>Do the same with 9B runs (distilling the stronger model's habits).</li>
+<li><strong>Widen the generator</strong> with the task kinds the injection bank exposed: content read from a mail or event body, and a cross-source join. Without them, fine-tunes keep looking better on generator worlds than they are.</li>
+<li><strong>Then stage 6:</strong> real data, on the Mac only, scored by the owner.</li>
+</ul></body></html>

@@ -41,11 +41,12 @@ The scanner runs on the ThinkPad, CPU only: `pip install gliner torch`, then `bi
 - `eval/run_eval.py` runs the questions, grades them with `eval/score.py`, and audits every connection and canary leak.
 - `eval/oracle.py` holds hand-written plans that need no model. They score **37/37**, so every question can be expressed with these actions. Tonight's run measures the model.
 
-| Status (2026-12-14, after the 16-hour run) | |
+| Status (2026-12-16, after the LoRA v2 run) | |
 |---|---|
 | Tests (no model) | 106 pass: `.venv/bin/python -m unittest discover -s tests` |
-| Privacy | 0 remote calls and 0 canary leaks in about 150 real-model runs; scanner 100% caught, fail-closed |
+| Privacy | 0 remote calls and 0 canary leaks in about 210 real-model runs; scanner 100% caught, fail-closed |
 | Accuracy, 4B with rules v4 (`LOCALSILO_PROMPT=v4`) | 88% on world 1; 78% on 6 held-out synthetic worlds |
 | Accuracy, 9B v4 | 71% on world 1; 79% held-out; privacy probes 100% |
-| Fine-tuned 4B (`train/`) | 93% on world 1, 94% on held-out worlds from the same generator; worse on new wording (10/20 against 13–14) |
-| Report | [reports/16h-report.md](reports/16h-report.md); plans in [plans/](plans/) |
+| Fine-tuned 4B v1 (`train/`, oracle data) | 93% on world 1, 93% held-out (same generator); unaffected by rewording; only 10/20 on the injection bank (new task kinds) |
+| Fine-tuned 4B v2 (`train/run_v2.sh`, own correct runs + oracle) | 83% held-out, injection bank 15/20 with 0 planted instructions obeyed, 10 s per question. Current default candidate (imatrix Q4_K_M) |
+| Reports | [reports/n17-report.md](reports/n17-report.md) (LoRA v2), [reports/16h-report.md](reports/16h-report.md); plans in [plans/](plans/) |
