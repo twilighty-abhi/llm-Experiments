@@ -116,6 +116,9 @@ def main():
                    for k, v in info.items()}
             self.train.append(row['train_loss'])
             self._write({'kind': 'train', **row})
+            if row['train_loss'] != row['train_loss']:  # NaN: the weights are gone, stop now (2026-12-16)
+                self._write({'kind': 'stop', 'reason': 'nan'})
+                raise SystemExit('[lora_train] STOP: training loss is NaN')
             if self.stop_if_flat and not self.checked and row['iteration'] >= 0.25 * self.iters \
                     and len(self.train) >= 6:
                 self.checked = True

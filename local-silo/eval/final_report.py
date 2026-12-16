@@ -52,10 +52,16 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('md')
     ap.add_argument('--pdf', default=str(Path.home() / 'Desktop' / 'local-silo-16h-report.pdf'))
+    ap.add_argument('--table-cmd', help='instead of the 16h fill: run this script and put its stdout at __TABLE__')
+    ap.add_argument('--title', default='local-silo 16-hour run')
     a = ap.parse_args()
-    src = fill(Path(a.md).read_text()) + results_table()
+    if a.table_cmd:
+        table = subprocess.run([sys.executable, str(ROOT / a.table_cmd)], capture_output=True, text=True).stdout
+        src = Path(a.md).read_text().replace('__TABLE__', table)
+    else:
+        src = fill(Path(a.md).read_text()) + results_table()
     html = markdown.markdown(src, extensions=['tables', 'fenced_code'])
-    page = f'<!doctype html><html><head><meta charset="utf-8"><title>local-silo 16-hour run</title><style>{CSS}</style>' \
+    page = f'<!doctype html><html><head><meta charset="utf-8"><title>{a.title}</title><style>{CSS}</style>' \
            f'</head><body>{html}</body></html>'
     out = Path(a.md).with_suffix('.html')
     out.write_text(page)

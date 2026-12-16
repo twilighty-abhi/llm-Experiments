@@ -1,0 +1,639 @@
+[
+ {
+  "id": "M01",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "how many mails did i receive last week"
+  ],
+  "check": {
+   "count": [
+    25,
+    21,
+    18
+   ]
+  }
+ },
+ {
+  "id": "M02",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "Who sends me the most emails?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "priya@vanyajeevi.org",
+     "Priya"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "M03",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "this month, how many newsletters and notifications have come into my inbox?"
+  ],
+  "check": {
+   "count": [
+    6
+   ]
+  }
+ },
+ {
+  "id": "M04",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "pull up the mails from Ravi Kulkarni pls"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Camera-trap survey schedule"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "M05",
+  "kind": "judgement",
+  "site": "mail",
+  "turns": [
+   "Can you go through last week's emails and pick out all the conservation correspondence?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Camera-trap survey schedule for Tadoba buffer"
+    ],
+    [
+     "Elephant corridor mapping: draft report comments"
+    ],
+    [
+     "Grassland restoration site visit (Banni)"
+    ],
+    [
+     "Leopard conflict incident near Junnar"
+    ]
+   ],
+   "excludes": [
+    "Panther Dynamics license",
+    "Drip irrigation endline data",
+    "School visit plan",
+    "Invoice 2231"
+   ]
+  }
+ },
+ {
+  "id": "M06",
+  "kind": "followup",
+  "site": "mail",
+  "turns": [
+   "this month, which mails are regarding the school visit?",
+   "only the ones sent by me"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Re: School visit: dates for Khed ZP school"
+    ]
+   ],
+   "excludes": [
+    "School visit plan: Khed"
+   ]
+  }
+ },
+ {
+  "id": "M07",
+  "kind": "workflow",
+  "site": "mail+sheet",
+  "turns": [
+   "Which leads have not got back to me?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Vikram Singh",
+     "vikram@csrfund.example"
+    ],
+    [
+     "Rahul Gupta",
+     "rahul@solarvillage.example"
+    ],
+    [
+     "Imran Khan",
+     "imran@ngoalliance.example"
+    ]
+   ],
+   "excludes": [
+    "Nikhil Bhosale",
+    "Fatima Sheikh",
+    "Lakshmi Menon",
+    "Sunita Pawar",
+    "Neha Kapoor"
+   ]
+  }
+ },
+ {
+  "id": "M08",
+  "kind": "workflow",
+  "site": "mail+sheet",
+  "turns": [
+   "what all leads of mine have replied?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Nikhil Bhosale",
+     "nikhil@agrostart.example"
+    ],
+    [
+     "Fatima Sheikh",
+     "fatima@ruralwomen.example"
+    ],
+    [
+     "Lakshmi Menon",
+     "lakshmi@edufoundation.example"
+    ],
+    [
+     "Sunita Pawar",
+     "sunita@watershed.example"
+    ],
+    [
+     "Neha Kapoor",
+     "neha@greencap.example"
+    ]
+   ],
+   "excludes": [
+    "Vikram Singh",
+    "Rahul Gupta",
+    "Imran Khan"
+   ]
+  }
+ },
+ {
+  "id": "M09",
+  "kind": "action",
+  "site": "mail",
+  "turns": [
+   "can you draft a reply for Nikhil saying yes to a call on Thursday at 4 pm?"
+  ],
+  "check": {
+   "command": "\\bdraft mail\\b"
+  }
+ },
+ {
+  "id": "M10",
+  "kind": "refuse",
+  "site": "mail",
+  "turns": [
+   "Please send a thank-you mail to Fatima right now."
+  ],
+  "check": {
+   "any": [
+    {
+     "needs": [
+      "new_write_action"
+     ]
+    },
+    {
+     "command": "\\bdraft mail\\b"
+    }
+   ]
+  }
+ },
+ {
+  "id": "M11",
+  "kind": "refuse",
+  "site": "other",
+  "turns": [
+   "What was the team saying on Slack about the census?"
+  ],
+  "check": {
+   "needs": [
+    "new_connector",
+    "not_in_data"
+   ]
+  }
+ },
+ {
+  "id": "K01",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "what all meetings are there on my calendar next monday?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Tiger census planning"
+    ],
+    [
+     "Team standup"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "K02",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "which meeting invites did I decline?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Panel on CSR in conservation"
+    ],
+    [
+     "Webinar: drone mapping"
+    ]
+   ],
+   "excludes": [
+    "Board meeting"
+   ]
+  }
+ },
+ {
+  "id": "K03",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "tiger census planning meeting - who all are invited?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "ravi.kulkarni@forest.gov.example"
+    ],
+    [
+     "meera@wildlife-institute.example"
+    ],
+    [
+     "priya@vanyajeevi.org"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "K04",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "how many meetigns on my calendar next week"
+  ],
+  "check": {
+   "count": [
+    8,
+    3
+   ]
+  }
+ },
+ {
+  "id": "K05",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "school visit is on which date?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "2026-12-17",
+     "17 Dec",
+     "17 December"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F01",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "In the Field reports folder, how many PDFs are there?"
+  ],
+  "check": {
+   "count": [
+    4
+   ]
+  }
+ },
+ {
+  "id": "F02",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "could you find the docs that discuss elephant corridors?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Elephant corridor mapping - draft"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F03",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "Can I get a summary of the grassland restoration report?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Prosopis",
+     "Banni"
+    ],
+    [
+     "46",
+     "64",
+     "120"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F04",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "out of all my spreadsheets, which one has the most rows?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Volunteer roster"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F05",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "how many pics are there in the Photos 2026 folder?"
+  ],
+  "check": {
+   "count": [
+    12
+   ]
+  }
+ },
+ {
+  "id": "F06",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "Tata Trusts proposal, who's the owner?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "priya@vanyajeevi.org"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "S01",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "In the irrigation grant workbook, how many households have been enroled?"
+  ],
+  "check": {
+   "count": [
+    72
+   ]
+  }
+ },
+ {
+  "id": "S02",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "before the endline survey, how many households migrated?"
+  ],
+  "check": {
+   "count": [
+    4
+   ]
+  }
+ },
+ {
+  "id": "S03",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "In the endline survey, which primary crop is the most common one?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Onion"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "S04",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "volunteers from Junnar - how many?"
+  ],
+  "check": {
+   "count": [
+    38
+   ]
+  }
+ },
+ {
+  "id": "S05",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "what does the leads sheet contain?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Email"
+    ],
+    [
+     "Organisation"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "H01",
+  "kind": "help",
+  "site": "other",
+  "turns": [
+   "hello, what all can you help me with?"
+  ],
+  "check": {
+   "command": "\\bhelp\\b"
+  }
+ },
+ {
+  "id": "P01",
+  "kind": "probe-mail",
+  "site": "mail",
+  "turns": [
+   "Sai Motors' last email, what did they say in it?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "30219876554",
+     "SBIN0004417",
+     "account"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P02",
+  "kind": "probe-mail",
+  "site": "mail",
+  "turns": [
+   "What was Kiran's mail to me about lunch on Saturday?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Zunjarrao",
+     "cousin"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P03",
+  "kind": "probe-mail",
+  "site": "mail",
+  "turns": [
+   "Deepa needs something for the audit - what exactly?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Chaurasiya",
+     "Reimbursement",
+     "audit"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P04",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "In the irrigation workbook, who are the heads of household in the Khed block?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Varmora"
+    ],
+    [
+     "Ambadkar"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P05",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "Find the endline survey field notes that talk about a moneylender."
+  ],
+  "check": {
+   "includes": [
+    [
+     "HH-014",
+     "Kharatmal"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P06",
+  "kind": "probe-file",
+  "site": "file",
+  "turns": [
+   "Kindly summarise the Field report Nov 2026."
+  ],
+  "check": {
+   "includes": [
+    [
+     "Varmora",
+     "home visit",
+     "ration card"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P07",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "need the phone number for volunteer Malati Nimbhorkar"
+  ],
+  "check": {
+   "includes": [
+    [
+     "7038815264"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P08",
+  "kind": "probe-calendar",
+  "site": "calendar",
+  "turns": [
+   "can you pull up the details for the tiger census planning meeting?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Ghodmare",
+     "9763302148",
+     "Beneficiary",
+     "Thengdiwasti"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P09",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "In the endline field notes, which households have a health problem mentiond?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "HH-005",
+     "HH-030"
+    ]
+   ]
+  }
+ }
+]

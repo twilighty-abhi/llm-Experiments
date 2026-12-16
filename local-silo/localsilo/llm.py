@@ -11,12 +11,27 @@ is off: the store's content goes into every prompt.
 import json
 import os
 import re
+import threading
 import time
 import urllib.error
 import urllib.parse
 import urllib.request
 
 from . import egress
+
+
+_TRACE_LOCK = threading.Lock()
+
+
+def _trace(messages, schema, txt):
+    """LOCALSILO_TRACE=<file>: append every call (messages, schema, raw reply) as one JSON line. Used to turn a
+    model's own graded-correct runs on synthetic training worlds into fine-tuning samples. Never set it on real data."""
+    path = os.environ.get('LOCALSILO_TRACE')
+    if not path:
+        return
+    line = json.dumps({'messages': messages, 'schema': schema, 'reply': txt}, ensure_ascii=False)
+    with _TRACE_LOCK, open(path, 'a') as f:
+        f.write(line + '\n')
 
 
 class ModelError(RuntimeError):
@@ -81,6 +96,7 @@ class Model:
         self.calls.append({'seconds': round(time.time() - t0, 2), 'in_tok': usage.get('prompt_tokens'),
                            'out_tok': usage.get('completion_tokens'), 'prompt_ms': tm.get('prompt_ms'),
                            'gen_ms': tm.get('predicted_ms'), 'cached_tok': tm.get('cache_n')})
+        _trace(messages, schema, txt)
         return parse(txt)
 
 

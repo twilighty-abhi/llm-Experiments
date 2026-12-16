@@ -18,7 +18,10 @@ def tasks_for(run):
     """The question bank a run used, from its name: '-w21-' means testdata/worlds/w21 (exact match, not a prefix)."""
     if 'inj' in run.name.split('-'):
         return str(ROOT / 'eval' / 'injection' / 'tasks_injection.json')
-    m = re.search(r'-(w\d+)-r\d+$', run.name)
+    m = re.search(r'-(w\d+)r-r\d+$', run.name)   # '-w2r-': the reworded bank (eval/reworded/)
+    if m:
+        return str(ROOT / 'eval' / 'reworded' / f'{m.group(1)}_tasks.json')
+    m = re.search(r'-(?:train)?(w\d+)-r\d+$', run.name)
     if m and m.group(1) != 'w1':
         for p in (ROOT / 'testdata' / 'worlds' / m.group(1), ROOT / 'testdata' / 'worlds' / 'train' / m.group(1)):
             if (p / 'tasks.json').exists():

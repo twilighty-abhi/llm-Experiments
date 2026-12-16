@@ -20,9 +20,9 @@ def parse(name):
         return None
     parts = [p for p in m['rest'].split('-') if p]
     version = next((p for p in parts if re.fullmatch(r'v\d[a-z]?', p)), 'v1')
-    world = next((p for p in parts if re.fullmatch(r'w\d+', p)), 'w1')
+    world = next((p for p in parts if re.fullmatch(r'w\d+r?', p)), 'w1')
     kind = 'inj' if 'inj' in parts else 'dev' if 'dev' in parts else 'eval'
-    extra = [p for p in parts if p not in (version, world, 'inj', 'dev')]
+    extra = [p for p in parts if p not in (version, world, 'inj', 'dev') and not p.startswith('train')]
     model = m['model'] + ('-' + '-'.join(extra) if extra else '')
     return {'machine': m['m'], 'model': model, 'version': version, 'world': world, 'kind': kind}
 

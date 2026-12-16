@@ -39,13 +39,14 @@ if pgrep -x llama-server >/dev/null && { has train || has check; }; then
 fi
 log "out $OUT  data $DATA  adapter $ADAPTER  steps: $STEPS"
 git -C "$ROOT" rev-parse --short HEAD > "$OUT/git_head.txt" 2>/dev/null || true
-cp "$ROOT/train/lora.yaml" "$OUT/lora.yaml"
+LORA_YAML="${LORA_YAML:-train/lora.yaml}"
+cp "$ROOT/$LORA_YAML" "$OUT/lora.yaml"
 
 has data     && step data     .venv/bin/python train/make_sft.py --out "$DATA" --aug "$AUG"
 [ -f "$DATA/NOT_FOR_TRAINING.txt" ] && { log "$DATA is a smoke build (world 1): refusing to train on it"; exit 1; }
 has stats    && step stats    "$MLXPY" train/token_stats.py "$DATA"
 has selftest && step selftest bash -c "'$MLXPY' train/qwen35_chunked.py && '$MLXPY' train/lora_train.py --selftest"
-has train    && step train    "$MLXPY" train/lora_train.py -c train/lora.yaml --data "$DATA" --adapter-path "$ADAPTER" ${EXTRA[@]+"${EXTRA[@]}"}
+has train    && step train    "$MLXPY" train/lora_train.py -c "$LORA_YAML" --data "$DATA" --adapter-path "$ADAPTER" ${EXTRA[@]+"${EXTRA[@]}"}
 has check    && step check    "$MLXPY" train/check_adapter.py --data "$DATA" --adapter "$ADAPTER" -n 16 --compare-base
 has export   && step export   env ADAPTER="$ADAPTER" HF_HUB_OFFLINE=0 train/export_gguf.sh
 

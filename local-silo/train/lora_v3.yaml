@@ -1,0 +1,50 @@
+# LoRA v3 (2026-12-16): 500 iters, schedule over 125 updates, short validation. Otherwise = lora.yaml.
+# mlx_lm LoRA (QLoRA: the base weights stay quantized) for local-silo's typed actions on Qwen3.5-4B.
+# Launch through train/lora_train.py (it patches in the chunked gated-delta rule; plain `mlx_lm lora` can't fit
+# ~2.2k-token prompts in 16 GB on this hybrid model). Paths are relative to local-silo/.
+#
+# Base: the 4-bit MLX model (QLoRA). This is the path verified on 2026-12-13 (5-step smoke: loss falls, peak 7.1 GB).
+# The adapter is merged into the original bf16 HF weights for GGUF (export_gguf.sh), as usual for QLoRA.
+# Option, untested here: mlx-community/Qwen3.5-4B-8bit (closer to bf16; ~2 GB more memory).
+model: mlx-community/Qwen3.5-4B-4bit
+train: true
+data: train/data                 # train.jsonl / valid.jsonl from make_sft.py ({"messages": [system, user, assistant]})
+adapter_path: train/adapters/lsft3-4b
+fine_tune_type: lora
+mask_prompt: true                # loss only on the assistant JSON (and the empty think block before it)
+max_seq_length: 4096             # world-1 prompts: p50 ~2.1k, max ~3.1k tokens; token_stats.py re-checks per run
+grad_checkpoint: true
+
+num_layers: 16                   # LoRA on the last 16 of 32 blocks (12 linear-attention + 4 full-attention)
+lora_parameters:
+  rank: 16
+  scale: 2.0                     # = alpha / rank with alpha 32
+  dropout: 0.05
+  keys:
+    - self_attn.q_proj
+    - self_attn.k_proj
+    - self_attn.v_proj
+    - self_attn.o_proj
+    - linear_attn.in_proj_qkv
+    - linear_attn.in_proj_z
+    - linear_attn.out_proj
+    - mlp.gate_proj
+    - mlp.up_proj
+    - mlp.down_proj
+
+optimizer: adamw
+batch_size: 1                    # prompts are long; accumulate instead
+grad_accumulation_steps: 4       # effective batch 4
+iters: 500                       # micro-batches: 500 samples seen, 125 optimizer updates (~1.6 h)
+learning_rate: 1.5e-4
+lr_schedule:                     # counted in optimizer updates (iters / grad_accumulation_steps)
+  name: cosine_decay
+  warmup: 20
+  warmup_init: 1.0e-6
+  arguments: [1.5e-4, 125, 1.5e-5]   # decay over iters/4 updates; change with iters
+
+steps_per_report: 10
+steps_per_eval: 100
+val_batches: 10
+save_every: 100
+seed: 0
