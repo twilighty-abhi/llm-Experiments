@@ -141,7 +141,8 @@ padding:3px 7px;text-align:left}th{background:#f2f2f2}code{background:#f4f4f4;pa
 <li>every name, date, number and time word is kept, and a checker verifies it.</li>
 <li><strong>Baselines on the reworded banks:</strong> untrained 4B, the 4B with no LoRA quantised the same way as the LoRAs, LoRA v1, and 9B.</li>
 <li><strong>LoRA v3:</strong> the self samples plus 2,000 oracle <em>plan</em> samples, 500 steps.</li>
-<li>The ThinkPad's VMs were saved to disk for the run (more memory for the integrated GPU) and restored at 09:50 by a timer.</li>
+<li><strong>Round-2 data (08:02–08:48):</strong> LoRA v2 (imatrix) ran on all 17 training worlds with traces: mean 29.5/35, against 26.5 for the base 4B. Its correct runs are ready for a second self-training round.</li>
+<li>The ThinkPad's VMs were saved to disk for the run (more memory for the integrated GPU) and restored at 08:50, after the last run.</li>
 </ol>
 <h2>Recommendation and next steps</h2>
 <ul>
