@@ -43,12 +43,16 @@ def clean(reply):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--runs', default=str(ROOT / 'runs' / 'n17'))
+    ap.add_argument('--runs', default=str(ROOT / 'runs' / 'n17'), help='run folder(s), comma-separated')
+    ap.add_argument('--match', default='', help='only trace names containing one of these (comma-separated)')
     ap.add_argument('--oracle', default=str(ROOT / 'train' / 'data'))
     ap.add_argument('--oracle-n', type=int, default=2600, help='oracle train samples to add (0 = none)')
     ap.add_argument('--oracle-kinds', default='plan,answer,final',
                     help='which oracle samples to add (meta.jsonl kind); "plan" leaves out the code-composed answers')
     ap.add_argument('--self-repeat', type=int, default=1, help='copies of each self sample')
+    ap.add_argument('--wide-oracle', default='',
+                    help='also add every oracle sample of the wide task families (B, D, X, U) from this make_sft.py '
+                         '--wide output, e.g. train/data_wide (2026-12-20)')
     ap.add_argument('--valid-world', default='w20')
     ap.add_argument('--out', default=str(ROOT / 'train' / 'data_self'))
     ap.add_argument('--seed', type=int, default=0)
@@ -56,14 +60,18 @@ def main():
                     help='drop samples longer than this (~3.5k tokens): past max_seq_length 4096 the reply is cut '
                          'off, which gave NaN loss on 2026-12-16')
     a = ap.parse_args()
-    runs, out = Path(a.runs), Path(a.out)
+    out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     rows = {'train': [], 'valid': []}
     rep = {'runs': {}, 'skipped': {}}
     seen = set()
 
-    for trace in sorted((runs / 'traces').glob('*.jsonl')):
-        name = trace.stem
+    pats = [x for x in a.match.split(',') if x]
+    traces = [t for r in a.runs.split(',') for t in sorted((Path(r) / 'traces').glob('*.jsonl'))]
+    for trace in traces:
+        name, runs = trace.stem, trace.parent.parent
+        if pats and not any(x in name for x in pats):
+            continue
         rdirs = sorted(p for p in runs.glob(f'{name}-r*') if p.is_dir() and (p / 'records.jsonl').exists())
         if not rdirs:
             rep['skipped'][name] = 'no finished run'
@@ -125,6 +133,14 @@ def main():
         ov = [json.loads(l) for l in open(Path(a.oracle) / 'valid.jsonl')]
         rng.shuffle(ov)
         rows['valid'] += ov[:max(20, len(rows['valid']))]
+    if a.wide_oracle:
+        wd = Path(a.wide_oracle)
+        meta = [json.loads(l) for l in open(wd / 'meta.jsonl')]
+        for split in ('train', 'valid'):
+            ms = [m for m in meta if m['split'] == split]
+            got = [o for o, m in zip((json.loads(l) for l in open(wd / f'{split}.jsonl')), ms) if m['task'][0] in 'BDXU']
+            rows[split] += got
+            rep[f'wide_{split}'] = len(got)
     long = lambda s: sum(len(m['content']) for m in s['messages']) > a.max_chars  # noqa: E731
     rep['dropped_long'] = {k: sum(map(long, v)) for k, v in rows.items()}
     rows = {k: [s for s in v if not long(s)] for k, v in rows.items()}

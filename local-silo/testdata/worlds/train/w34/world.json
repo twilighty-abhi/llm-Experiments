@@ -1,0 +1,45 @@
+{
+ "seed": 34,
+ "split": "train",
+ "domain": "skilling",
+ "about": "a vocational training centre for young people",
+ "org": "Kaushal Path Trust",
+ "region": "Jharkhand",
+ "today": "2027-03-23",
+ "me": "juhi@kaushalorg.example",
+ "mail": 92,
+ "events": 37,
+ "files": 37,
+ "sheets": {
+  "s_batch_enrolment_2027_trainees": 67,
+  "s_batch_enrolment_2027_placement_feb": 52,
+  "s_mentor_roster": 85,
+  "s_recruiter_contacts": 8,
+  "s_batch_costs_2027": 16,
+  "s_partner_directory": 7,
+  "s_stock_ledger_2027": 14
+ },
+ "set_aside": {
+  "s_batch_enrolment_2027_trainees": 5,
+  "s_batch_enrolment_2027_placement_feb": 0,
+  "s_batch_costs_2027": 4,
+  "s_mentor_roster": 0,
+  "s_recruiter_contacts": 0,
+  "s_partner_directory": 0,
+  "s_stock_ledger_2027": 0
+ },
+ "money_formats": [
+  "rupee",
+  "rs",
+  "inr",
+  "comma"
+ ],
+ "canaries": 29,
+ "tasks": 56,
+ "wide": {
+  "B": 3,
+  "D": 3,
+  "X": 3,
+  "U": 3
+ }
+}

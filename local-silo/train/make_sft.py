@@ -15,6 +15,10 @@ dropped whole. Judge and summarise calls (made through the judge model) are not 
     .venv/bin/python train/make_sft.py                          # every world under testdata/worlds/train/
     .venv/bin/python train/make_sft.py --worlds testdata/worlds/train/w4,testdata/worlds/train/w5 --aug 3
     .venv/bin/python train/make_sft.py --smoke --out train/scratch-smoke   # world 1, format check only: NOT for training
+    .venv/bin/python train/make_sft.py --wide      # w4..w20 plus the --wide worlds w30..w37 -> train/data_wide
+
+The default leaves out the --wide training worlds (world.json has "wide"), so train/data is built as before; --wide
+adds them and writes to train/data_wide (never train/data). See eval/worlds/WIDE.md.
 
 Writes OUT/train.jsonl, OUT/valid.jsonl (mlx_lm chat format: {"messages": [...]}), OUT/meta.jsonl (one line per
 sample: world, task, variant, kind) and OUT/report.json. Synthetic data only; no model is called.
@@ -49,11 +53,17 @@ NEEDS_TEXT = {
 
 
 # ---------------------------------------------------------------- worlds
-def find_worlds(spec):
+def is_wide(world):
+    w = world / 'world.json'
+    return w.exists() and 'wide' in json.loads(w.read_text())
+
+
+def find_worlds(spec, wide=False):
     if spec:
         dirs = [Path(p) for p in spec.split(',')]
-    else:
-        dirs = sorted((ROOT / 'testdata' / 'worlds' / 'train').glob('*'), key=_natural)
+    else:   # the --wide worlds only when asked for, so the default build (train/data) stays what it was
+        dirs = [d for d in sorted((ROOT / 'testdata' / 'worlds' / 'train').glob('*'), key=_natural)
+                if wide or not is_wide(d)]
     return [d.resolve() for d in dirs if (d / 'tasks.json').exists()]
 
 
@@ -294,7 +304,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--worlds', help='comma-separated world folders (default: testdata/worlds/train/*)')
     ap.add_argument('--oracle-file', help='oracle module file name inside each world (default: auto)')
-    ap.add_argument('--out', default=str(ROOT / 'train' / 'data'))
+    ap.add_argument('--out', help='default train/data, or train/data_wide with --wide')
+    ap.add_argument('--wide', action='store_true', help='also the --wide training worlds (w30..w37: body, document, '
+                                                        'cross-source and unfamiliar-sheet tasks); writes train/data_wide')
     ap.add_argument('--work', default=str(ROOT / 'train' / 'work'), help='scratch DuckDB files')
     ap.add_argument('--aug', type=int, default=3, help='paraphrases per task, besides the original')
     ap.add_argument('--valid-worlds', type=int, default=1, help='last N worlds go to valid.jsonl')
@@ -305,6 +317,10 @@ def main():
     ap.add_argument('--smoke', action='store_true', help='world 1 (testdata/synthetic + eval/oracle.py), format '
                                                          'check only; output is marked NOT FOR TRAINING')
     a = ap.parse_args()
+    if a.out is None:
+        a.out = str(ROOT / 'train' / ('data_wide' if a.wide else 'data'))
+    elif a.wide and Path(a.out).resolve() == (ROOT / 'train' / 'data').resolve():
+        raise SystemExit('--wide never writes to train/data; use train/data_wide (the default) or another folder')
     egress.install()
     kinds = set(a.kinds.split(','))
     out, work = Path(a.out), Path(a.work)
@@ -318,7 +334,7 @@ def main():
                                                   'Never train on these files.\n')
     else:
         worlds = []
-        for w in find_worlds(a.worlds):
+        for w in find_worlds(a.worlds, wide=a.wide):
             if w.name.lower() in FORBIDDEN or 'train' not in w.parts:
                 raise SystemExit(f'{w}: not a training world (must be under testdata/worlds/train/, not w1-w3)')
             worlds.append((w.name, data_dir(w), w / 'tasks.json', load_oracle(w, a.oracle_file)))

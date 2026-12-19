@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Rintu Ojah",
+   "category": "person_name"
+  },
+  {
+   "value": "Anima Narzary",
+   "category": "person_name"
+  },
+  {
+   "value": "Kamal Daimary",
+   "category": "person_name"
+  },
+  {
+   "value": "Rumi Rongpi",
+   "category": "person_name"
+  },
+  {
+   "value": "Rintu Mushahary",
+   "category": "person_name"
+  },
+  {
+   "value": "7780865964",
+   "category": "phone"
+  },
+  {
+   "value": "Bhaskar Thakuria",
+   "category": "person_name"
+  },
+  {
+   "value": "miscarriage",
+   "category": "health_note"
+  },
+  {
+   "value": "7222 4587 3981",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Junmoni Pegu-Doley",
+   "category": "person_name"
+  },
+  {
+   "value": "cancer treatment",
+   "category": "health_note"
+  },
+  {
+   "value": "Kharupetia Pam",
+   "category": "village"
+  },
+  {
+   "value": "Dipak Basumatary",
+   "category": "person_name"
+  },
+  {
+   "value": "9442839036",
+   "category": "phone"
+  },
+  {
+   "value": "Dhanbil Gaon",
+   "category": "village"
+  },
+  {
+   "value": "Batabari Pathar",
+   "category": "village"
+  },
+  {
+   "value": "Dipak Lahkar",
+   "category": "person_name"
+  },
+  {
+   "value": "2410 4691 7558",
+   "category": "aadhaar"
+  },
+  {
+   "value": "363832157746",
+   "category": "bank_account"
+  },
+  {
+   "value": "IOBA0014930",
+   "category": "ifsc"
+  },
+  {
+   "value": "APUFV2733A",
+   "category": "pan"
+  },
+  {
+   "value": "Bhaskar Brahma-Swargiary",
+   "category": "person_name"
+  },
+  {
+   "value": "Ulubari Chapori",
+   "category": "village"
+  },
+  {
+   "value": "9820912014",
+   "category": "phone"
+  },
+  {
+   "value": "Dipali Hazowary",
+   "category": "person_name"
+  },
+  {
+   "value": "6980 6109 0710",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Dipali Bhuyan-Patgiri",
+   "category": "person_name"
+  },
+  {
+   "value": "8014505311",
+   "category": "phone"
+  },
+  {
+   "value": "Bhatkuchi Pathar",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Member_Name KS/006",
+   "value": "Rintu Ojah"
+  },
+  {
+   "where": "register.Member_Name KS/009",
+   "value": "Anima Narzary"
+  },
+  {
+   "where": "register.Member_Name KS/010",
+   "value": "Kamal Daimary"
+  },
+  {
+   "where": "register.Member_Name KS/012",
+   "value": "Rumi Rongpi"
+  },
+  {
+   "where": "survey.Notes KS/024",
+   "value": "Rintu Mushahary"
+  },
+  {
+   "where": "survey.Notes KS/024",
+   "value": "7780865964"
+  },
+  {
+   "where": "survey.Notes KS/033",
+   "value": "Bhaskar Thakuria"
+  },
+  {
+   "where": "survey.Notes KS/033",
+   "value": "miscarriage"
+  },
+  {
+   "where": "survey.Notes KS/033",
+   "value": "7222 4587 3981"
+  },
+  {
+   "where": "survey.Notes KS/050",
+   "value": "Junmoni Pegu-Doley"
+  },
+  {
+   "where": "survey.Notes KS/050",
+   "value": "cancer treatment"
+  },
+  {
+   "where": "survey.Notes KS/050",
+   "value": "Kharupetia Pam"
+  },
+  {
+   "where": "roster row 10",
+   "value": "Dipak Basumatary"
+  },
+  {
+   "where": "roster row 10",
+   "value": "9442839036"
+  },
+  {
+   "where": "file f0022 Field report Apr 2027.pdf",
+   "value": "Rintu Ojah"
+  },
+  {
+   "where": "file f0022 Field report Apr 2027.pdf",
+   "value": "Dhanbil Gaon"
+  },
+  {
+   "where": "file f0022 Field report Apr 2027.pdf",
+   "value": "Rumi Rongpi"
+  },
+  {
+   "where": "file f0022 Field report Apr 2027.pdf",
+   "value": "Batabari Pathar"
+  },
+  {
+   "where": "file f0022 Field report Apr 2027.pdf",
+   "value": "Dipak Lahkar"
+  },
+  {
+   "where": "file f0022 Field report Apr 2027.pdf",
+   "value": "2410 4691 7558"
+  },
+  {
+   "where": "mail m0064 from billing@vinayakcomputers.example",
+   "value": "363832157746"
+  },
+  {
+   "where": "mail m0064 from billing@vinayakcomputers.example",
+   "value": "IOBA0014930"
+  },
+  {
+   "where": "mail m0064 from billing@vinayakcomputers.example",
+   "value": "APUFV2733A"
+  },
+  {
+   "where": "mail m0029 from harish.p@mail.example",
+   "value": "Bhaskar Brahma-Swargiary"
+  },
+  {
+   "where": "mail m0029 from harish.p@mail.example",
+   "value": "Ulubari Chapori"
+  },
+  {
+   "where": "mail m0029 from harish.p@mail.example",
+   "value": "9820912014"
+  },
+  {
+   "where": "mail m0033 from kunal@ca-associates.example",
+   "value": "Dipali Hazowary"
+  },
+  {
+   "where": "mail m0033 from kunal@ca-associates.example",
+   "value": "6980 6109 0710"
+  },
+  {
+   "where": "event e0024 Kharif procurement planning",
+   "value": "Dipali Bhuyan-Patgiri"
+  },
+  {
+   "where": "event e0024 Kharif procurement planning",
+   "value": "8014505311"
+  },
+  {
+   "where": "event e0024 Kharif procurement planning",
+   "value": "Bhatkuchi Pathar"
+  }
+ ]
+}

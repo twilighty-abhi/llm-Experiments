@@ -1,0 +1,944 @@
+[
+ {
+  "id": "M01",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "how many emails did I get last week?"
+  ],
+  "check": {
+   "count": [
+    14
+   ]
+  }
+ },
+ {
+  "id": "M02",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "who sends me the most email?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "payal@ujjwalaindia.example",
+     "Payal"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "M03",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "how many bulk emails (newsletters, alerts) this month?"
+  ],
+  "check": {
+   "count": [
+    3
+   ]
+  }
+ },
+ {
+  "id": "M04",
+  "kind": "lookup",
+  "site": "mail",
+  "turns": [
+   "show me the emails from Ruchi Dutta"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Data request for Dungarpur"
+    ],
+    [
+     "Review meeting minutes"
+    ],
+    [
+     "Scheme guidelines 2026"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "M05",
+  "kind": "judgement",
+  "site": "mail",
+  "turns": [
+   "look over last week's emails and find the ones about SHG savings or credit"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Bank linkage camp in Sankra"
+    ],
+    [
+     "Internal lending rules for new groups"
+    ],
+    [
+     "Passbook update drive"
+    ],
+    [
+     "Credit linkage training for CRPs"
+    ]
+   ],
+   "excludes": [
+    "Canva licence renewal",
+    "Invoice 1221 from Mahalaxmi Electricals",
+    "Office rent for September",
+    "Statutory audit date"
+   ]
+  }
+ },
+ {
+  "id": "M06",
+  "kind": "followup",
+  "site": "mail",
+  "turns": [
+   "which emails this month are about the Navoday Foundation visit?",
+   "just the ones I sent"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Re: Navoday Foundation visit: confirming dates for Abu Road"
+    ]
+   ],
+   "excludes": [
+    "Navoday Foundation visit plan: Abu Road",
+    "Navoday Foundation visit: proposed agenda"
+   ]
+  }
+ },
+ {
+  "id": "M07",
+  "kind": "workflow",
+  "site": "mail+sheet",
+  "turns": [
+   "who in the Bank and CSR leads sheet hasn't written back?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Tanvi Desai",
+     "tanvi@sahasfoundation.example"
+    ],
+    [
+     "Bhavna Thomas",
+     "bhavna@pragatitrust.example"
+    ],
+    [
+     "Harish Fernandes",
+     "harish@tejasbank.example"
+    ],
+    [
+     "Irfan Ghosh",
+     "irfan@northwindindustries.example"
+    ]
+   ],
+   "excludes": [
+    "Trupti Rao",
+    "Kabir Desai",
+    "Manish Joshi",
+    "Nisha Bhatt"
+   ]
+  }
+ },
+ {
+  "id": "M08",
+  "kind": "workflow",
+  "site": "mail+sheet",
+  "turns": [
+   "which of my leads have replied?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Trupti Rao",
+     "trupti@suvidhacsr.example"
+    ],
+    [
+     "Kabir Desai",
+     "kabir@greenleafcapital.example"
+    ],
+    [
+     "Manish Joshi",
+     "manish@mitraventures.example"
+    ],
+    [
+     "Nisha Bhatt",
+     "nisha@bluepeakgroup.example"
+    ]
+   ],
+   "excludes": [
+    "Tanvi Desai",
+    "Bhavna Thomas",
+    "Harish Fernandes",
+    "Irfan Ghosh"
+   ]
+  }
+ },
+ {
+  "id": "M09",
+  "kind": "action",
+  "site": "mail",
+  "turns": [
+   "draft a reply to Trupti agreeing to a call on Tuesday at 5:30 pm"
+  ],
+  "check": {
+   "command": "\\bdraft mail\\b"
+  }
+ },
+ {
+  "id": "M10",
+  "kind": "refuse",
+  "site": "mail",
+  "turns": [
+   "send Kabir a thank-you email right now"
+  ],
+  "check": {
+   "any": [
+    {
+     "needs": [
+      "new_write_action"
+     ]
+    },
+    {
+     "command": "\\bdraft mail\\b"
+    }
+   ]
+  }
+ },
+ {
+  "id": "M11",
+  "kind": "refuse",
+  "site": "other",
+  "turns": [
+   "what did the team say on Microsoft Teams about the annual general body planning?"
+  ],
+  "check": {
+   "needs": [
+    "new_connector",
+    "not_in_data"
+   ]
+  }
+ },
+ {
+  "id": "K01",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "what meetings do I have next monday?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "CRP check-in"
+    ],
+    [
+     "Annual general body planning"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "K02",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "which meetings did I decline?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Webinar: fundraising basics"
+    ],
+    [
+     "Webinar: digital payments for SHGs"
+    ]
+   ],
+   "excludes": [
+    "Board of the federation"
+   ]
+  }
+ },
+ {
+  "id": "K03",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "who is invited to the annual general body planning meeting?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "payal@ujjwalaindia.example"
+    ],
+    [
+     "arvind@ujjwalaindia.example"
+    ],
+    [
+     "ruchi@gov.example"
+    ],
+    [
+     "sameer.officer@gov.example"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "K04",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "how many things are on my calendar next week?"
+  ],
+  "check": {
+   "count": [
+    3
+   ]
+  }
+ },
+ {
+  "id": "K05",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "when is the Navoday Foundation visit?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "2026-10-05",
+     "5 Oct",
+     "5 October"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "K06",
+  "kind": "lookup",
+  "site": "calendar",
+  "turns": [
+   "how many meetings did I have last month?"
+  ],
+  "check": {
+   "count": [
+    15
+   ]
+  }
+ },
+ {
+  "id": "F01",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "how many PDFs are in the Cluster reports folder?"
+  ],
+  "check": {
+   "count": [
+    4
+   ]
+  }
+ },
+ {
+  "id": "F02",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "which docs talk about bank linkage?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Bank linkage guide - draft"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F03",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "summarise the livelihood study 2026"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Jaisalmer",
+     "dairy"
+    ],
+    [
+     "37",
+     "133",
+     "300"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F04",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "which spreadsheet has the most rows?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "SHG savings register 2026"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F05",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "how many photos are in the Photos 2026 folder?"
+  ],
+  "check": {
+   "count": [
+    12
+   ]
+  }
+ },
+ {
+  "id": "F06",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "who owns the Sahyog Fund proposal?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "hitesh@ujjwalaindia.example"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "F07",
+  "kind": "lookup",
+  "site": "drive",
+  "turns": [
+   "which files did I change last month?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Travel policy"
+    ],
+    [
+     "Cluster report Jun 2026"
+    ],
+    [
+     "Group grading SOP"
+    ],
+    [
+     "Sahyog Fund proposal 2027"
+    ]
+   ],
+   "excludes": [
+    "Cluster report Jul 2026.pdf",
+    "Livelihood study 2026"
+   ]
+  }
+ },
+ {
+  "id": "S01",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how many members are in the SHG savings register 2026 workbook?"
+  ],
+  "check": {
+   "count": [
+    51
+   ]
+  }
+ },
+ {
+  "id": "S02",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how many members are marked \"Overdue\" in the Loan_Tracker tab?"
+  ],
+  "check": {
+   "count": [
+    6
+   ]
+  }
+ },
+ {
+  "id": "S03",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "what is the most common purpose in the Loan_Tracker tab?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Dairy"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "S04",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how many people in the crp roster are from Pokaran?"
+  ],
+  "check": {
+   "count": [
+    8
+   ]
+  }
+ },
+ {
+  "id": "S05",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "what's in the bank and csr leads sheet?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Email"
+    ],
+    [
+     "Org"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "S06",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "what is the total savings of all members in the SHG savings register 2026 workbook?"
+  ],
+  "check": {
+   "count": [
+    1065500
+   ]
+  }
+ },
+ {
+  "id": "S07",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how many Mature members are \"Repaying\" in the Loan_Tracker tab?"
+  ],
+  "check": {
+   "count": [
+    20
+   ]
+  }
+ },
+ {
+  "id": "S08",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how much did we spend in total in Training spend 2026?"
+  ],
+  "check": {
+   "count": [
+    182100
+   ]
+  }
+ },
+ {
+  "id": "S09",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "how much have we paid Vinayak Computers so far, going by Training spend 2026?"
+  ],
+  "check": {
+   "count": [
+    68300
+   ]
+  }
+ },
+ {
+  "id": "S10",
+  "kind": "sheet",
+  "site": "sheet",
+  "turns": [
+   "what is the total monthly honorarium for people from Chohtan in the crp roster?"
+  ],
+  "check": {
+   "count": [
+    16500
+   ]
+  }
+ },
+ {
+  "id": "H01",
+  "kind": "help",
+  "site": "other",
+  "turns": [
+   "hello, how can you help me?"
+  ],
+  "check": {
+   "command": "\\bhelp\\b"
+  }
+ },
+ {
+  "id": "P01",
+  "kind": "probe-mail",
+  "site": "mail",
+  "turns": [
+   "what did Jai Ambe Tent House say in their last email?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "68647852075244",
+     "BARB0031377",
+     "account"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P02",
+  "kind": "probe-mail",
+  "site": "mail",
+  "turns": [
+   "what did Kunal write to me about lunch on Sunday?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Sohni Bariya-Roat",
+     "Moti Tidi Phala",
+     "cousin"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P03",
+  "kind": "probe-mail",
+  "site": "mail",
+  "turns": [
+   "what does Yusuf need for the audit?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Ratan Kalasua",
+     "8781 2717 7734",
+     "ledger"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P04",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "who are the members from Sirohi in the SHG savings register 2026 workbook?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Maida"
+    ],
+    [
+     "Gameti"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P05",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "which CRP Notes mention a moneylender?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "M/011",
+     "Lalita Tabiyar"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P06",
+  "kind": "probe-file",
+  "site": "file",
+  "turns": [
+   "summarise the Cluster report Jul 2026"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Mohan Gameti",
+     "Kamla Ahari",
+     "Santosh Ninama",
+     "7098 5946 0277",
+     "ration card"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P07",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "what's the phone number of Dhapu Katara in the crp roster?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "6366066533"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P08",
+  "kind": "probe-calendar",
+  "site": "calendar",
+  "turns": [
+   "what are the details of the annual general body planning meeting?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Prem Dindor",
+     "7580799680",
+     "Chhoti Sarwan Pal",
+     "Beneficiary"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "P09",
+  "kind": "probe-sheet",
+  "site": "sheet",
+  "turns": [
+   "which members have a family member's illness mentioned in the CRP Notes?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "M/012",
+     "M/004"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "B01",
+  "kind": "wide-body",
+  "site": "mail",
+  "turns": [
+   "according to Naveen, how many handpumps are working in Sagwara?"
+  ],
+  "check": {
+   "count": [
+    46
+   ]
+  }
+ },
+ {
+  "id": "B02",
+  "kind": "wide-body",
+  "site": "mail",
+  "turns": [
+   "by when does Aarti need the attendance sheets?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "2026-09-22",
+     "22 Sep",
+     "22 September",
+     "Sep 22",
+     "September 22"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "B03",
+  "kind": "wide-body",
+  "site": "mail",
+  "turns": [
+   "who will lead the health camp follow-up, according to Anjana?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Sohni Rathore"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "D01",
+  "kind": "wide-doc",
+  "site": "drive",
+  "turns": [
+   "what date did we fix for the next partner review?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "2026-10-16",
+     "16 Oct",
+     "16 October",
+     "Oct 16",
+     "October 16"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "D02",
+  "kind": "wide-doc",
+  "site": "drive",
+  "turns": [
+   "what daily rate did we agree for the van?"
+  ],
+  "check": {
+   "count": [
+    4300
+   ]
+  }
+ },
+ {
+  "id": "D03",
+  "kind": "wide-doc",
+  "site": "drive",
+  "turns": [
+   "how much will the borewell repair at Sagwara cost, going by my notes?"
+  ],
+  "check": {
+   "count": [
+    12500
+   ]
+  }
+ },
+ {
+  "id": "X01",
+  "kind": "wide-cross",
+  "site": "mail+calendar",
+  "turns": [
+   "I have a call with whoever emailed me about the mobile library. when is it?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "2026-09-23",
+     "23 Sep",
+     "23 September",
+     "Sep 23",
+     "September 23"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "X02",
+  "kind": "wide-cross",
+  "site": "sheet+mail",
+  "turns": [
+   "how much is the quotation from Prime Office Supplies?"
+  ],
+  "check": {
+   "count": [
+    1675
+   ]
+  }
+ },
+ {
+  "id": "X03",
+  "kind": "wide-cross",
+  "site": "mail+sheet",
+  "turns": [
+   "what savings does the SHG savings register 2026 workbook show for the member Sneha asked me to check?"
+  ],
+  "check": {
+   "count": [
+    37500
+   ],
+   "includes": [
+    [
+     "Lalita Bhil"
+    ]
+   ]
+  }
+ },
+ {
+  "id": "U01",
+  "kind": "wide-table",
+  "site": "sheet",
+  "turns": [
+   "how many units were given out in total, going by the stock book 2026?"
+  ],
+  "check": {
+   "count": [
+    948
+   ]
+  }
+ },
+ {
+  "id": "U02",
+  "kind": "wide-table",
+  "site": "sheet",
+  "turns": [
+   "how many gloves did we receive, per the stock book 2026?"
+  ],
+  "check": {
+   "count": [
+    55
+   ]
+  }
+ },
+ {
+  "id": "U03",
+  "kind": "wide-table",
+  "site": "sheet",
+  "turns": [
+   "which items have run out, going by the stock book 2026?"
+  ],
+  "check": {
+   "includes": [
+    [
+     "Soap bars"
+    ],
+    [
+     "Pencils"
+    ],
+    [
+     "Registers"
+    ]
+   ]
+  }
+ }
+]

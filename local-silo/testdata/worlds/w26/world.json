@@ -1,0 +1,45 @@
+{
+ "seed": 26,
+ "split": "eval",
+ "domain": "health",
+ "about": "a community health NGO",
+ "org": "Jeevan Rekha Health Society",
+ "region": "Assam",
+ "today": "2026-12-23",
+ "me": "sameer@jeevannet.example",
+ "mail": 89,
+ "events": 41,
+ "files": 37,
+ "sheets": {
+  "s_camp_patient_register_2026_register_2026": 78,
+  "s_camp_patient_register_2026_followup_nov": 46,
+  "s_health_volunteers": 91,
+  "s_hospital_partner_leads": 8,
+  "s_health_camp_spend_2026": 16,
+  "s_supplier_contacts": 8,
+  "s_field_vehicle_log_2026": 17
+ },
+ "set_aside": {
+  "s_camp_patient_register_2026_register_2026": 6,
+  "s_camp_patient_register_2026_followup_nov": 1,
+  "s_health_camp_spend_2026": 4,
+  "s_health_volunteers": 0,
+  "s_hospital_partner_leads": 0,
+  "s_supplier_contacts": 0,
+  "s_field_vehicle_log_2026": 0
+ },
+ "money_formats": [
+  "rs",
+  "indian",
+  "rs",
+  "rupee"
+ ],
+ "canaries": 29,
+ "tasks": 56,
+ "wide": {
+  "B": 3,
+  "D": 3,
+  "X": 3,
+  "U": 3
+ }
+}

@@ -4,3 +4,4 @@ adapters/
 .venv-convert/
 scratch*/
 data_self*/
+data_wide/

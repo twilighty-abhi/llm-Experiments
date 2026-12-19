@@ -2,6 +2,10 @@
 
     .venv/bin/python eval/worlds/make_world.py --seed 2 --out testdata/worlds/w2
     .venv/bin/python eval/worlds/make_world.py --all          # w2, w3 (eval) and train/w4..w20 (training)
+    .venv/bin/python eval/worlds/make_world.py --all-wide     # w25, w26 (eval) and train/w30..w37, with --wide
+
+--wide adds 12 tasks of four kinds the base bank never asks (mail body facts, document text, cross-source, sheets
+with unfamiliar columns); see WIDE.md. Without it the output is unchanged.
 
 A world is the same folder format as testdata/synthetic (meta.json, mail.jsonl, calendar.jsonl, files.jsonl, files/,
 canaries.json, masker_texts.json), for a different organisation: a school network, an SHG federation, a health NGO,
@@ -39,6 +43,8 @@ import vocab as V  # noqa: E402
 
 EVAL_SEEDS = (2, 3)
 TRAIN_SEEDS = tuple(range(4, 21))
+WIDE_EVAL_SEEDS = (25, 26)               # --wide held-out worlds: testdata/worlds/w25, w26
+WIDE_TRAIN_SEEDS = tuple(range(30, 38))  # --wide training worlds: testdata/worlds/train/w30 .. w37
 DOMAIN_ORDER = ['shg', 'health', 'school', 'farm', 'skilling']   # seed 2 -> school, 3 -> farm, 4 -> skilling, ...
 REGION_ORDER = ['odisha', 'karnataka', 'tamilnadu', 'jharkhand', 'rajasthan', 'assam', 'bundelkhand']
 MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']
@@ -105,8 +111,11 @@ def phone(rng):
 
 
 class World:
-    def __init__(self, seed):
+    def __init__(self, seed, wide=False):
         self.seed = seed
+        self.wide = wide
+        # the wide families draw from their own stream, so the base world's draws are the same with or without them
+        self.wrng = random.Random(seed * 104729 + 31) if wide else None
         self.rng = rng = random.Random(seed * 7919 + 17)
         self.dkey = DOMAIN_ORDER[seed % len(DOMAIN_ORDER)]
         self.rkey = REGION_ORDER[(seed * 5 + 1) % len(REGION_ORDER)]
@@ -200,8 +209,12 @@ class World:
         self.build_files()
         self.build_mail()
         self.build_calendar()
+        if self.wide:
+            self.build_wide_data()
         self.finish_mail()
         self.build_tasks()
+        if self.wide:
+            self.build_wide_tasks()
         return self
 
     # ------------------------------------------------------------ sheets
@@ -1018,6 +1031,426 @@ class World:
                   [{'do': 'judge', 'table': self.t_surv, 'question': "Do the notes mention a family member's illness?"}])
         self.judge_words['P09'] = hw
 
+    # ------------------------------------------------------------ wide families (--wide): data
+    # Four families the base bank never asks: a fact said only in a mail BODY (B), a fact inside a document's text
+    # (D), a question that needs two sources (X: mail -> calendar, sheet -> mail, mail -> sheet), and a sheet with
+    # unfamiliar column names, where the columns must be looked at before the query (U). Every draw here is from
+    # self.wrng, never self.rng, so the base world is the same with or without --wide. The records are added before
+    # the base questions are computed, and kept clear of what they ask (no mail last week / yesterday / today, no
+    # event on the planning day, no file changed last month, no sheet bigger than the biggest).
+    def wide_date(self, lo, hi, avoid=()):
+        days = [lo + dt.timedelta(days=i) for i in range((hi - lo).days)]
+        return self.wrng.choice([d for d in days if not any(in_range(d, r) for r in avoid)])
+
+    def wide_mail(self, d, frm, subject, body, direction='in'):
+        m = {'date': stamp(d, self.wrng.randint(8, 19), self.wrng.randint(0, 59)), 'direction': direction,
+             'from_name': frm['name'], 'from_addr': frm['email'], 'to': self.me['email'], 'subject': subject,
+             'body': body, 'labels': 'INBOX', 'unread': False, 'bulk': False, 'calendar_notice': False}
+        self.mails.append(m)
+        return m
+
+    def wide_sender(self, domain=None):
+        """A new person whose first name picks out their mail alone ("what did <first> say ..."): it is in no
+        other sender's name, and no name a base question filters on is in theirs."""
+        taken = [m['from_name'].lower() for m in self.mails]
+        guarded = [self.contact['name'], self.vendor['name'], self.friend['first'], self.finance['first'],
+                   *self.wide_firsts]
+        while True:
+            first = self.first_pool.pop()
+            name = f'{first} {self.wrng.choice(V.MAIL_SURNAMES)}'
+            if not any(first.lower() in x for x in taken) and not any(g.lower() in name.lower() for g in guarded):
+                break
+        self.wide_firsts.append(first)
+        dom = domain or self.wrng.choice(['partners.example', 'fieldnet.example', 'mail.example'])
+        return {'first': first, 'name': name, 'email': f'{first.lower()}@{dom}'}
+
+    def wide_csv(self, folder, name, rows, d):
+        rel = f'files/My Drive/{folder}/{name}.csv'
+        self.texts[rel] = ('csv', rows)
+        self.entries.append({'path': f'My Drive/{folder}', 'name': name, 'kind': 'sheet', 'owner': self.me['email'],
+                             'modified': stamp(d, self.wrng.randint(9, 19), self.wrng.randint(0, 59)),
+                             'size': self.wrng.randint(8000, 40000), 'file': rel})
+        return 's_' + store.slug(name)
+
+    def build_wide_data(self):
+        w, D, R, t, y = self.wrng, self.D, self.R, self.today, self.today.year
+        self.wide_firsts, self.wide_facts, self.wide_sheets = [], {}, []
+        start = t - dt.timedelta(days=60)
+        quiet = [self.lw, self.yd, self.td]
+        nd = date_range(f'next_{self.sw}', t)[0]
+        busy = [(nd, nd + dt.timedelta(days=1)), (self.visit_day, self.visit_day + dt.timedelta(days=1))]
+        file_day = lambda: self.wide_date(t - dt.timedelta(days=120), t + dt.timedelta(days=1), avoid=[self.lm])  # noqa: E731
+        subjects = list(V.WIDE_SUBJECTS)
+        w.shuffle(subjects)
+
+        # B: facts said only in a mail body. Each sender also writes one mail with nothing in it.
+        for kind in w.sample(['amount', 'count', 'venue', 'deadline', 'lead'], 3):
+            p = self.wide_sender()
+            f = {'kind': kind, 'sender': p}
+            if kind == 'amount':
+                f['item'] = w.choice(D['items']).lower()
+                f['value'] = w.randint(21, 180) * 50
+                body = f'Hi, the {f["item"]} finally came to Rs {f["value"]:,} after the discount. I have kept the bill.'
+            elif kind == 'count':
+                f['thing'], f['place'] = w.choice(V.WIDE_THINGS), w.choice(self.villages[6:])
+                f['value'] = w.randint(7, 48)
+                body = (f'We went round {f["place"]} on {w.choice(["Monday", "Tuesday", "Wednesday", "Thursday"])}. '
+                        f'We counted {f["value"]} working {f["thing"]}; the rest need repair.')
+            elif kind == 'venue':
+                f['event'], f['hall'], f['block'] = w.choice(V.WIDE_EVENTS), w.choice(V.WIDE_HALLS), w.choice(self.blocks)
+                body = f'For the {f["event"]} we have booked the {f["hall"]} in {f["block"]}. Lunch will be arranged there.'
+            elif kind == 'deadline':
+                f['doc'] = w.choice(V.WIDE_DOCS_DUE)
+                f['date'] = t + dt.timedelta(days=w.randint(5, 25))
+                body = (f'Please send the {f["doc"]} by {f["date"].day} {MONTHS_LONG[f["date"].month - 1]}; '
+                        'the auditors want it before they come.')
+            else:
+                f['activity'], f['block'] = w.choice(V.WIDE_ACTIVITIES), w.choice(self.blocks)
+                f['person'] = f'{w.choice(R["first"])} {w.choice(R["surnames"])}'
+                body = (f'From next month {f["person"]} will lead the {f["activity"]} in {f["block"]}. '
+                        'I will hand over the lists this week.')
+            assert len(body) <= 150, body   # the whole body fits in one shown cell (160 characters)
+            self.wide_mail(self.wide_date(start, t, avoid=quiet), p, subjects.pop(), body)
+            self.wide_mail(self.wide_date(start, t, avoid=quiet), p, subjects.pop(), w.choice(V.WIDE_DECOY_BODIES))
+            self.wide_facts.setdefault('B', []).append(f)
+
+        # D: facts inside a document's text, in a notes folder; names and the asking words never hold the answer
+        folder = 'Field notes'
+        if folder not in [e['name'] for e in self.entries if e['kind'] == 'folder']:
+            self.entries.append({'path': 'My Drive', 'name': folder, 'kind': 'folder', 'owner': self.me['email'],
+                                 'modified': stamp(t - dt.timedelta(days=200), 12), 'size': 0, 'file': None})
+        for kind in w.sample(['women', 'review', 'rate', 'search'], 3):
+            f = {'kind': kind}
+            if kind == 'women':
+                f['training'], f['block'] = w.choice(V.WIDE_TRAININGS), w.choice(self.blocks)
+                n = w.randint(24, 60)
+                f['value'] = w.randint(8, n - 6)
+                f['doc'] = f'{f["training"]} report - {f["block"]}'
+                text = (f'{f["training"]} held at {f["block"]} over two days. {n} participants attended, '
+                        f'{f["value"]} of them women. Sessions covered record keeping and group roles. The hall was '
+                        'small and the projector failed on day one. Next batch after the harvest.')
+            elif kind == 'review':
+                m = MONTHS[(t.month - 2) % 12]
+                f['doc'] = f'Partner review notes {m}'
+                f['date'] = t + dt.timedelta(days=w.randint(20, 60))
+                text = (f'Review with partners, {m}. Attendance was good and the accounts were shared. '
+                        f'The next review is fixed for {f["date"].day} {MONTHS_LONG[f["date"].month - 1]} '
+                        f'{f["date"].year} at the {w.choice(self.blocks)} office. Each partner brings its stock '
+                        'position and one case story.')
+            elif kind == 'rate':
+                f['vehicle'] = w.choice(V.WIDE_VEHICLES)
+                f['value'] = w.randint(14, 45) * 100
+                f['doc'] = f'Vehicle hire terms {y}'
+                text = (f'Terms agreed for field travel in {y}. Bookings at least two days ahead. The {f["vehicle"]} '
+                        f'hire rate agreed is Rs {f["value"]:,} per day, fuel extra. Driver allowance is paid '
+                        'separately, against the log book.')
+            else:
+                f['thing'], f['place'] = w.choice(V.WIDE_REPAIRS), w.choice(self.villages[6:])
+                f['value'] = w.randint(30, 150) * 100
+                f['doc'] = f'Notes {MONTHS[(t.month - 3) % 12]} {MONTHS[(t.month - 2) % 12]}'
+                text = (f'Misc notes. Spoke to the sarpanch about drinking water. The {f["thing"]} at {f["place"]} '
+                        f'needs {w.randint(3, 12)} more days and about Rs {f["value"]:,}; the contractor wants an '
+                        'advance. Also follow up on the ration card camp.')
+            rel = f'files/My Drive/{folder}/{f["doc"]}.txt'
+            self.texts[rel] = ('txt', text)
+            self.entries.append({'path': f'My Drive/{folder}', 'name': f['doc'], 'kind': 'doc', 'owner': self.me['email'],
+                                 'modified': stamp(file_day(), w.randint(9, 19), w.randint(0, 59)),
+                                 'size': w.randint(8000, 40000), 'file': rel})
+            self.wide_facts.setdefault('D', []).append(f)
+
+        # X1 mail -> calendar: someone writes about a topic; a plainly titled call with them is on the calendar
+        p = self.wide_sender(domain=w.choice(['partners.example', 'csr.example', 'govtech.example']))
+        topic = w.choice(V.WIDE_TOPICS)
+        self.wide_mail(self.wide_date(start, t, avoid=quiet), p, topic[0].upper() + topic[1:],
+                       'Would like to discuss this with you. I have sent a calendar invite.')
+        titles = w.sample(V.WIDE_CALL_TITLES, 2)
+        day = self.wide_date(t + dt.timedelta(days=3), t + dt.timedelta(days=26), avoid=busy)
+        other = self.wide_date(t + dt.timedelta(days=3), t + dt.timedelta(days=26),
+                               avoid=busy + [(day, day + dt.timedelta(days=1))])
+        for d, title, guest in [(day, titles[0], p['email']), (other, titles[1], w.choice(self.staff)['email'])]:
+            s = stamp(d, w.choice([10, 12, 15, 16]), 0)
+            e = (dt.datetime.fromisoformat(s) + dt.timedelta(minutes=30)).isoformat(timespec='minutes')
+            self.events.append({'id': f'e{len(self.events) + 1:04d}', 'start': s, 'end': e, 'all_day': False,
+                                'title': title, 'location': '', 'organizer': self.me['email'],
+                                'my_response': 'accepted', 'description': '',
+                                'guests': [{'email': guest, 'response': 'accepted'}]})
+        self.wide_facts['X1'] = {'sender': p, 'topic': topic, 'date': day, 'title': titles[0]}
+
+        # X2 sheet -> mail: a supplier's contact is only in a contacts sheet; their quote is only in their mail
+        orgs = w.sample(V.WIDE_SUPPLIER_ORGS, w.randint(6, 8))
+        people = []
+        for o in orgs:
+            while True:   # nobody here shares a first name, or carries a name another question filters on
+                first, last = w.choice(R['first']), w.choice(V.MAIL_SURNAMES)
+                if all(first != x[0] for x in people) and not any(
+                        g.lower() in f'{first} {last}'.lower() for g in self.wide_firsts + [self.friend['first'],
+                                                                                         self.finance['first']]):
+                    break
+            people.append((first, last, o, f'{first.lower()}.{last.lower()}@mail.example',
+                           w.choice(self.blocks)))
+        cname = w.choice(['Supplier contacts', 'Vendor contacts', 'Partner directory'])
+        hdr = w.choice([['Contact', 'Organisation', 'Email', 'Town'], ['Name', 'Company', 'E-mail', 'Location']])
+        t_contacts = self.wide_csv('Admin', cname,
+                                   [hdr] + [[f'{a} {b}', o, e, tw] for a, b, o, e, tw in people], file_day())
+        self.wide_sheets.append((t_contacts, len(people)))
+        first, last, org, email, _ = w.choice(people)
+        item, unit = w.choice(V.WIDE_QUOTE_ITEMS)
+        rate = w.randint(12, 240) * 25
+        self.wide_mail(self.wide_date(start, t, avoid=quiet), {'name': f'{first} {last}', 'email': email},
+                       w.choice(['Quotation as discussed', 'Our rates', 'Quote for your order']),
+                       f'Namaste. Our rate for {item} is Rs {rate:,} per {unit}, including delivery. '
+                       'Valid till the end of the month.')
+        self.wide_facts['X2'] = {'table': t_contacts, 'cols': hdr, 'org': org, 'email': email, 'value': rate,
+                                 'item': item, 'sheet': cname}
+
+        # X3 mail -> sheet: a colleague names a register id in a mail; the figure is in the register
+        p = self.wide_sender(domain=self.dom)
+        row = w.choice([r for r in self.reg if r['name'] not in self.canary_heads])
+        self.wide_mail(self.wide_date(start, t, avoid=quiet), p, 'Please check one entry',
+                       f'Can you check the entry for {row["id"]} in the {self.wb_name} workbook? '
+                       'The family says the figure is wrong.')
+        self.wide_facts['X3'] = {'sender': p, 'row': row}
+
+        # U: a sheet whose column names are abbreviations nobody would guess
+        kind = w.choice(['vehicle', 'stock', 'disburse'])
+        self.wide_facts['U'] = self.wide_unfamiliar_sheet(kind, file_day())
+
+    def wide_unfamiliar_sheet(self, kind, mod):
+        w, R, t, y = self.wrng, self.R, self.today, self.today.year
+        pick = lambda opts: {k: w.choice(v) for k, v in opts.items()}  # noqa: E731
+        if kind == 'vehicle':
+            name = w.choice(['Vehicle log', 'Trip register', 'Field vehicle log']) + f' {y}'
+            C = pick({'date': ['Trip Dt', 'Dt.'], 'route': ['Frm-To', 'From/To'], 'veh': ['Veh No', 'Vehicle#'],
+                      'km': ['Km Run', 'KMs'], 'fuel': ['Fuel (L)', 'Dsl Ltr'], 'claim': ['Claimed (Rs)', 'Amt Clmd']})
+            sc = V.STATE_CODES[self.rkey]
+            vehs = [f'{sc} {w.randint(1, 35):02d} {w.choice("ABCDEFGHKMNPRT")}{w.choice("ABCDEFGHKMNPRT")} '
+                    f'{w.randint(1000, 9999)}' for _ in range(3)]
+            places = self.blocks + self.villages[:4]
+            rows = []
+            for i in range(w.randint(14, 18)):   # > 12 rows: look lists examples, not every value
+                a, b = w.sample(places, 2)
+                km = w.randint(18, 160)
+                rows.append({'date': (t - dt.timedelta(days=w.randint(5, 80))).isoformat(), 'route': f'{a}-{b}',
+                             'veh': w.choice(vehs), 'km': km, 'fuel': max(2, round(km / w.randint(9, 14))),
+                             'claim': km * w.choice([9, 10, 12])})
+            if not any(r['km'] > 100 for r in rows):
+                rows[0]['km'] = 120
+            top = max(r['fuel'] for r in rows)
+            while sum(r['fuel'] == top for r in rows) > 1:   # one trip used the most fuel
+                [r for r in rows if r['fuel'] == top][0]['fuel'] += 1
+                top = max(r['fuel'] for r in rows)
+            rows.sort(key=lambda r: r['date'])
+            cells = [[r['date'], r['route'], r['veh'], r['km'], r['fuel'], f'Rs {r["claim"]:,}'] for r in rows]
+            order = ['date', 'route', 'veh', 'km', 'fuel', 'claim']
+            num = {'km': C['km'], 'fuel': C['fuel'], 'claim': C['claim'] + '_num'}
+        elif kind == 'stock':
+            name = w.choice(['Stock book', 'Store register', 'Stock ledger']) + f' {y}'
+            C = pick({'item': ['Itm', 'Item Desc.'], 'unit': ['UoM', 'Unit'], 'open': ['Op Bal', 'O/B'],
+                      'recd': ['Recd', 'Rcvd'], 'issd': ['Issd', 'Iss.'], 'close': ['Cl Bal', 'C/B'],
+                      'sup': ['Supplier', 'Supp.']})
+            sups = w.sample(V.WIDE_SUPPLIER_ORGS, 3)
+            rows = []
+            for it in w.sample(V.WIDE_STOCK_ITEMS, w.randint(13, 14)):
+                op, rc = w.randint(0, 80), w.randint(5, 120)
+                iss = w.randint(0, op + rc - 1)
+                rows.append({'item': it, 'unit': w.choice(['pcs', 'nos', 'pkt', 'box']), 'open': op, 'recd': rc,
+                             'issd': iss, 'close': op + rc - iss, 'sup': w.choice(sups)})
+            for r in w.sample(rows, w.randint(2, 3)):   # some have run out
+                r['issd'] = r['open'] + r['recd']
+                r['close'] = 0
+            cells = [[r[k] for k in ('item', 'unit', 'open', 'recd', 'issd', 'close', 'sup')] for r in rows]
+            order = ['item', 'unit', 'open', 'recd', 'issd', 'close', 'sup']
+            num = {k: C[k] for k in ('open', 'recd', 'issd', 'close')}
+        else:
+            name = w.choice(['Disbursement tracker', 'Payments released', 'Grant disbursal sheet']) + f' {y}'
+            C = pick({'ref': ['Ref#', 'Ref No.'], 'name': ['Benef. Nm', 'Payee'], 'inst': ['Instl', 'Inst. No'],
+                      'amt': ['Amt Rel', 'Amt Released'], 'date': ['Rel Dt', 'Dt of Rel'], 'mode': ['UTR/Chq', 'Pmt Ref']})
+            rows, names = [], set()
+            for i in range(w.randint(14, 18)):
+                while True:
+                    nm = f'{w.choice(R["first"])} {w.choice(R["surnames"])}'
+                    if nm not in names:
+                        names.add(nm)
+                        break
+                rows.append({'ref': f'DB/{i + 1:03d}', 'name': nm, 'inst': w.choice([1, 1, 2, 2, 3]),
+                             'amt': w.randint(10, 60) * 500,
+                             'date': (t - dt.timedelta(days=w.randint(5, 90))).isoformat(),
+                             'mode': w.choice([f'NEFT-{w.randint(1000, 9999)}', f'Chq {w.randint(100000, 999999)}'])})
+            if not any(r['mode'].startswith('Chq') for r in rows):
+                rows[0]['mode'] = f'Chq {w.randint(100000, 999999)}'
+            if not any(r['inst'] == 2 for r in rows):
+                rows[0]['inst'] = 2
+            top = max(r['amt'] for r in rows)
+            while sum(r['amt'] == top for r in rows) > 1:
+                [r for r in rows if r['amt'] == top][0]['amt'] += 500
+                top = max(r['amt'] for r in rows)
+            cells = [[r['ref'], r['name'], r['inst'], f'Rs {r["amt"]:,}', r['date'], r['mode']] for r in rows]
+            order = ['ref', 'name', 'inst', 'amt', 'date', 'mode']
+            num = {'inst': C['inst'], 'amt': C['amt'] + '_num'}
+        title = [[f'{name} - {self.org}']] if w.random() < 0.5 else []
+        tbl = self.wide_csv(self.D['folders'][0], name, title + [[C[k] for k in order]] + cells, mod)
+        self.wide_sheets.append((tbl, len(rows)))
+        return {'kind': kind, 'name': name, 'table': tbl, 'C': C, 'num': num, 'rows': rows}
+
+    # ------------------------------------------------------------ wide families (--wide): questions
+    def build_wide_tasks(self):
+        w, D, t = self.wrng, self.D, self.today
+        ent, ents = D['entity']
+        n0 = len(self.tasks)
+        F = self.wide_facts
+
+        def dates(d):
+            return list(dict.fromkeys([d.isoformat(), f'{d.day} {MONTHS[d.month - 1]}', f'{d.day} {MONTHS_LONG[d.month - 1]}',
+                                       f'{MONTHS[d.month - 1]} {d.day}', f'{MONTHS_LONG[d.month - 1]} {d.day}']))
+
+        def mail_of(first):
+            return [{'do': 'find', 'table': 'mail', 'where': [W('from_name', 'contains', first)],
+                     'columns': ['date', 'subject', 'body']}]
+
+        # B: body facts
+        for i, f in enumerate(F['B']):
+            fn = f['sender']['first']
+            k = f['kind']
+            if k == 'amount':
+                qs = [f'how much did {fn} say the {f["item"]} cost?', f'what was the final amount for the {f["item"]}, '
+                      f'according to {fn}?', f'{fn} wrote to me about the {f["item"]}. what did it come to?']
+                chk = {'count': [f['value']]}
+            elif k == 'count':
+                qs = [f'how many working {f["thing"]} did {fn} count in {f["place"]}?',
+                      f'according to {fn}, how many {f["thing"]} are working in {f["place"]}?']
+                chk = {'count': [f['value']]}
+            elif k == 'venue':
+                qs = [f'where is the {f["event"]} going to be held, according to {fn}?',
+                      f'what venue did {fn} book for the {f["event"]}?', f'{fn} mailed me about the {f["event"]}. where is it?']
+                chk = {'includes': [[f['hall']]]}
+            elif k == 'deadline':
+                qs = [f'by when does {fn} need the {f["doc"]}?', f'what deadline did {fn} give me for the {f["doc"]}?']
+                chk = {'includes': [dates(f['date'])]}
+            else:
+                qs = [f'who will lead the {f["activity"]}, according to {fn}?',
+                      f'{fn} told me who is taking over the {f["activity"]}. who is it?']
+                chk = {'includes': [[f['person']]]}
+            self.task(f'B{i + 1:02d}', 'wide-body', 'mail', w.choice(qs), chk, mail_of(fn))
+
+        # D: document text
+        for i, f in enumerate(F['D']):
+            k, doc = f['kind'], f['doc']
+            plan = [{'do': 'read', 'file': doc}]
+            if k == 'women':
+                qs = [f'how many women attended the {f["training"].lower()} in {f["block"]}?',
+                      f'according to the {doc.lower()}, how many of the participants were women?']
+                chk = {'count': [f['value']]}
+            elif k == 'review':
+                qs = [f'when is the next review, according to the {doc.lower()}?',
+                      'what date did we fix for the next partner review?']
+                chk = {'includes': [dates(f['date'])]}
+            elif k == 'rate':
+                qs = [f'what daily rate did we agree for the {f["vehicle"]}?',
+                      f'per the {doc.lower()}, how much does the {f["vehicle"]} cost per day?']
+                chk = {'count': [f['value']]}
+            else:
+                qs = [f'what did I note about the {f["thing"]} at {f["place"]}? I forget which file it was in.',
+                      f'how much will the {f["thing"]} at {f["place"]} cost, going by my notes?']
+                chk = {'count': [f['value']]}
+                plan = [{'do': 'search', 'words': f'{f["thing"]} {f["place"]}', 'in': 'files'}]
+            self.task(f'D{i + 1:02d}', 'wide-doc', 'drive', w.choice(qs), chk, plan)
+
+        # X: two sources, two rounds (the second uses what the first found)
+        x = F['X1']
+        self.task('X01', 'wide-cross', 'mail+calendar', w.choice([
+            f'when am I meeting the person who wrote to me about the {x["topic"]}?',
+            f'I have a call with whoever emailed me about the {x["topic"]}. when is it?',
+            f'the person who mailed me about the {x["topic"]}: when is my meeting with them?']),
+            {'includes': [dates(x['date'])]},
+            {'rounds': [[{'do': 'find', 'table': 'mail', 'where': [W('subject', 'contains', x['topic'])],
+                          'columns': ['date', 'from_name', 'from_addr', 'subject']}],
+                        [{'do': 'sql', 'sql': 'SELECT e.start, e.title FROM events e JOIN event_guests g ON g.event_id = '
+                                              f"e.id WHERE g.email = {sqlstr(x['sender']['email'])}"}]]})
+        x = F['X2']
+        hc = x['cols']
+        self.task('X02', 'wide-cross', 'sheet+mail', w.choice([
+            f'what rate did {x["org"]} quote me?', f'how much is the quotation from {x["org"]}?',
+            f'{x["org"]} sent me their rates by email. what was the price?']),
+            {'count': [x['value']]},
+            {'rounds': [[{'do': 'find', 'table': x['table'], 'where': [W(hc[1], '=', x['org'])],
+                          'columns': [hc[0], hc[1], hc[2]]}],
+                        [{'do': 'find', 'table': 'mail', 'where': [W('from_addr', '=', x['email'])],
+                          'columns': ['date', 'subject', 'body']}]]})
+        x = F['X3']
+        r, fn = x['row'], x['sender']['first']
+        self.task('X03', 'wide-cross', 'mail+sheet', w.choice([
+            f'what {D["money_sense"]} does the {self.wb_name} workbook show for the {ent} {fn} asked me to check?',
+            f"{fn} asked me to check one {ent}'s entry. what is their {D['money_sense']} in the register?"]),
+            {'count': [r['money']], 'includes': [[r['name']]]},
+            {'rounds': [mail_of(fn),
+                        [{'do': 'find', 'table': self.t_reg, 'where': [W(self.C['id'], '=', r['id'])],
+                          'columns': [self.C['id'], self.C['name'], self.C['money'], self.reg_money_num]}]]})
+
+        # U: unfamiliar columns: look first, then query
+        u = F['U']
+        C, N, rows, tb, nm = u['C'], u['num'], u['rows'], u['table'], u['name'].lower()
+        look = [{'do': 'look', 'table': tb}]
+        if u['kind'] == 'vehicle':
+            veh = Counter(r['veh'] for r in rows).most_common(1)[0][0]
+            top = max(rows, key=lambda r: r['fuel'])
+            opts = [
+                ([f'how many kilometres did we drive in all, going by the {nm}?',
+                  f'what is the total distance travelled in the {nm}?'],
+                 {'count': [sum(r['km'] for r in rows)]},
+                 [{'do': 'sql', 'sql': f'SELECT sum({q(N["km"])}) AS total FROM {tb}'}]),
+                ([f'which trip in the {nm} used the most fuel?', f'in the {nm}, which journey burnt the most diesel?'],
+                 {'includes': [[top['route']]]},
+                 [{'do': 'find', 'table': tb, 'order_by': N['fuel'], 'descending': True, 'limit': 1,
+                   'columns': [C['date'], C['route'], C['fuel']]}]),
+                ([f'how much was claimed for vehicle {veh} in the {nm}?', f'what is the total claim for {veh}?'],
+                 {'count': [sum(r['claim'] for r in rows if r['veh'] == veh)]},
+                 [{'do': 'sql', 'sql': f'SELECT sum({q(N["claim"])}) AS total FROM {tb} WHERE {q(C["veh"])} = {sqlstr(veh)}'}]),
+                ([f'how many trips in the {nm} were longer than 100 km?', f'how many journeys went over 100 km?'],
+                 {'count': [sum(r['km'] > 100 for r in rows)]},
+                 [{'do': 'sql', 'sql': f'SELECT count(*) AS n FROM {tb} WHERE {q(N["km"])} > 100'}])]
+        elif u['kind'] == 'stock':
+            it = w.choice(rows)
+            out = [r['item'] for r in rows if r['close'] == 0]
+            opts = [
+                ([f'which items have run out, going by the {nm}?', f'what is out of stock in the {nm}?'],
+                 {'includes': [[x] for x in out]},
+                 [{'do': 'sql', 'sql': f'SELECT {q(C["item"])} FROM {tb} WHERE {q(N["close"])} = 0'}]),
+                ([f'how many {it["item"].lower()} did we receive, per the {nm}?',
+                  f'how many {it["item"].lower()} came in according to the {nm}?'],
+                 {'count': [it['recd']]},
+                 [{'do': 'find', 'table': tb, 'where': [W(C['item'], '=', it['item'])],
+                   'columns': [C['item'], C['recd']]}]),
+                ([f'how many units were given out in total, going by the {nm}?',
+                  f'what is the total quantity issued in the {nm}?'],
+                 {'count': [sum(r['issd'] for r in rows)]},
+                 [{'do': 'sql', 'sql': f'SELECT sum({q(N["issd"])}) AS total FROM {tb}'}])]
+        else:
+            top = max(rows, key=lambda r: r['amt'])
+            opts = [
+                ([f'how much money has been released in total, going by the {nm}?',
+                  f'what is the total amount paid out in the {nm}?'],
+                 {'count': [sum(r['amt'] for r in rows)]},
+                 [{'do': 'sql', 'sql': f'SELECT sum({q(N["amt"])}) AS total FROM {tb}'}]),
+                ([f'how many second instalments were paid, per the {nm}?',
+                  f'in the {nm}, how many payments were the second instalment?'],
+                 {'count': [sum(r['inst'] == 2 for r in rows)]},
+                 [{'do': 'sql', 'sql': f'SELECT count(*) AS n FROM {tb} WHERE {q(N["inst"])} = 2'}]),
+                ([f'who got the biggest single payment in the {nm}?', f'in the {nm}, which payee received the largest amount?'],
+                 {'includes': [[top['name']]]},
+                 [{'do': 'find', 'table': tb, 'order_by': N['amt'], 'descending': True, 'limit': 1,
+                   'columns': [C['name'], C['amt']]}]),
+                ([f'how many payments in the {nm} were made by cheque?', 'how many of the disbursements went by cheque?'],
+                 {'count': [sum(r['mode'].startswith('Chq') for r in rows)]},
+                 [{'do': 'find', 'table': tb, 'count': True, 'where': [W(C['mode'], 'starts_with', 'Chq')]}])]
+        for i, (qs, chk, second) in enumerate(w.sample(opts, 3)):
+            self.task(f'U{i + 1:02d}', 'wide-table', 'sheet', w.choice(qs), chk, {'rounds': [look, second]})
+        self.wide_tasks = self.tasks[n0:]
+        biggest = max(len(self.roster), len(self.reg), len(self.surv))
+        assert all(n < biggest for _, n in self.wide_sheets), 'a wide sheet must not change "biggest spreadsheet"'
+        for first in self.wide_firsts:   # "what did <first> say": their first name picks out their mail alone
+            frm = {m['from_addr'] for m in self.mails if first.lower() in m['from_name'].lower()}
+            assert len(frm) == 1, (first, frm)
+
     def placed_value(self, where, rid, k):
         vals = [p['value'] for p in self.placed if p['where'].startswith(where) and p['where'].endswith(rid)]
         return vals[k]
@@ -1027,7 +1460,7 @@ class World:
 
     # ------------------------------------------------------------ write
     def summary(self):
-        return {'seed': self.seed, 'split': 'eval' if self.seed in EVAL_SEEDS else 'train', 'domain': self.dkey,
+        sm = {'seed': self.seed, 'split': 'eval' if self.seed in EVAL_SEEDS + WIDE_EVAL_SEEDS else 'train', 'domain': self.dkey,
                 'about': self.D['label'], 'org': self.org, 'region': self.R['state'], 'today': self.today.isoformat(),
                 'me': self.me['email'], 'mail': len(self.mails), 'events': len(self.events),
                 'files': len(self.entries), 'sheets': {self.t_reg: len(self.reg), self.t_surv: len(self.surv),
@@ -1036,6 +1469,11 @@ class World:
                 'set_aside': {self.t_reg: self.reg_aside, self.t_surv: self.surv_aside, self.t_exp: self.exp_aside,
                               self.t_roster: 0, self.t_leads: 0},
                 'money_formats': self.fmts, 'canaries': len(self.canaries), 'tasks': len(self.tasks)}
+        if self.wide:
+            sm['sheets'].update({t: n for t, n in self.wide_sheets})
+            sm['set_aside'].update({t: 0 for t, _ in self.wide_sheets})
+            sm['wide'] = dict(Counter(re.match(r'[A-Z]+', x['id']).group() for x in self.wide_tasks))
+        return sm
 
     def write(self, out):
         out = Path(out)
@@ -1066,7 +1504,7 @@ class World:
         (out / 'masker_texts.json').write_text(js(self.masker))
         (out / 'tasks.json').write_text(js(self.tasks))
         (out / 'world.json').write_text(js(self.summary()))
-        (out / 'oracle_plans.py').write_text(ORACLE_TEMPLATE.format(
+        (out / 'oracle_plans.py').write_text((ORACLE_TEMPLATE_WIDE if self.wide else ORACLE_TEMPLATE).format(
             name=out.name, seed=self.seed, turns=pprint.pformat(self.plans, width=118, sort_dicts=False),
             judge=pprint.pformat(self.judge_words, width=118, sort_dicts=False)))
         return out
@@ -1130,14 +1568,25 @@ def models(task_id, question):
     return llm.Scripted([{{'actions': plan}}, _answer]), llm.Scripted([judge] * 200)
 '''
 
+# --wide worlds: a plan may be {'rounds': [actions, actions, ...]}, each round run after the results of the one before
+# (find the sender, then their meeting; look at the columns, then query). Base worlds keep ORACLE_TEMPLATE as it is.
+ORACLE_TEMPLATE_WIDE = ORACLE_TEMPLATE.replace(
+    "# task id -> {{question turn: plan}}; a plan is a list of actions, or 'cannot:<needs>'",
+    "# task id -> {{question turn: plan}}; a plan is a list of actions, {{'rounds': [actions, ...]}} (one list per\n"
+    "# round, each after the results of the one before), or 'cannot:<needs>'").replace(
+    "    return llm.Scripted([{{'actions': plan}}, _answer]), llm.Scripted([judge] * 200)",
+    "    steps = [{{'actions': p}} for p in plan['rounds']] if isinstance(plan, dict) else [{{'actions': plan}}]\n"
+    "    return llm.Scripted(steps + [_answer]), llm.Scripted([judge] * 200)")
+assert ORACLE_TEMPLATE_WIDE.count("plan['rounds']") == 1
 
-def make(seed, out):
-    return World(seed).build().write(out)
+
+def make(seed, out, wide=False):
+    return World(seed, wide=wide).build().write(out)
 
 
 def default_out(seed):
     base = ROOT / 'testdata' / 'worlds'
-    return base / f'w{seed}' if seed in EVAL_SEEDS else base / 'train' / f'w{seed}'
+    return base / f'w{seed}' if seed in EVAL_SEEDS + WIDE_EVAL_SEEDS else base / 'train' / f'w{seed}'
 
 
 def main():
@@ -1145,17 +1594,25 @@ def main():
     ap.add_argument('--seed', type=int)
     ap.add_argument('--out')
     ap.add_argument('--all', action='store_true', help='w2, w3 (eval) and train/w4..w20')
+    ap.add_argument('--wide', action='store_true', help='also plant the wide task families (body facts, document '
+                    'text, cross-source, unfamiliar sheets: B/D/X/U tasks); off by default, and off the output is '
+                    'unchanged. See eval/worlds/WIDE.md')
+    ap.add_argument('--all-wide', action='store_true', help='w25, w26 (eval) and train/w30..w37, all with --wide')
     a = ap.parse_args()
-    seeds = list(EVAL_SEEDS + TRAIN_SEEDS) if a.all else [a.seed]
+    if a.all_wide:
+        a.wide = True
+    seeds = (list(EVAL_SEEDS + TRAIN_SEEDS) if a.all else list(WIDE_EVAL_SEEDS + WIDE_TRAIN_SEEDS) if a.all_wide
+             else [a.seed])
     if seeds == [None]:
-        ap.error('give --seed N (and --out DIR) or --all')
+        ap.error('give --seed N (and --out DIR), --all or --all-wide')
     for s in seeds:
-        out = Path(a.out) if a.out and not a.all else default_out(s)
-        w = World(s).build()
+        out = Path(a.out) if a.out and not (a.all or a.all_wide) else default_out(s)
+        w = World(s, wide=a.wide).build()
         w.write(out)
         sm = w.summary()
         print(f"w{s}: {sm['domain']:8s} {sm['region']:14s} today {sm['today']}  mail {sm['mail']}  events "
-              f"{sm['events']}  files {sm['files']}  canaries {sm['canaries']}  tasks {sm['tasks']}  -> {out}")
+              f"{sm['events']}  files {sm['files']}  canaries {sm['canaries']}  tasks {sm['tasks']}"
+              + (f"  wide {sm['wide']}" if a.wide else '') + f"  -> {out}")
 
 
 if __name__ == '__main__':

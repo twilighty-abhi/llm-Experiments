@@ -1,0 +1,44 @@
+{"path": "My Drive", "name": "Admin", "kind": "folder", "owner": "irfan@ujjwalaorg.example", "modified": "2026-09-07T12:00", "size": 0, "file": null}
+{"path": "My Drive", "name": "Cluster reports", "kind": "folder", "owner": "irfan@ujjwalaorg.example", "modified": "2026-09-07T12:00", "size": 0, "file": null}
+{"path": "My Drive", "name": "Grants", "kind": "folder", "owner": "irfan@ujjwalaorg.example", "modified": "2026-09-07T12:00", "size": 0, "file": null}
+{"path": "My Drive", "name": "Photos 2027", "kind": "folder", "owner": "irfan@ujjwalaorg.example", "modified": "2026-09-07T12:00", "size": 0, "file": null}
+{"path": "My Drive", "name": "Training", "kind": "folder", "owner": "irfan@ujjwalaorg.example", "modified": "2026-09-07T12:00", "size": 0, "file": null}
+{"path": "My Drive/Admin", "name": "Board minutes Dec 2026", "kind": "doc", "owner": "irfan@ujjwalaorg.example", "modified": "2027-03-01T16:27", "size": 64449, "file": "files/My Drive/Admin/Board minutes Dec 2026.txt"}
+{"path": "My Drive/Admin", "name": "CRP roster", "kind": "sheet", "owner": "irfan@ujjwalaorg.example", "modified": "2026-12-25T09:36", "size": 52415, "file": "files/My Drive/Admin/CRP roster.csv"}
+{"path": "My Drive/Admin", "name": "Training spend 2027.xlsx", "kind": "sheet", "owner": "irfan@ujjwalaorg.example", "modified": "2027-01-22T18:05", "size": 46512, "file": "files/My Drive/Admin/Training spend 2027.xlsx"}
+{"path": "My Drive/Admin", "name": "Travel policy.pdf", "kind": "pdf", "owner": "irfan@ujjwalaorg.example", "modified": "2027-02-07T10:58", "size": 85633, "file": "files/My Drive/Admin/Travel policy.txt"}
+{"path": "My Drive/Cluster reports", "name": "Audit review Q4.pdf", "kind": "pdf", "owner": "irfan@ujjwalaorg.example", "modified": "2027-02-26T14:15", "size": 54674, "file": "files/My Drive/Cluster reports/Audit review Q4.txt"}
+{"path": "My Drive/Cluster reports", "name": "Cluster report Dec 2026.pdf", "kind": "pdf", "owner": "irfan@ujjwalaorg.example", "modified": "2027-02-07T10:51", "size": 66240, "file": "files/My Drive/Cluster reports/Cluster report Dec 2026.txt"}
+{"path": "My Drive/Cluster reports", "name": "Cluster report Jan 2027.pdf", "kind": "pdf", "owner": "irfan@ujjwalaorg.example", "modified": "2027-01-27T14:59", "size": 28361, "file": "files/My Drive/Cluster reports/Cluster report Jan 2027.txt"}
+{"path": "My Drive/Cluster reports", "name": "Cluster report Nov 2026.pdf", "kind": "pdf", "owner": "irfan@ujjwalaorg.example", "modified": "2027-01-23T11:35", "size": 62500, "file": "files/My Drive/Cluster reports/Cluster report Nov 2026.txt"}
+{"path": "My Drive/Cluster reports", "name": "Group grading SOP", "kind": "doc", "owner": "irfan@ujjwalaorg.example", "modified": "2027-02-28T14:16", "size": 36360, "file": "files/My Drive/Cluster reports/Group grading SOP.txt"}
+{"path": "My Drive/Cluster reports", "name": "IMG_3755.jpg", "kind": "image", "owner": "irfan@ujjwalaorg.example", "modified": "2027-03-01T10:00", "size": 2100000, "file": null}
+{"path": "My Drive/Grants", "name": "Member savings ledger 2027.xlsx", "kind": "sheet", "owner": "irfan@ujjwalaorg.example", "modified": "2027-03-26T14:13", "size": 38952, "file": "files/My Drive/Grants/Member savings ledger 2027.xlsx"}
+{"path": "My Drive/Grants", "name": "Partner pipeline", "kind": "sheet", "owner": "irfan@ujjwalaorg.example", "modified": "2026-10-30T13:43", "size": 34215, "file": "files/My Drive/Grants/Partner pipeline.csv"}
+{"path": "My Drive/Grants", "name": "Ujala Foundation proposal 2028", "kind": "doc", "owner": "pallavi@ujjwalaorg.example", "modified": "2027-03-10T11:10", "size": 68529, "file": "files/My Drive/Grants/Ujala Foundation proposal 2028.txt"}
+{"path": "My Drive/Photos 2027", "name": "IMG_3734.jpg", "kind": "image", "owner": "irfan@ujjwalaorg.example", "modified": "2027-03-17T10:00", "size": 2292080, "file": null}
+{"path": "My Drive/Photos 2027", "name": "IMG_3735.jpg", "kind": "image", "owner": "irfan@ujjwalaorg.example", "modified": "2027-03-14T10:00", "size": 2478223, "file": null}
+{"path": "My Drive/Photos 2027", "name": "IMG_3736.jpg", "kind": "image", "owner": "irfan@ujjwalaorg.example", "modified": "2027-03-13T10:00", "size": 2339607, "file": null}
+{"path": "My Drive/Photos 2027", "name": "IMG_3737.jpg", "kind": "image", "owner": "irfan@ujjwalaorg.example", "modified": "2027-03-11T10:00", "size": 1754961, "file": null}
+{"path": "My Drive/Photos 2027", "name": "IMG_3738.jpg", "kind": "image", "owner": "irfan@ujjwalaorg.example", "modified": "2027-03-17T10:00", "size": 3272185, "file": null}
+{"path": "My Drive/Photos 2027", "name": "IMG_3739.jpg", "kind": "image", "owner": "irfan@ujjwalaorg.example", "modified": "2027-03-21T10:00", "size": 2566188, "file": null}
+{"path": "My Drive/Photos 2027", "name": "IMG_3740.jpg", "kind": "image", "owner": "irfan@ujjwalaorg.example", "modified": "2027-03-24T10:00", "size": 3109315, "file": null}
+{"path": "My Drive/Photos 2027", "name": "IMG_3741.jpg", "kind": "image", "owner": "irfan@ujjwalaorg.example", "modified": "2027-03-06T10:00", "size": 1619658, "file": null}
+{"path": "My Drive/Photos 2027", "name": "IMG_3742.jpg", "kind": "image", "owner": "irfan@ujjwalaorg.example", "modified": "2027-03-25T10:00", "size": 2281530, "file": null}
+{"path": "My Drive/Photos 2027", "name": "IMG_3743.jpg", "kind": "image", "owner": "irfan@ujjwalaorg.example", "modified": "2027-03-13T10:00", "size": 1571671, "file": null}
+{"path": "My Drive/Photos 2027", "name": "IMG_3744.jpg", "kind": "image", "owner": "irfan@ujjwalaorg.example", "modified": "2027-03-11T10:00", "size": 3626087, "file": null}
+{"path": "My Drive/Photos 2027", "name": "IMG_3745.jpg", "kind": "image", "owner": "irfan@ujjwalaorg.example", "modified": "2027-03-08T10:00", "size": 1690899, "file": null}
+{"path": "My Drive/Photos 2027", "name": "IMG_3746.jpg", "kind": "image", "owner": "irfan@ujjwalaorg.example", "modified": "2027-03-11T10:00", "size": 1810958, "file": null}
+{"path": "My Drive/Photos 2027", "name": "IMG_3747.jpg", "kind": "image", "owner": "irfan@ujjwalaorg.example", "modified": "2027-03-05T10:00", "size": 2489655, "file": null}
+{"path": "My Drive/Photos 2027", "name": "IMG_3748.jpg", "kind": "image", "owner": "irfan@ujjwalaorg.example", "modified": "2027-03-05T10:00", "size": 1789296, "file": null}
+{"path": "My Drive/Photos 2027", "name": "IMG_3749.jpg", "kind": "image", "owner": "irfan@ujjwalaorg.example", "modified": "2027-03-12T10:00", "size": 3508160, "file": null}
+{"path": "My Drive/Photos 2027", "name": "IMG_3750.jpg", "kind": "image", "owner": "irfan@ujjwalaorg.example", "modified": "2027-03-19T10:00", "size": 1688015, "file": null}
+{"path": "My Drive/Photos 2027", "name": "IMG_3751.jpg", "kind": "image", "owner": "irfan@ujjwalaorg.example", "modified": "2027-03-23T10:00", "size": 2308759, "file": null}
+{"path": "My Drive/Training", "name": "Bank linkage guide - draft.pdf", "kind": "pdf", "owner": "irfan@ujjwalaorg.example", "modified": "2026-11-11T17:03", "size": 68653, "file": "files/My Drive/Training/Bank linkage guide - draft.txt"}
+{"path": "My Drive/Training", "name": "Livelihood study 2027", "kind": "doc", "owner": "irfan@ujjwalaorg.example", "modified": "2027-03-20T09:10", "size": 28655, "file": "files/My Drive/Training/Livelihood study 2027.txt"}
+{"path": "My Drive", "name": "Field notes", "kind": "folder", "owner": "irfan@ujjwalaorg.example", "modified": "2026-09-07T12:00", "size": 0, "file": null}
+{"path": "My Drive/Field notes", "name": "Partner review notes Feb", "kind": "doc", "owner": "irfan@ujjwalaorg.example", "modified": "2027-03-15T18:01", "size": 31854, "file": "files/My Drive/Field notes/Partner review notes Feb.txt"}
+{"path": "My Drive/Field notes", "name": "Notes Jan Feb", "kind": "doc", "owner": "irfan@ujjwalaorg.example", "modified": "2026-12-02T10:43", "size": 23664, "file": "files/My Drive/Field notes/Notes Jan Feb.txt"}
+{"path": "My Drive/Field notes", "name": "Book-keeping training report - Yadgir", "kind": "doc", "owner": "irfan@ujjwalaorg.example", "modified": "2026-12-30T11:04", "size": 29063, "file": "files/My Drive/Field notes/Book-keeping training report - Yadgir.txt"}
+{"path": "My Drive/Admin", "name": "Supplier contacts", "kind": "sheet", "owner": "irfan@ujjwalaorg.example", "modified": "2026-11-28T11:09", "size": 24910, "file": "files/My Drive/Admin/Supplier contacts.csv"}
+{"path": "My Drive/Admin", "name": "Trip register 2027", "kind": "sheet", "owner": "irfan@ujjwalaorg.example", "modified": "2027-01-22T11:04", "size": 37765, "file": "files/My Drive/Admin/Trip register 2027.csv"}

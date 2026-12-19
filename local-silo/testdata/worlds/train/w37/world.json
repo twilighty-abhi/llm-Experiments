@@ -1,0 +1,45 @@
+{
+ "seed": 37,
+ "split": "train",
+ "domain": "school",
+ "about": "a network of after-school learning centres",
+ "org": "Akshara Learning Network",
+ "region": "Rajasthan",
+ "today": "2026-09-24",
+ "me": "trupti@aksharaorg.example",
+ "mail": 95,
+ "events": 38,
+ "files": 39,
+ "sheets": {
+  "s_learning_centres_enrolment_2026_register_2026": 75,
+  "s_learning_centres_enrolment_2026_assessment_aug": 43,
+  "s_tutor_roster": 90,
+  "s_leads_csr": 8,
+  "s_centre_expenses_fy26_27": 14,
+  "s_partner_directory": 8,
+  "s_disbursement_tracker_2026": 18
+ },
+ "set_aside": {
+  "s_learning_centres_enrolment_2026_register_2026": 6,
+  "s_learning_centres_enrolment_2026_assessment_aug": 0,
+  "s_centre_expenses_fy26_27": 4,
+  "s_tutor_roster": 0,
+  "s_leads_csr": 0,
+  "s_partner_directory": 0,
+  "s_disbursement_tracker_2026": 0
+ },
+ "money_formats": [
+  "dash",
+  "rs_indian",
+  "comma",
+  "rupee"
+ ],
+ "canaries": 29,
+ "tasks": 56,
+ "wide": {
+  "B": 3,
+  "D": 3,
+  "X": 3,
+  "U": 3
+ }
+}

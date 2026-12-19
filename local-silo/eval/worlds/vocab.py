@@ -360,3 +360,35 @@ DOMAINS = {
                      'Trainer workshop', 'Budget review', 'Centre visit: {v}'],
     },
 }
+
+# ---------------------------------------------------------------- wide task families (make_world.py --wide)
+WIDE_SUBJECTS = ['Quick update', 'Following up', 'Notes from today', 'A few things', 'Update from the field',
+                 'Small matter', 'For your information', 'Two quick points', 'Checking in']
+WIDE_DECOY_BODIES = ['Hope the week is going well. Nothing urgent from my side, will call when I am back.',
+                     'Just checking in. The team is busy with the field work; more news soon.',
+                     'Thanks for the call yesterday. I will share the photos once the network is back.',
+                     'Reached the office safely. Will send the pending papers by courier.']
+WIDE_THINGS = ['handpumps', 'toilets', 'kitchen gardens', 'solar lights', 'compost pits', 'rainwater tanks']
+WIDE_EVENTS = ['annual general meeting', 'volunteer orientation', "partners' meet", 'review workshop',
+               'exposure visit debrief']
+WIDE_HALLS = ['Panchayat Bhavan', 'Community Hall', 'Block Resource Centre', 'Krishi Vigyan Kendra', 'Gram Sabha Hall']
+WIDE_DOCS_DUE = ['utilisation certificate', 'attendance sheets', 'quarterly narrative report', 'stock register copy',
+                 'bank statement for the grant account']
+WIDE_ACTIVITIES = ['seed distribution', 'door-to-door survey', 'health camp follow-up', 'savings drive',
+                   'enrolment drive']
+WIDE_TRAININGS = ['Book-keeping training', 'First aid training', 'Kitchen garden training', 'Digital literacy training',
+                  'Leadership training']
+WIDE_VEHICLES = ['jeep', 'tempo traveller', 'van', 'pickup']
+WIDE_REPAIRS = ['borewell repair', 'handpump repair', 'roof repair', 'compound wall']
+WIDE_TOPICS = ['solar pump pilot', 'school WASH audit', 'millet processing unit', 'mobile library',
+               'tele-health kiosk', 'FPO registration']
+WIDE_CALL_TITLES = ['Call', 'Catch-up', 'Intro call', 'Discussion', 'Quick sync']
+WIDE_SUPPLIER_ORGS = ['Deccan Agro Inputs', 'Sunrise Solar Systems', 'Kalinga Print House', 'Sahyadri Seeds',
+                      'Green Valley Tents', 'Prime Office Supplies', 'Ganga Water Tech', 'Nirmal Sanitation Works',
+                      'Vasudha Bio Fertilisers', 'Shakti Steel Furniture']
+WIDE_QUOTE_ITEMS = [('drip kits', 'set'), ('solar lanterns', 'piece'), ('printed registers', 'hundred'),
+                    ('folding chairs', 'piece'), ('water filters', 'unit'), ('tarpaulins', 'piece')]
+WIDE_STOCK_ITEMS = ['Sanitary pads', 'Soap bars', 'ORS packets', 'Notebooks', 'Pencils', 'Seed packets', 'Gunny bags',
+                    'Chalk boxes', 'Masks', 'Gloves', 'First aid kits', 'Water filters', 'Torch batteries', 'Registers']
+STATE_CODES = {'odisha': 'OD', 'karnataka': 'KA', 'tamilnadu': 'TN', 'jharkhand': 'JH', 'rajasthan': 'RJ',
+               'assam': 'AS', 'bundelkhand': 'UP'}

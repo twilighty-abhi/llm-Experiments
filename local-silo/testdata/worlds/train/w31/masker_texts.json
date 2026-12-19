@@ -1,0 +1,38 @@
+[
+ {
+  "id": "Followup row 14",
+  "text": "PatientID: HC/013; Followup_Status: Followed up; Home_Visits: 3; Primary_Condition: Anaemia; Visit Notes: Visited at home. Land dispute with neighbour Prabhu Thangapandian over the field boundary; his number 9525809078."
+ },
+ {
+  "id": "Followup row 7",
+  "text": "PatientID: HC/005; Followup_Status: Followed up; Home_Visits: 6; Primary_Condition: Cataract; Visit Notes: BP checked. Father Arumugam Muniyandi has HIV positive; Aadhaar 8798 1439 2345."
+ },
+ {
+  "id": "Followup row 9",
+  "text": "PatientID: HC/007; Followup_Status: Followed up; Home_Visits: 6; Primary_Condition: Anaemia; Visit Notes: Visited at home. Daughter of Karthik Ezhumalai is under tuberculosis, treated at Ettiyapuram Kudikadu PHC."
+ },
+ {
+  "id": "roster row 3",
+  "text": "Name: Dinesh Ilavarasan; Phone: 9539269466; Home_Village: Mudukulathur"
+ },
+ {
+  "id": "file f0020",
+  "text": "Camp report Jul 2026: monthly activities, Ramanathapuram and Tiruvannamalai, patients met, issues and next steps. Home visits: Pandiyan Veerappan-Mani (Mel Sengampatti), Jeyanthi Vellaichamy (Pudhu Kulathupalayam); Saravanan Sengottuvel asked for a ration card, Aadhaar 4337 6344 2905."
+ },
+ {
+  "id": "event e0022",
+  "text": "Monsoon camp planning: Agenda: dates, venue, budget. Beneficiary contact: Senthil Sundaravadivel, 8977309238, Kottaiyur Pudur."
+ },
+ {
+  "id": "mail m0074",
+  "text": "Subject: Bill 142 for printing iec posters\nBill 142: Rs 6,100. For transfers our account is 461939234859, IFSC CNRB0426130, PAN LDVFV5129W."
+ },
+ {
+  "id": "mail m0082",
+  "text": "Subject: Lunch on Sunday?\nFree for lunch on Sunday? My cousin Revathi Periyannan from Keezh Ammapettai needs help, his number is 7045650767."
+ },
+ {
+  "id": "mail m0018",
+  "text": "Subject: Audit documents needed\nPlease send the travel bills and the grant ledgers. Reimbursement form for Dinesh Kaliyaperumal, Aadhaar 6517 1596 9247, attached."
+ }
+]

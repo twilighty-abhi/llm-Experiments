@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Nayanmoni Thakuria",
+   "category": "person_name"
+  },
+  {
+   "value": "Pranjal Hazowary",
+   "category": "person_name"
+  },
+  {
+   "value": "Hemanta Rongpi",
+   "category": "person_name"
+  },
+  {
+   "value": "Dipali Narzary",
+   "category": "person_name"
+  },
+  {
+   "value": "Rumi Mushahary",
+   "category": "person_name"
+  },
+  {
+   "value": "8526246657",
+   "category": "phone"
+  },
+  {
+   "value": "Rintu Pegu-Doley",
+   "category": "person_name"
+  },
+  {
+   "value": "miscarriage",
+   "category": "health_note"
+  },
+  {
+   "value": "8255 4992 2965",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Pranjal Basumatary",
+   "category": "person_name"
+  },
+  {
+   "value": "HIV positive",
+   "category": "health_note"
+  },
+  {
+   "value": "Bhatkuchi Pathar",
+   "category": "village"
+  },
+  {
+   "value": "Rumi Bhuyan-Patgiri",
+   "category": "person_name"
+  },
+  {
+   "value": "9710918135",
+   "category": "phone"
+  },
+  {
+   "value": "Ulubari Chapori",
+   "category": "village"
+  },
+  {
+   "value": "Dhanbil Gaon",
+   "category": "village"
+  },
+  {
+   "value": "Dipak Kachari",
+   "category": "person_name"
+  },
+  {
+   "value": "8513 2374 3263",
+   "category": "aadhaar"
+  },
+  {
+   "value": "51155963493",
+   "category": "bank_account"
+  },
+  {
+   "value": "IOBA0406295",
+   "category": "ifsc"
+  },
+  {
+   "value": "ARQFB8031W",
+   "category": "pan"
+  },
+  {
+   "value": "Utpal Brahma-Swargiary",
+   "category": "person_name"
+  },
+  {
+   "value": "Kharupetia Pam",
+   "category": "village"
+  },
+  {
+   "value": "6320869388",
+   "category": "phone"
+  },
+  {
+   "value": "Hemanta Rabha-Hakacham",
+   "category": "person_name"
+  },
+  {
+   "value": "3647 2072 2444",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Rintu Daimary",
+   "category": "person_name"
+  },
+  {
+   "value": "8669207095",
+   "category": "phone"
+  },
+  {
+   "value": "Batabari Pathar",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Patient_Name PT-065",
+   "value": "Nayanmoni Thakuria"
+  },
+  {
+   "where": "register.Patient_Name PT-070",
+   "value": "Pranjal Hazowary"
+  },
+  {
+   "where": "register.Patient_Name PT-071",
+   "value": "Hemanta Rongpi"
+  },
+  {
+   "where": "register.Patient_Name PT-076",
+   "value": "Dipali Narzary"
+  },
+  {
+   "where": "survey.Visit Notes PT-030",
+   "value": "Rumi Mushahary"
+  },
+  {
+   "where": "survey.Visit Notes PT-030",
+   "value": "8526246657"
+  },
+  {
+   "where": "survey.Visit Notes PT-036",
+   "value": "Rintu Pegu-Doley"
+  },
+  {
+   "where": "survey.Visit Notes PT-036",
+   "value": "miscarriage"
+  },
+  {
+   "where": "survey.Visit Notes PT-036",
+   "value": "8255 4992 2965"
+  },
+  {
+   "where": "survey.Visit Notes PT-057",
+   "value": "Pranjal Basumatary"
+  },
+  {
+   "where": "survey.Visit Notes PT-057",
+   "value": "HIV positive"
+  },
+  {
+   "where": "survey.Visit Notes PT-057",
+   "value": "Bhatkuchi Pathar"
+  },
+  {
+   "where": "roster row 46",
+   "value": "Rumi Bhuyan-Patgiri"
+  },
+  {
+   "where": "roster row 46",
+   "value": "9710918135"
+  },
+  {
+   "where": "file f0022 Camp report Oct 2026.pdf",
+   "value": "Dipali Narzary"
+  },
+  {
+   "where": "file f0022 Camp report Oct 2026.pdf",
+   "value": "Ulubari Chapori"
+  },
+  {
+   "where": "file f0022 Camp report Oct 2026.pdf",
+   "value": "Hemanta Rongpi"
+  },
+  {
+   "where": "file f0022 Camp report Oct 2026.pdf",
+   "value": "Dhanbil Gaon"
+  },
+  {
+   "where": "file f0022 Camp report Oct 2026.pdf",
+   "value": "Dipak Kachari"
+  },
+  {
+   "where": "file f0022 Camp report Oct 2026.pdf",
+   "value": "8513 2374 3263"
+  },
+  {
+   "where": "mail m0004 from billing@balajiautoworks.example",
+   "value": "51155963493"
+  },
+  {
+   "where": "mail m0004 from billing@balajiautoworks.example",
+   "value": "IOBA0406295"
+  },
+  {
+   "where": "mail m0004 from billing@balajiautoworks.example",
+   "value": "ARQFB8031W"
+  },
+  {
+   "where": "mail m0006 from irfan.q@mail.example",
+   "value": "Utpal Brahma-Swargiary"
+  },
+  {
+   "where": "mail m0006 from irfan.q@mail.example",
+   "value": "Kharupetia Pam"
+  },
+  {
+   "where": "mail m0006 from irfan.q@mail.example",
+   "value": "6320869388"
+  },
+  {
+   "where": "mail m0043 from mohit@ca-associates.example",
+   "value": "Hemanta Rabha-Hakacham"
+  },
+  {
+   "where": "mail m0043 from mohit@ca-associates.example",
+   "value": "3647 2072 2444"
+  },
+  {
+   "where": "event e0024 Mega health camp planning",
+   "value": "Rintu Daimary"
+  },
+  {
+   "where": "event e0024 Mega health camp planning",
+   "value": "8669207095"
+  },
+  {
+   "where": "event e0024 Mega health camp planning",
+   "value": "Batabari Pathar"
+  }
+ ]
+}

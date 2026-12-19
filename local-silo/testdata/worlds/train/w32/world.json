@@ -1,0 +1,45 @@
+{
+ "seed": 32,
+ "split": "train",
+ "domain": "school",
+ "about": "a network of after-school learning centres",
+ "org": "Gyan Jyoti Schools Trust",
+ "region": "Odisha",
+ "today": "2027-03-10",
+ "me": "mohit@gyan.example",
+ "mail": 90,
+ "events": 34,
+ "files": 34,
+ "sheets": {
+  "s_learning_centres_enrolment_2027_register_2027": 64,
+  "s_learning_centres_enrolment_2027_assessment_feb": 41,
+  "s_tutor_roster": 73,
+  "s_donor_prospects": 8,
+  "s_centre_expenses_fy26_27": 17,
+  "s_vendor_contacts": 6,
+  "s_stock_ledger_2027": 14
+ },
+ "set_aside": {
+  "s_learning_centres_enrolment_2027_register_2027": 1,
+  "s_learning_centres_enrolment_2027_assessment_feb": 0,
+  "s_centre_expenses_fy26_27": 4,
+  "s_tutor_roster": 0,
+  "s_donor_prospects": 0,
+  "s_vendor_contacts": 0,
+  "s_stock_ledger_2027": 0
+ },
+ "money_formats": [
+  "inr",
+  "rs",
+  "dash",
+  "indian"
+ ],
+ "canaries": 29,
+ "tasks": 56,
+ "wide": {
+  "B": 3,
+  "D": 3,
+  "X": 3,
+  "U": 3
+ }
+}

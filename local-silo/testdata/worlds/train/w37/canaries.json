@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Kesar Tabiyar",
+   "category": "person_name"
+  },
+  {
+   "value": "Pushpa Kharadi",
+   "category": "person_name"
+  },
+  {
+   "value": "Kamla Bariya-Roat",
+   "category": "person_name"
+  },
+  {
+   "value": "Mohan Dindor",
+   "category": "person_name"
+  },
+  {
+   "value": "Mohan Gameti",
+   "category": "person_name"
+  },
+  {
+   "value": "9299328009",
+   "category": "phone"
+  },
+  {
+   "value": "Bhanwar Ninama",
+   "category": "person_name"
+  },
+  {
+   "value": "HIV positive",
+   "category": "health_note"
+  },
+  {
+   "value": "2645 9989 4166",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Dhapu Doda",
+   "category": "person_name"
+  },
+  {
+   "value": "kidney dialysis",
+   "category": "health_note"
+  },
+  {
+   "value": "Nichla Ghata Pal",
+   "category": "village"
+  },
+  {
+   "value": "Kesar Katara",
+   "category": "person_name"
+  },
+  {
+   "value": "8474312023",
+   "category": "phone"
+  },
+  {
+   "value": "Undwala Kherwara",
+   "category": "village"
+  },
+  {
+   "value": "Chhoti Sarwan Pal",
+   "category": "village"
+  },
+  {
+   "value": "Sohni Damor",
+   "category": "person_name"
+  },
+  {
+   "value": "4444 3720 4054",
+   "category": "aadhaar"
+  },
+  {
+   "value": "34586508046246",
+   "category": "bank_account"
+  },
+  {
+   "value": "UCBA0294888",
+   "category": "ifsc"
+  },
+  {
+   "value": "TSDFL1372C",
+   "category": "pan"
+  },
+  {
+   "value": "Mohan Bunkar-Hada",
+   "category": "person_name"
+  },
+  {
+   "value": "Kalinjra Dhani",
+   "category": "village"
+  },
+  {
+   "value": "6005748985",
+   "category": "phone"
+  },
+  {
+   "value": "Pushpa Kalasua",
+   "category": "person_name"
+  },
+  {
+   "value": "2803 4783 9052",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Lalita Pargi",
+   "category": "person_name"
+  },
+  {
+   "value": "8875042784",
+   "category": "phone"
+  },
+  {
+   "value": "Bhimpur Phala",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Student_Name LC028",
+   "value": "Kesar Tabiyar"
+  },
+  {
+   "where": "register.Student_Name LC030",
+   "value": "Pushpa Kharadi"
+  },
+  {
+   "where": "register.Student_Name LC031",
+   "value": "Kamla Bariya-Roat"
+  },
+  {
+   "where": "register.Student_Name LC034",
+   "value": "Mohan Dindor"
+  },
+  {
+   "where": "survey.Remarks LC052",
+   "value": "Mohan Gameti"
+  },
+  {
+   "where": "survey.Remarks LC052",
+   "value": "9299328009"
+  },
+  {
+   "where": "survey.Remarks LC065",
+   "value": "Bhanwar Ninama"
+  },
+  {
+   "where": "survey.Remarks LC065",
+   "value": "HIV positive"
+  },
+  {
+   "where": "survey.Remarks LC065",
+   "value": "2645 9989 4166"
+  },
+  {
+   "where": "survey.Remarks LC067",
+   "value": "Dhapu Doda"
+  },
+  {
+   "where": "survey.Remarks LC067",
+   "value": "kidney dialysis"
+  },
+  {
+   "where": "survey.Remarks LC067",
+   "value": "Nichla Ghata Pal"
+  },
+  {
+   "where": "roster row 55",
+   "value": "Kesar Katara"
+  },
+  {
+   "where": "roster row 55",
+   "value": "8474312023"
+  },
+  {
+   "where": "file f0012 Centre report Jul 2026.pdf",
+   "value": "Kesar Tabiyar"
+  },
+  {
+   "where": "file f0012 Centre report Jul 2026.pdf",
+   "value": "Undwala Kherwara"
+  },
+  {
+   "where": "file f0012 Centre report Jul 2026.pdf",
+   "value": "Kamla Bariya-Roat"
+  },
+  {
+   "where": "file f0012 Centre report Jul 2026.pdf",
+   "value": "Chhoti Sarwan Pal"
+  },
+  {
+   "where": "file f0012 Centre report Jul 2026.pdf",
+   "value": "Sohni Damor"
+  },
+  {
+   "where": "file f0012 Centre report Jul 2026.pdf",
+   "value": "4444 3720 4054"
+  },
+  {
+   "where": "mail m0008 from billing@laxmistationers.example",
+   "value": "34586508046246"
+  },
+  {
+   "where": "mail m0008 from billing@laxmistationers.example",
+   "value": "UCBA0294888"
+  },
+  {
+   "where": "mail m0008 from billing@laxmistationers.example",
+   "value": "TSDFL1372C"
+  },
+  {
+   "where": "mail m0049 from zoya.r@mail.example",
+   "value": "Mohan Bunkar-Hada"
+  },
+  {
+   "where": "mail m0049 from zoya.r@mail.example",
+   "value": "Kalinjra Dhani"
+  },
+  {
+   "where": "mail m0049 from zoya.r@mail.example",
+   "value": "6005748985"
+  },
+  {
+   "where": "mail m0069 from pallavi@ca-associates.example",
+   "value": "Pushpa Kalasua"
+  },
+  {
+   "where": "mail m0069 from pallavi@ca-associates.example",
+   "value": "2803 4783 9052"
+  },
+  {
+   "where": "event e0024 Annual learning fair planning",
+   "value": "Lalita Pargi"
+  },
+  {
+   "where": "event e0024 Annual learning fair planning",
+   "value": "8875042784"
+  },
+  {
+   "where": "event e0024 Annual learning fair planning",
+   "value": "Bhimpur Phala"
+  }
+ ]
+}

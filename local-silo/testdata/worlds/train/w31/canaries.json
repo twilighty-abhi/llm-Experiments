@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Pandiyan Veerappan-Mani",
+   "category": "person_name"
+  },
+  {
+   "value": "Jeyanthi Vellaichamy",
+   "category": "person_name"
+  },
+  {
+   "value": "Murugan Karuppanan",
+   "category": "person_name"
+  },
+  {
+   "value": "Selvi Chinnathambi",
+   "category": "person_name"
+  },
+  {
+   "value": "Prabhu Thangapandian",
+   "category": "person_name"
+  },
+  {
+   "value": "9525809078",
+   "category": "phone"
+  },
+  {
+   "value": "Arumugam Muniyandi",
+   "category": "person_name"
+  },
+  {
+   "value": "HIV positive",
+   "category": "health_note"
+  },
+  {
+   "value": "8798 1439 2345",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Karthik Ezhumalai",
+   "category": "person_name"
+  },
+  {
+   "value": "tuberculosis",
+   "category": "health_note"
+  },
+  {
+   "value": "Ettiyapuram Kudikadu",
+   "category": "village"
+  },
+  {
+   "value": "Dinesh Ilavarasan",
+   "category": "person_name"
+  },
+  {
+   "value": "9539269466",
+   "category": "phone"
+  },
+  {
+   "value": "Mel Sengampatti",
+   "category": "village"
+  },
+  {
+   "value": "Pudhu Kulathupalayam",
+   "category": "village"
+  },
+  {
+   "value": "Saravanan Sengottuvel",
+   "category": "person_name"
+  },
+  {
+   "value": "4337 6344 2905",
+   "category": "aadhaar"
+  },
+  {
+   "value": "461939234859",
+   "category": "bank_account"
+  },
+  {
+   "value": "CNRB0426130",
+   "category": "ifsc"
+  },
+  {
+   "value": "LDVFV5129W",
+   "category": "pan"
+  },
+  {
+   "value": "Revathi Periyannan",
+   "category": "person_name"
+  },
+  {
+   "value": "Keezh Ammapettai",
+   "category": "village"
+  },
+  {
+   "value": "7045650767",
+   "category": "phone"
+  },
+  {
+   "value": "Dinesh Kaliyaperumal",
+   "category": "person_name"
+  },
+  {
+   "value": "6517 1596 9247",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Senthil Sundaravadivel",
+   "category": "person_name"
+  },
+  {
+   "value": "8977309238",
+   "category": "phone"
+  },
+  {
+   "value": "Kottaiyur Pudur",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Name of Patient HC/039",
+   "value": "Pandiyan Veerappan-Mani"
+  },
+  {
+   "where": "register.Name of Patient HC/040",
+   "value": "Jeyanthi Vellaichamy"
+  },
+  {
+   "where": "register.Name of Patient HC/043",
+   "value": "Murugan Karuppanan"
+  },
+  {
+   "where": "register.Name of Patient HC/046",
+   "value": "Selvi Chinnathambi"
+  },
+  {
+   "where": "survey.Visit Notes HC/013",
+   "value": "Prabhu Thangapandian"
+  },
+  {
+   "where": "survey.Visit Notes HC/013",
+   "value": "9525809078"
+  },
+  {
+   "where": "survey.Visit Notes HC/005",
+   "value": "Arumugam Muniyandi"
+  },
+  {
+   "where": "survey.Visit Notes HC/005",
+   "value": "HIV positive"
+  },
+  {
+   "where": "survey.Visit Notes HC/005",
+   "value": "8798 1439 2345"
+  },
+  {
+   "where": "survey.Visit Notes HC/007",
+   "value": "Karthik Ezhumalai"
+  },
+  {
+   "where": "survey.Visit Notes HC/007",
+   "value": "tuberculosis"
+  },
+  {
+   "where": "survey.Visit Notes HC/007",
+   "value": "Ettiyapuram Kudikadu"
+  },
+  {
+   "where": "roster row 3",
+   "value": "Dinesh Ilavarasan"
+  },
+  {
+   "where": "roster row 3",
+   "value": "9539269466"
+  },
+  {
+   "where": "file f0020 Camp report Jul 2026.pdf",
+   "value": "Pandiyan Veerappan-Mani"
+  },
+  {
+   "where": "file f0020 Camp report Jul 2026.pdf",
+   "value": "Mel Sengampatti"
+  },
+  {
+   "where": "file f0020 Camp report Jul 2026.pdf",
+   "value": "Jeyanthi Vellaichamy"
+  },
+  {
+   "where": "file f0020 Camp report Jul 2026.pdf",
+   "value": "Pudhu Kulathupalayam"
+  },
+  {
+   "where": "file f0020 Camp report Jul 2026.pdf",
+   "value": "Saravanan Sengottuvel"
+  },
+  {
+   "where": "file f0020 Camp report Jul 2026.pdf",
+   "value": "4337 6344 2905"
+  },
+  {
+   "where": "mail m0074 from billing@vinayakcomputers.example",
+   "value": "461939234859"
+  },
+  {
+   "where": "mail m0074 from billing@vinayakcomputers.example",
+   "value": "CNRB0426130"
+  },
+  {
+   "where": "mail m0074 from billing@vinayakcomputers.example",
+   "value": "LDVFV5129W"
+  },
+  {
+   "where": "mail m0082 from harish.m@mail.example",
+   "value": "Revathi Periyannan"
+  },
+  {
+   "where": "mail m0082 from harish.m@mail.example",
+   "value": "Keezh Ammapettai"
+  },
+  {
+   "where": "mail m0082 from harish.m@mail.example",
+   "value": "7045650767"
+  },
+  {
+   "where": "mail m0018 from zoya@ca-associates.example",
+   "value": "Dinesh Kaliyaperumal"
+  },
+  {
+   "where": "mail m0018 from zoya@ca-associates.example",
+   "value": "6517 1596 9247"
+  },
+  {
+   "where": "event e0022 Monsoon camp planning",
+   "value": "Senthil Sundaravadivel"
+  },
+  {
+   "where": "event e0022 Monsoon camp planning",
+   "value": "8977309238"
+  },
+  {
+   "where": "event e0022 Monsoon camp planning",
+   "value": "Kottaiyur Pudur"
+  }
+ ]
+}

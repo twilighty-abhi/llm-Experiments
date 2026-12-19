@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Manas Nandibali",
+   "category": "person_name"
+  },
+  {
+   "value": "Debasis Wadaka",
+   "category": "person_name"
+  },
+  {
+   "value": "Bikash Mandangi",
+   "category": "person_name"
+  },
+  {
+   "value": "Jharana Haripal",
+   "category": "person_name"
+  },
+  {
+   "value": "Pramila Pattajoshi",
+   "category": "person_name"
+  },
+  {
+   "value": "8452621042",
+   "category": "phone"
+  },
+  {
+   "value": "Sasmita Gamango",
+   "category": "person_name"
+  },
+  {
+   "value": "miscarriage",
+   "category": "health_note"
+  },
+  {
+   "value": "3437 6854 2416",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Sanjukta Kulesika",
+   "category": "person_name"
+  },
+  {
+   "value": "epilepsy",
+   "category": "health_note"
+  },
+  {
+   "value": "Kendumundi Pada",
+   "category": "village"
+  },
+  {
+   "value": "Sanjukta Sabarkhia",
+   "category": "person_name"
+  },
+  {
+   "value": "6594767879",
+   "category": "phone"
+  },
+  {
+   "value": "Kumbhikota Pada",
+   "category": "village"
+  },
+  {
+   "value": "Bhaliaguda Tola",
+   "category": "village"
+  },
+  {
+   "value": "Bijay Dandasena",
+   "category": "person_name"
+  },
+  {
+   "value": "7295 1911 8882",
+   "category": "aadhaar"
+  },
+  {
+   "value": "872877443137",
+   "category": "bank_account"
+  },
+  {
+   "value": "UCBA0920257",
+   "category": "ifsc"
+  },
+  {
+   "value": "XXPFA8797Y",
+   "category": "pan"
+  },
+  {
+   "value": "Sanjukta Jhodiapani",
+   "category": "person_name"
+  },
+  {
+   "value": "Tentulipadar Khunti",
+   "category": "village"
+  },
+  {
+   "value": "8727772419",
+   "category": "phone"
+  },
+  {
+   "value": "Debasis Bhuyanpada",
+   "category": "person_name"
+  },
+  {
+   "value": "7911 2427 3261",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Puspanjali Sisaguda",
+   "category": "person_name"
+  },
+  {
+   "value": "8565142556",
+   "category": "phone"
+  },
+  {
+   "value": "Gunduribadi Sahi",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Child Name ST/005",
+   "value": "Manas Nandibali"
+  },
+  {
+   "where": "register.Child Name ST/006",
+   "value": "Debasis Wadaka"
+  },
+  {
+   "where": "register.Child Name ST/009",
+   "value": "Bikash Mandangi"
+  },
+  {
+   "where": "register.Child Name ST/012",
+   "value": "Jharana Haripal"
+  },
+  {
+   "where": "survey.Remarks ST/004",
+   "value": "Pramila Pattajoshi"
+  },
+  {
+   "where": "survey.Remarks ST/004",
+   "value": "8452621042"
+  },
+  {
+   "where": "survey.Remarks ST/030",
+   "value": "Sasmita Gamango"
+  },
+  {
+   "where": "survey.Remarks ST/030",
+   "value": "miscarriage"
+  },
+  {
+   "where": "survey.Remarks ST/030",
+   "value": "3437 6854 2416"
+  },
+  {
+   "where": "survey.Remarks ST/056",
+   "value": "Sanjukta Kulesika"
+  },
+  {
+   "where": "survey.Remarks ST/056",
+   "value": "epilepsy"
+  },
+  {
+   "where": "survey.Remarks ST/056",
+   "value": "Kendumundi Pada"
+  },
+  {
+   "where": "roster row 1",
+   "value": "Sanjukta Sabarkhia"
+  },
+  {
+   "where": "roster row 1",
+   "value": "6594767879"
+  },
+  {
+   "where": "file f0013 Centre report Jan 2027.pdf",
+   "value": "Debasis Wadaka"
+  },
+  {
+   "where": "file f0013 Centre report Jan 2027.pdf",
+   "value": "Kumbhikota Pada"
+  },
+  {
+   "where": "file f0013 Centre report Jan 2027.pdf",
+   "value": "Manas Nandibali"
+  },
+  {
+   "where": "file f0013 Centre report Jan 2027.pdf",
+   "value": "Bhaliaguda Tola"
+  },
+  {
+   "where": "file f0013 Centre report Jan 2027.pdf",
+   "value": "Bijay Dandasena"
+  },
+  {
+   "where": "file f0013 Centre report Jan 2027.pdf",
+   "value": "7295 1911 8882"
+  },
+  {
+   "where": "mail m0008 from billing@annapurnacaterers.example",
+   "value": "872877443137"
+  },
+  {
+   "where": "mail m0008 from billing@annapurnacaterers.example",
+   "value": "UCBA0920257"
+  },
+  {
+   "where": "mail m0008 from billing@annapurnacaterers.example",
+   "value": "XXPFA8797Y"
+  },
+  {
+   "where": "mail m0031 from usha.t@mail.example",
+   "value": "Sanjukta Jhodiapani"
+  },
+  {
+   "where": "mail m0031 from usha.t@mail.example",
+   "value": "Tentulipadar Khunti"
+  },
+  {
+   "where": "mail m0031 from usha.t@mail.example",
+   "value": "8727772419"
+  },
+  {
+   "where": "mail m0067 from ishita@ca-associates.example",
+   "value": "Debasis Bhuyanpada"
+  },
+  {
+   "where": "mail m0067 from ishita@ca-associates.example",
+   "value": "7911 2427 3261"
+  },
+  {
+   "where": "event e0024 Annual learning fair planning",
+   "value": "Puspanjali Sisaguda"
+  },
+  {
+   "where": "event e0024 Annual learning fair planning",
+   "value": "8565142556"
+  },
+  {
+   "where": "event e0024 Annual learning fair planning",
+   "value": "Gunduribadi Sahi"
+  }
+ ]
+}

@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Sushila Kandulna",
+   "category": "person_name"
+  },
+  {
+   "value": "Mangal Barla-Topno",
+   "category": "person_name"
+  },
+  {
+   "value": "Dinesh Tuti",
+   "category": "person_name"
+  },
+  {
+   "value": "Jyoti Jojowar",
+   "category": "person_name"
+  },
+  {
+   "value": "Phulmani Dungdung",
+   "category": "person_name"
+  },
+  {
+   "value": "8077848074",
+   "category": "phone"
+  },
+  {
+   "value": "Etwa Purty",
+   "category": "person_name"
+  },
+  {
+   "value": "epilepsy",
+   "category": "health_note"
+  },
+  {
+   "value": "5826 9424 3523",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Rinki Aind",
+   "category": "person_name"
+  },
+  {
+   "value": "miscarriage",
+   "category": "health_note"
+  },
+  {
+   "value": "Jaradih Toli",
+   "category": "village"
+  },
+  {
+   "value": "Mangal Sanga",
+   "category": "person_name"
+  },
+  {
+   "value": "8456465480",
+   "category": "phone"
+  },
+  {
+   "value": "Kotam Bartoli",
+   "category": "village"
+  },
+  {
+   "value": "Bijuldih Tanr",
+   "category": "village"
+  },
+  {
+   "value": "Sunita Kerketta",
+   "category": "person_name"
+  },
+  {
+   "value": "5529 5174 8025",
+   "category": "aadhaar"
+  },
+  {
+   "value": "1471504602360",
+   "category": "bank_account"
+  },
+  {
+   "value": "BKID0252068",
+   "category": "ifsc"
+  },
+  {
+   "value": "SDMFB1960B",
+   "category": "pan"
+  },
+  {
+   "value": "Sushila Horo-Bodra",
+   "category": "person_name"
+  },
+  {
+   "value": "Rengarih Kondtoli",
+   "category": "village"
+  },
+  {
+   "value": "7905560017",
+   "category": "phone"
+  },
+  {
+   "value": "Phulmani Bhengra",
+   "category": "person_name"
+  },
+  {
+   "value": "8254 4191 9048",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Birsa Soreng",
+   "category": "person_name"
+  },
+  {
+   "value": "7157397196",
+   "category": "phone"
+  },
+  {
+   "value": "Hesatu Dumbitoli",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Name of Trainee B007",
+   "value": "Sushila Kandulna"
+  },
+  {
+   "where": "register.Name of Trainee B008",
+   "value": "Mangal Barla-Topno"
+  },
+  {
+   "where": "register.Name of Trainee B014",
+   "value": "Dinesh Tuti"
+  },
+  {
+   "where": "register.Name of Trainee B021",
+   "value": "Jyoti Jojowar"
+  },
+  {
+   "where": "survey.Mentor_Notes B027",
+   "value": "Phulmani Dungdung"
+  },
+  {
+   "where": "survey.Mentor_Notes B027",
+   "value": "8077848074"
+  },
+  {
+   "where": "survey.Mentor_Notes B040",
+   "value": "Etwa Purty"
+  },
+  {
+   "where": "survey.Mentor_Notes B040",
+   "value": "epilepsy"
+  },
+  {
+   "where": "survey.Mentor_Notes B040",
+   "value": "5826 9424 3523"
+  },
+  {
+   "where": "survey.Mentor_Notes B002",
+   "value": "Rinki Aind"
+  },
+  {
+   "where": "survey.Mentor_Notes B002",
+   "value": "miscarriage"
+  },
+  {
+   "where": "survey.Mentor_Notes B002",
+   "value": "Jaradih Toli"
+  },
+  {
+   "where": "roster row 31",
+   "value": "Mangal Sanga"
+  },
+  {
+   "where": "roster row 31",
+   "value": "8456465480"
+  },
+  {
+   "where": "file f0022 Batch report Jan 2027.pdf",
+   "value": "Sushila Kandulna"
+  },
+  {
+   "where": "file f0022 Batch report Jan 2027.pdf",
+   "value": "Kotam Bartoli"
+  },
+  {
+   "where": "file f0022 Batch report Jan 2027.pdf",
+   "value": "Mangal Barla-Topno"
+  },
+  {
+   "where": "file f0022 Batch report Jan 2027.pdf",
+   "value": "Bijuldih Tanr"
+  },
+  {
+   "where": "file f0022 Batch report Jan 2027.pdf",
+   "value": "Sunita Kerketta"
+  },
+  {
+   "where": "file f0022 Batch report Jan 2027.pdf",
+   "value": "5529 5174 8025"
+  },
+  {
+   "where": "mail m0033 from billing@balajiautoworks.example",
+   "value": "1471504602360"
+  },
+  {
+   "where": "mail m0033 from billing@balajiautoworks.example",
+   "value": "BKID0252068"
+  },
+  {
+   "where": "mail m0033 from billing@balajiautoworks.example",
+   "value": "SDMFB1960B"
+  },
+  {
+   "where": "mail m0045 from mohit.b@mail.example",
+   "value": "Sushila Horo-Bodra"
+  },
+  {
+   "where": "mail m0045 from mohit.b@mail.example",
+   "value": "Rengarih Kondtoli"
+  },
+  {
+   "where": "mail m0045 from mohit.b@mail.example",
+   "value": "7905560017"
+  },
+  {
+   "where": "mail m0071 from vandana@ca-associates.example",
+   "value": "Phulmani Bhengra"
+  },
+  {
+   "where": "mail m0071 from vandana@ca-associates.example",
+   "value": "8254 4191 9048"
+  },
+  {
+   "where": "event e0021 New batch planning",
+   "value": "Birsa Soreng"
+  },
+  {
+   "where": "event e0021 New batch planning",
+   "value": "7157397196"
+  },
+  {
+   "where": "event e0021 New batch planning",
+   "value": "Hesatu Dumbitoli"
+  }
+ ]
+}

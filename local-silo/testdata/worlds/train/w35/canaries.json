@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Shivakumar Yaragatti",
+   "category": "person_name"
+  },
+  {
+   "value": "Hanumanth Gudageri",
+   "category": "person_name"
+  },
+  {
+   "value": "Mallikarjun Kattimani",
+   "category": "person_name"
+  },
+  {
+   "value": "Ningappa Sunkalbidri",
+   "category": "person_name"
+  },
+  {
+   "value": "Kaveri Madiwalar",
+   "category": "person_name"
+  },
+  {
+   "value": "6095510589",
+   "category": "phone"
+  },
+  {
+   "value": "Shobha Tegginakeri",
+   "category": "person_name"
+  },
+  {
+   "value": "HIV positive",
+   "category": "health_note"
+  },
+  {
+   "value": "3590 0622 5764",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Renuka Kalaburgimath",
+   "category": "person_name"
+  },
+  {
+   "value": "tuberculosis",
+   "category": "health_note"
+  },
+  {
+   "value": "Kurdi Hosur Tanda",
+   "category": "village"
+  },
+  {
+   "value": "Mallikarjun Chikkahosur",
+   "category": "person_name"
+  },
+  {
+   "value": "6732171868",
+   "category": "phone"
+  },
+  {
+   "value": "Hirebenakal Tanda",
+   "category": "village"
+  },
+  {
+   "value": "Yaraganal Doddi",
+   "category": "village"
+  },
+  {
+   "value": "Shivakumar Holeyannavar",
+   "category": "person_name"
+  },
+  {
+   "value": "3373 5993 6082",
+   "category": "aadhaar"
+  },
+  {
+   "value": "98529079777",
+   "category": "bank_account"
+  },
+  {
+   "value": "PUNB0014379",
+   "category": "ifsc"
+  },
+  {
+   "value": "JEXFS8368X",
+   "category": "pan"
+  },
+  {
+   "value": "Shivakumar Hosamani",
+   "category": "person_name"
+  },
+  {
+   "value": "Mallapur Doddi",
+   "category": "village"
+  },
+  {
+   "value": "9664149662",
+   "category": "phone"
+  },
+  {
+   "value": "Shivakumar Mudakavi",
+   "category": "person_name"
+  },
+  {
+   "value": "5762 7995 6591",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Kaveri Hulikunte",
+   "category": "person_name"
+  },
+  {
+   "value": "8912638100",
+   "category": "phone"
+  },
+  {
+   "value": "Chikkajantakal Camp",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Member M/070",
+   "value": "Shivakumar Yaragatti"
+  },
+  {
+   "where": "register.Member M/072",
+   "value": "Hanumanth Gudageri"
+  },
+  {
+   "where": "register.Member M/075",
+   "value": "Mallikarjun Kattimani"
+  },
+  {
+   "where": "register.Member M/078",
+   "value": "Ningappa Sunkalbidri"
+  },
+  {
+   "where": "survey.Notes M/039",
+   "value": "Kaveri Madiwalar"
+  },
+  {
+   "where": "survey.Notes M/039",
+   "value": "6095510589"
+  },
+  {
+   "where": "survey.Notes M/015",
+   "value": "Shobha Tegginakeri"
+  },
+  {
+   "where": "survey.Notes M/015",
+   "value": "HIV positive"
+  },
+  {
+   "where": "survey.Notes M/015",
+   "value": "3590 0622 5764"
+  },
+  {
+   "where": "survey.Notes M/004",
+   "value": "Renuka Kalaburgimath"
+  },
+  {
+   "where": "survey.Notes M/004",
+   "value": "tuberculosis"
+  },
+  {
+   "where": "survey.Notes M/004",
+   "value": "Kurdi Hosur Tanda"
+  },
+  {
+   "where": "roster row 54",
+   "value": "Mallikarjun Chikkahosur"
+  },
+  {
+   "where": "roster row 54",
+   "value": "6732171868"
+  },
+  {
+   "where": "file f0012 Cluster report Jan 2027.pdf",
+   "value": "Mallikarjun Kattimani"
+  },
+  {
+   "where": "file f0012 Cluster report Jan 2027.pdf",
+   "value": "Hirebenakal Tanda"
+  },
+  {
+   "where": "file f0012 Cluster report Jan 2027.pdf",
+   "value": "Hanumanth Gudageri"
+  },
+  {
+   "where": "file f0012 Cluster report Jan 2027.pdf",
+   "value": "Yaraganal Doddi"
+  },
+  {
+   "where": "file f0012 Cluster report Jan 2027.pdf",
+   "value": "Shivakumar Holeyannavar"
+  },
+  {
+   "where": "file f0012 Cluster report Jan 2027.pdf",
+   "value": "3373 5993 6082"
+  },
+  {
+   "where": "mail m0019 from billing@shreeganeshprinters.example",
+   "value": "98529079777"
+  },
+  {
+   "where": "mail m0019 from billing@shreeganeshprinters.example",
+   "value": "PUNB0014379"
+  },
+  {
+   "where": "mail m0019 from billing@shreeganeshprinters.example",
+   "value": "JEXFS8368X"
+  },
+  {
+   "where": "mail m0029 from kabir.r@mail.example",
+   "value": "Shivakumar Hosamani"
+  },
+  {
+   "where": "mail m0029 from kabir.r@mail.example",
+   "value": "Mallapur Doddi"
+  },
+  {
+   "where": "mail m0029 from kabir.r@mail.example",
+   "value": "9664149662"
+  },
+  {
+   "where": "mail m0042 from arvind@ca-associates.example",
+   "value": "Shivakumar Mudakavi"
+  },
+  {
+   "where": "mail m0042 from arvind@ca-associates.example",
+   "value": "5762 7995 6591"
+  },
+  {
+   "where": "event e0018 Federation AGM planning",
+   "value": "Kaveri Hulikunte"
+  },
+  {
+   "where": "event e0018 Federation AGM planning",
+   "value": "8912638100"
+  },
+  {
+   "where": "event e0018 Federation AGM planning",
+   "value": "Chikkajantakal Camp"
+  }
+ ]
+}

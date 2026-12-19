@@ -1,0 +1,45 @@
+{
+ "seed": 36,
+ "split": "train",
+ "domain": "health",
+ "about": "a community health NGO",
+ "org": "Jeevan Rekha Health Society",
+ "region": "Madhya Pradesh",
+ "today": "2027-03-18",
+ "me": "ruchi@jeevan.example",
+ "mail": 92,
+ "events": 34,
+ "files": 36,
+ "sheets": {
+  "s_patient_support_ledger_2027_register_2027": 63,
+  "s_patient_support_ledger_2027_followup_feb": 50,
+  "s_health_volunteers": 69,
+  "s_hospital_partner_leads": 8,
+  "s_health_camp_spend_2027": 14,
+  "s_supplier_contacts": 6,
+  "s_trip_register_2027": 14
+ },
+ "set_aside": {
+  "s_patient_support_ledger_2027_register_2027": 1,
+  "s_patient_support_ledger_2027_followup_feb": 0,
+  "s_health_camp_spend_2027": 4,
+  "s_health_volunteers": 0,
+  "s_hospital_partner_leads": 0,
+  "s_supplier_contacts": 0,
+  "s_trip_register_2027": 0
+ },
+ "money_formats": [
+  "dash",
+  "indian",
+  "plain",
+  "indian"
+ ],
+ "canaries": 29,
+ "tasks": 56,
+ "wide": {
+  "B": 3,
+  "D": 3,
+  "X": 3,
+  "U": 3
+ }
+}

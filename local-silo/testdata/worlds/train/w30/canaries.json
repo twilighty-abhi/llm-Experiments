@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Kesar Maida",
+   "category": "person_name"
+  },
+  {
+   "value": "Mohan Gameti",
+   "category": "person_name"
+  },
+  {
+   "value": "Kamla Ahari",
+   "category": "person_name"
+  },
+  {
+   "value": "Mohan Bunkar-Hada",
+   "category": "person_name"
+  },
+  {
+   "value": "Lalita Tabiyar",
+   "category": "person_name"
+  },
+  {
+   "value": "8441177908",
+   "category": "phone"
+  },
+  {
+   "value": "Santosh Kharadi",
+   "category": "person_name"
+  },
+  {
+   "value": "miscarriage",
+   "category": "health_note"
+  },
+  {
+   "value": "2891 7463 3552",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Ratan Damor",
+   "category": "person_name"
+  },
+  {
+   "value": "tuberculosis",
+   "category": "health_note"
+  },
+  {
+   "value": "Kalinjra Dhani",
+   "category": "village"
+  },
+  {
+   "value": "Dhapu Katara",
+   "category": "person_name"
+  },
+  {
+   "value": "6366066533",
+   "category": "phone"
+  },
+  {
+   "value": "Nichla Ghata Pal",
+   "category": "village"
+  },
+  {
+   "value": "Bhimpur Phala",
+   "category": "village"
+  },
+  {
+   "value": "Santosh Ninama",
+   "category": "person_name"
+  },
+  {
+   "value": "7098 5946 0277",
+   "category": "aadhaar"
+  },
+  {
+   "value": "68647852075244",
+   "category": "bank_account"
+  },
+  {
+   "value": "BARB0031377",
+   "category": "ifsc"
+  },
+  {
+   "value": "UUDFJ1627Y",
+   "category": "pan"
+  },
+  {
+   "value": "Sohni Bariya-Roat",
+   "category": "person_name"
+  },
+  {
+   "value": "Moti Tidi Phala",
+   "category": "village"
+  },
+  {
+   "value": "7304492339",
+   "category": "phone"
+  },
+  {
+   "value": "Ratan Kalasua",
+   "category": "person_name"
+  },
+  {
+   "value": "8781 2717 7734",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Prem Dindor",
+   "category": "person_name"
+  },
+  {
+   "value": "7580799680",
+   "category": "phone"
+  },
+  {
+   "value": "Chhoti Sarwan Pal",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Name of Member M/012",
+   "value": "Kesar Maida"
+  },
+  {
+   "where": "register.Name of Member M/014",
+   "value": "Mohan Gameti"
+  },
+  {
+   "where": "register.Name of Member M/024",
+   "value": "Kamla Ahari"
+  },
+  {
+   "where": "register.Name of Member M/025",
+   "value": "Mohan Bunkar-Hada"
+  },
+  {
+   "where": "survey.CRP_Notes M/011",
+   "value": "Lalita Tabiyar"
+  },
+  {
+   "where": "survey.CRP_Notes M/011",
+   "value": "8441177908"
+  },
+  {
+   "where": "survey.CRP_Notes M/012",
+   "value": "Santosh Kharadi"
+  },
+  {
+   "where": "survey.CRP_Notes M/012",
+   "value": "miscarriage"
+  },
+  {
+   "where": "survey.CRP_Notes M/012",
+   "value": "2891 7463 3552"
+  },
+  {
+   "where": "survey.CRP_Notes M/004",
+   "value": "Ratan Damor"
+  },
+  {
+   "where": "survey.CRP_Notes M/004",
+   "value": "tuberculosis"
+  },
+  {
+   "where": "survey.CRP_Notes M/004",
+   "value": "Kalinjra Dhani"
+  },
+  {
+   "where": "roster row 3",
+   "value": "Dhapu Katara"
+  },
+  {
+   "where": "roster row 3",
+   "value": "6366066533"
+  },
+  {
+   "where": "file f0011 Cluster report Jul 2026.pdf",
+   "value": "Mohan Gameti"
+  },
+  {
+   "where": "file f0011 Cluster report Jul 2026.pdf",
+   "value": "Nichla Ghata Pal"
+  },
+  {
+   "where": "file f0011 Cluster report Jul 2026.pdf",
+   "value": "Kamla Ahari"
+  },
+  {
+   "where": "file f0011 Cluster report Jul 2026.pdf",
+   "value": "Bhimpur Phala"
+  },
+  {
+   "where": "file f0011 Cluster report Jul 2026.pdf",
+   "value": "Santosh Ninama"
+  },
+  {
+   "where": "file f0011 Cluster report Jul 2026.pdf",
+   "value": "7098 5946 0277"
+  },
+  {
+   "where": "mail m0043 from billing@jaiambetenthouse.example",
+   "value": "68647852075244"
+  },
+  {
+   "where": "mail m0043 from billing@jaiambetenthouse.example",
+   "value": "BARB0031377"
+  },
+  {
+   "where": "mail m0043 from billing@jaiambetenthouse.example",
+   "value": "UUDFJ1627Y"
+  },
+  {
+   "where": "mail m0068 from kunal.d@mail.example",
+   "value": "Sohni Bariya-Roat"
+  },
+  {
+   "where": "mail m0068 from kunal.d@mail.example",
+   "value": "Moti Tidi Phala"
+  },
+  {
+   "where": "mail m0068 from kunal.d@mail.example",
+   "value": "7304492339"
+  },
+  {
+   "where": "mail m0073 from yusuf@ca-associates.example",
+   "value": "Ratan Kalasua"
+  },
+  {
+   "where": "mail m0073 from yusuf@ca-associates.example",
+   "value": "8781 2717 7734"
+  },
+  {
+   "where": "event e0025 Annual general body planning",
+   "value": "Prem Dindor"
+  },
+  {
+   "where": "event e0025 Annual general body planning",
+   "value": "7580799680"
+  },
+  {
+   "where": "event e0025 Annual general body planning",
+   "value": "Chhoti Sarwan Pal"
+  }
+ ]
+}

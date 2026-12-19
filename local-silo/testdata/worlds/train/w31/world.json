@@ -1,0 +1,45 @@
+{
+ "seed": 31,
+ "split": "train",
+ "domain": "health",
+ "about": "a community health NGO",
+ "org": "Swasthya Sathi Trust",
+ "region": "Tamil Nadu",
+ "today": "2026-09-11",
+ "me": "tanvi@swasthyaindia.example",
+ "mail": 100,
+ "events": 35,
+ "files": 36,
+ "sheets": {
+  "s_camp_patient_register_2026_patients": 47,
+  "s_camp_patient_register_2026_followup": 43,
+  "s_asha_worker_list": 30,
+  "s_donor_prospects": 8,
+  "s_health_camp_spend_2026": 17,
+  "s_vendor_contacts": 7,
+  "s_stock_book_2026": 14
+ },
+ "set_aside": {
+  "s_camp_patient_register_2026_patients": 5,
+  "s_camp_patient_register_2026_followup": 1,
+  "s_health_camp_spend_2026": 4,
+  "s_asha_worker_list": 0,
+  "s_donor_prospects": 0,
+  "s_vendor_contacts": 0,
+  "s_stock_book_2026": 0
+ },
+ "money_formats": [
+  "rsdot",
+  "rs_indian",
+  "plain",
+  "rupee"
+ ],
+ "canaries": 29,
+ "tasks": 56,
+ "wide": {
+  "B": 3,
+  "D": 3,
+  "X": 3,
+  "U": 3
+ }
+}

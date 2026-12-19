@@ -1,0 +1,246 @@
+{
+ "canaries": [
+  {
+   "value": "Bijay Sabarkhia",
+   "category": "person_name"
+  },
+  {
+   "value": "Sasmita Haripal",
+   "category": "person_name"
+  },
+  {
+   "value": "Manas Wadaka",
+   "category": "person_name"
+  },
+  {
+   "value": "Mamata Nandibali",
+   "category": "person_name"
+  },
+  {
+   "value": "Hemant Gamango",
+   "category": "person_name"
+  },
+  {
+   "value": "7677350818",
+   "category": "phone"
+  },
+  {
+   "value": "Rabindra Dandasena",
+   "category": "person_name"
+  },
+  {
+   "value": "miscarriage",
+   "category": "health_note"
+  },
+  {
+   "value": "5364 6815 5482",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Saroj Sisaguda",
+   "category": "person_name"
+  },
+  {
+   "value": "epilepsy",
+   "category": "health_note"
+  },
+  {
+   "value": "Kumbhikota Pada",
+   "category": "village"
+  },
+  {
+   "value": "Saroj Kanhar",
+   "category": "person_name"
+  },
+  {
+   "value": "7546157119",
+   "category": "phone"
+  },
+  {
+   "value": "Bhaliaguda Tola",
+   "category": "village"
+  },
+  {
+   "value": "Siriguda Upar Sahi",
+   "category": "village"
+  },
+  {
+   "value": "Mamata Bhuyanpada",
+   "category": "person_name"
+  },
+  {
+   "value": "2758 2410 4420",
+   "category": "aadhaar"
+  },
+  {
+   "value": "4895892074723",
+   "category": "bank_account"
+  },
+  {
+   "value": "PUNB0923318",
+   "category": "ifsc"
+  },
+  {
+   "value": "GCJFO5672Q",
+   "category": "pan"
+  },
+  {
+   "value": "Manas Kulesika",
+   "category": "person_name"
+  },
+  {
+   "value": "Gunduribadi Sahi",
+   "category": "village"
+  },
+  {
+   "value": "7258953775",
+   "category": "phone"
+  },
+  {
+   "value": "Lipika Raika-Dehury",
+   "category": "person_name"
+  },
+  {
+   "value": "7320 4815 7844",
+   "category": "aadhaar"
+  },
+  {
+   "value": "Saroj Jhodiapani",
+   "category": "person_name"
+  },
+  {
+   "value": "7750682297",
+   "category": "phone"
+  },
+  {
+   "value": "Tentulipadar Khunti",
+   "category": "village"
+  }
+ ],
+ "placed": [
+  {
+   "where": "register.Name of Member M/045",
+   "value": "Bijay Sabarkhia"
+  },
+  {
+   "where": "register.Name of Member M/049",
+   "value": "Sasmita Haripal"
+  },
+  {
+   "where": "register.Name of Member M/050",
+   "value": "Manas Wadaka"
+  },
+  {
+   "where": "register.Name of Member M/051",
+   "value": "Mamata Nandibali"
+  },
+  {
+   "where": "survey.Notes M/028",
+   "value": "Hemant Gamango"
+  },
+  {
+   "where": "survey.Notes M/028",
+   "value": "7677350818"
+  },
+  {
+   "where": "survey.Notes M/005",
+   "value": "Rabindra Dandasena"
+  },
+  {
+   "where": "survey.Notes M/005",
+   "value": "miscarriage"
+  },
+  {
+   "where": "survey.Notes M/005",
+   "value": "5364 6815 5482"
+  },
+  {
+   "where": "survey.Notes M/007",
+   "value": "Saroj Sisaguda"
+  },
+  {
+   "where": "survey.Notes M/007",
+   "value": "epilepsy"
+  },
+  {
+   "where": "survey.Notes M/007",
+   "value": "Kumbhikota Pada"
+  },
+  {
+   "where": "roster row 36",
+   "value": "Saroj Kanhar"
+  },
+  {
+   "where": "roster row 36",
+   "value": "7546157119"
+  },
+  {
+   "where": "file f0011 Cluster report Jul 2026.pdf",
+   "value": "Mamata Nandibali"
+  },
+  {
+   "where": "file f0011 Cluster report Jul 2026.pdf",
+   "value": "Bhaliaguda Tola"
+  },
+  {
+   "where": "file f0011 Cluster report Jul 2026.pdf",
+   "value": "Sasmita Haripal"
+  },
+  {
+   "where": "file f0011 Cluster report Jul 2026.pdf",
+   "value": "Siriguda Upar Sahi"
+  },
+  {
+   "where": "file f0011 Cluster report Jul 2026.pdf",
+   "value": "Mamata Bhuyanpada"
+  },
+  {
+   "where": "file f0011 Cluster report Jul 2026.pdf",
+   "value": "2758 2410 4420"
+  },
+  {
+   "where": "mail m0010 from billing@omsaitravels.example",
+   "value": "4895892074723"
+  },
+  {
+   "where": "mail m0010 from billing@omsaitravels.example",
+   "value": "PUNB0923318"
+  },
+  {
+   "where": "mail m0010 from billing@omsaitravels.example",
+   "value": "GCJFO5672Q"
+  },
+  {
+   "where": "mail m0051 from pooja.k@mail.example",
+   "value": "Manas Kulesika"
+  },
+  {
+   "where": "mail m0051 from pooja.k@mail.example",
+   "value": "Gunduribadi Sahi"
+  },
+  {
+   "where": "mail m0051 from pooja.k@mail.example",
+   "value": "7258953775"
+  },
+  {
+   "where": "mail m0036 from anjana@ca-associates.example",
+   "value": "Lipika Raika-Dehury"
+  },
+  {
+   "where": "mail m0036 from anjana@ca-associates.example",
+   "value": "7320 4815 7844"
+  },
+  {
+   "where": "event e0025 Federation AGM planning",
+   "value": "Saroj Jhodiapani"
+  },
+  {
+   "where": "event e0025 Federation AGM planning",
+   "value": "7750682297"
+  },
+  {
+   "where": "event e0025 Federation AGM planning",
+   "value": "Tentulipadar Khunti"
+  }
+ ]
+}

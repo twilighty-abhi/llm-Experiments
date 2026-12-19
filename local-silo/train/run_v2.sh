@@ -28,7 +28,7 @@ if has wait; then  # all 17 training-world runs finished (or 40 min passed)
 fi
 if has data; then
   log "data"
-  .venv/bin/python train/make_sft_self.py --runs "$RUNS" --oracle train/data --out "$DATA" --oracle-n "${ORACLE_N:-2600}" --oracle-kinds "${ORACLE_KINDS:-plan,answer,final}" \
+  .venv/bin/python train/make_sft_self.py --runs "$RUNS" --match "${MATCH:-}" ${WIDE:+--wide-oracle "$WIDE"} --oracle train/data --out "$DATA" --oracle-n "${ORACLE_N:-2600}" --oracle-kinds "${ORACLE_KINDS:-plan,answer,final}" \
     > "$OUT/data.log" 2>&1
   tail -20 "$OUT/data.log" | tee -a "$OUT/run_v2.log"
 fi

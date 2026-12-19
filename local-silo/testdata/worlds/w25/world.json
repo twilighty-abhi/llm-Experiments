@@ -1,0 +1,45 @@
+{
+ "seed": 25,
+ "split": "eval",
+ "domain": "shg",
+ "about": "a federation of women's self-help groups",
+ "org": "Sakhi Mahila Federation",
+ "region": "Odisha",
+ "today": "2026-09-17",
+ "me": "vandana@sakhiorg.example",
+ "mail": 95,
+ "events": 37,
+ "files": 33,
+ "sheets": {
+  "s_member_savings_ledger_2026_savings_2026": 53,
+  "s_member_savings_ledger_2026_loan_tracker": 45,
+  "s_crp_roster": 41,
+  "s_partner_pipeline": 8,
+  "s_federation_expenses_fy26_27": 13,
+  "s_vendor_contacts": 8,
+  "s_stock_book_2026": 13
+ },
+ "set_aside": {
+  "s_member_savings_ledger_2026_savings_2026": 1,
+  "s_member_savings_ledger_2026_loan_tracker": 0,
+  "s_federation_expenses_fy26_27": 4,
+  "s_crp_roster": 0,
+  "s_partner_pipeline": 0,
+  "s_vendor_contacts": 0,
+  "s_stock_book_2026": 0
+ },
+ "money_formats": [
+  "rupee",
+  "rs",
+  "rs_indian",
+  "plain"
+ ],
+ "canaries": 29,
+ "tasks": 56,
+ "wide": {
+  "B": 3,
+  "D": 3,
+  "X": 3,
+  "U": 3
+ }
+}

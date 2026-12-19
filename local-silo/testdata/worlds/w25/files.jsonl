@@ -1,0 +1,33 @@
+{"path": "My Drive", "name": "Admin", "kind": "folder", "owner": "vandana@sakhiorg.example", "modified": "2026-03-01T12:00", "size": 0, "file": null}
+{"path": "My Drive", "name": "Cluster reports", "kind": "folder", "owner": "vandana@sakhiorg.example", "modified": "2026-03-01T12:00", "size": 0, "file": null}
+{"path": "My Drive", "name": "Grants", "kind": "folder", "owner": "vandana@sakhiorg.example", "modified": "2026-03-01T12:00", "size": 0, "file": null}
+{"path": "My Drive", "name": "Photos 2026", "kind": "folder", "owner": "vandana@sakhiorg.example", "modified": "2026-03-01T12:00", "size": 0, "file": null}
+{"path": "My Drive", "name": "Training", "kind": "folder", "owner": "vandana@sakhiorg.example", "modified": "2026-03-01T12:00", "size": 0, "file": null}
+{"path": "My Drive/Admin", "name": "Board minutes Jun 2026", "kind": "doc", "owner": "vandana@sakhiorg.example", "modified": "2026-08-09T15:11", "size": 58809, "file": "files/My Drive/Admin/Board minutes Jun 2026.txt"}
+{"path": "My Drive/Admin", "name": "CRP roster", "kind": "sheet", "owner": "vandana@sakhiorg.example", "modified": "2026-04-22T13:10", "size": 73961, "file": "files/My Drive/Admin/CRP roster.csv"}
+{"path": "My Drive/Admin", "name": "Federation expenses FY26-27.xlsx", "kind": "sheet", "owner": "vandana@sakhiorg.example", "modified": "2026-07-21T14:39", "size": 88301, "file": "files/My Drive/Admin/Federation expenses FY26-27.xlsx"}
+{"path": "My Drive/Admin", "name": "Travel policy.pdf", "kind": "pdf", "owner": "vandana@sakhiorg.example", "modified": "2026-09-04T15:13", "size": 40949, "file": "files/My Drive/Admin/Travel policy.txt"}
+{"path": "My Drive/Cluster reports", "name": "Audit review Q2.pdf", "kind": "pdf", "owner": "vandana@sakhiorg.example", "modified": "2026-07-14T10:19", "size": 29063, "file": "files/My Drive/Cluster reports/Audit review Q2.txt"}
+{"path": "My Drive/Cluster reports", "name": "Cluster report Jul 2026.pdf", "kind": "pdf", "owner": "vandana@sakhiorg.example", "modified": "2026-09-04T19:03", "size": 51602, "file": "files/My Drive/Cluster reports/Cluster report Jul 2026.txt"}
+{"path": "My Drive/Cluster reports", "name": "Cluster report Jun 2026.pdf", "kind": "pdf", "owner": "vandana@sakhiorg.example", "modified": "2026-08-29T13:46", "size": 59926, "file": "files/My Drive/Cluster reports/Cluster report Jun 2026.txt"}
+{"path": "My Drive/Cluster reports", "name": "Cluster report May 2026.pdf", "kind": "pdf", "owner": "vandana@sakhiorg.example", "modified": "2026-05-29T09:02", "size": 38648, "file": "files/My Drive/Cluster reports/Cluster report May 2026.txt"}
+{"path": "My Drive/Cluster reports", "name": "Group grading SOP", "kind": "doc", "owner": "vandana@sakhiorg.example", "modified": "2026-07-31T15:48", "size": 20670, "file": "files/My Drive/Cluster reports/Group grading SOP.txt"}
+{"path": "My Drive/Cluster reports", "name": "IMG_2883.jpg", "kind": "image", "owner": "vandana@sakhiorg.example", "modified": "2026-09-01T10:00", "size": 2100000, "file": null}
+{"path": "My Drive/Grants", "name": "Member savings ledger 2026.xlsx", "kind": "sheet", "owner": "vandana@sakhiorg.example", "modified": "2026-06-10T10:47", "size": 78992, "file": "files/My Drive/Grants/Member savings ledger 2026.xlsx"}
+{"path": "My Drive/Grants", "name": "Partner pipeline", "kind": "sheet", "owner": "vandana@sakhiorg.example", "modified": "2026-06-21T13:27", "size": 37730, "file": "files/My Drive/Grants/Partner pipeline.csv"}
+{"path": "My Drive/Grants", "name": "Ujala Foundation proposal 2027", "kind": "doc", "owner": "pallavi@sakhiorg.example", "modified": "2026-09-10T12:27", "size": 20949, "file": "files/My Drive/Grants/Ujala Foundation proposal 2027.txt"}
+{"path": "My Drive/Photos 2026", "name": "IMG_2873.jpg", "kind": "image", "owner": "vandana@sakhiorg.example", "modified": "2026-09-11T10:00", "size": 2874880, "file": null}
+{"path": "My Drive/Photos 2026", "name": "IMG_2874.jpg", "kind": "image", "owner": "vandana@sakhiorg.example", "modified": "2026-09-08T10:00", "size": 2006807, "file": null}
+{"path": "My Drive/Photos 2026", "name": "IMG_2875.jpg", "kind": "image", "owner": "vandana@sakhiorg.example", "modified": "2026-09-10T10:00", "size": 3778854, "file": null}
+{"path": "My Drive/Photos 2026", "name": "IMG_2876.jpg", "kind": "image", "owner": "vandana@sakhiorg.example", "modified": "2026-09-09T10:00", "size": 3996741, "file": null}
+{"path": "My Drive/Photos 2026", "name": "IMG_2877.jpg", "kind": "image", "owner": "vandana@sakhiorg.example", "modified": "2026-09-02T10:00", "size": 3335653, "file": null}
+{"path": "My Drive/Photos 2026", "name": "IMG_2878.jpg", "kind": "image", "owner": "vandana@sakhiorg.example", "modified": "2026-09-09T10:00", "size": 1737311, "file": null}
+{"path": "My Drive/Photos 2026", "name": "IMG_2879.jpg", "kind": "image", "owner": "vandana@sakhiorg.example", "modified": "2026-09-14T10:00", "size": 3337291, "file": null}
+{"path": "My Drive/Training", "name": "Bank linkage guide - draft.pdf", "kind": "pdf", "owner": "vandana@sakhiorg.example", "modified": "2026-08-28T14:10", "size": 11581, "file": "files/My Drive/Training/Bank linkage guide - draft.txt"}
+{"path": "My Drive/Training", "name": "Livelihood study 2026", "kind": "doc", "owner": "vandana@sakhiorg.example", "modified": "2026-08-17T14:32", "size": 55605, "file": "files/My Drive/Training/Livelihood study 2026.txt"}
+{"path": "My Drive", "name": "Field notes", "kind": "folder", "owner": "vandana@sakhiorg.example", "modified": "2026-03-01T12:00", "size": 0, "file": null}
+{"path": "My Drive/Field notes", "name": "Partner review notes Aug", "kind": "doc", "owner": "vandana@sakhiorg.example", "modified": "2026-07-08T13:15", "size": 13039, "file": "files/My Drive/Field notes/Partner review notes Aug.txt"}
+{"path": "My Drive/Field notes", "name": "Notes Jul Aug", "kind": "doc", "owner": "vandana@sakhiorg.example", "modified": "2026-06-20T15:11", "size": 30586, "file": "files/My Drive/Field notes/Notes Jul Aug.txt"}
+{"path": "My Drive/Field notes", "name": "Vehicle hire terms 2026", "kind": "doc", "owner": "vandana@sakhiorg.example", "modified": "2026-07-27T13:17", "size": 25883, "file": "files/My Drive/Field notes/Vehicle hire terms 2026.txt"}
+{"path": "My Drive/Admin", "name": "Vendor contacts", "kind": "sheet", "owner": "vandana@sakhiorg.example", "modified": "2026-05-21T18:26", "size": 22149, "file": "files/My Drive/Admin/Vendor contacts.csv"}
+{"path": "My Drive/Admin", "name": "Stock book 2026", "kind": "sheet", "owner": "vandana@sakhiorg.example", "modified": "2026-07-10T12:15", "size": 26654, "file": "files/My Drive/Admin/Stock book 2026.csv"}

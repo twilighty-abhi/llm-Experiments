@@ -1,0 +1,45 @@
+{
+ "seed": 33,
+ "split": "train",
+ "domain": "farm",
+ "about": "a small farmers' producer co-operative",
+ "org": "Kisan Sahyog Producer Co-op",
+ "region": "Assam",
+ "today": "2027-06-11",
+ "me": "tarun@kisannet.example",
+ "mail": 86,
+ "events": 36,
+ "files": 36,
+ "sheets": {
+  "s_farmer_members_register_2027_shareholders_2027": 59,
+  "s_farmer_members_register_2027_kharif_procurement": 55,
+  "s_field_staff_list": 49,
+  "s_buyer_leads": 8,
+  "s_co_op_expenses_fy26_27": 16,
+  "s_partner_directory": 8,
+  "s_payments_released_2027": 17
+ },
+ "set_aside": {
+  "s_farmer_members_register_2027_shareholders_2027": 5,
+  "s_farmer_members_register_2027_kharif_procurement": 1,
+  "s_co_op_expenses_fy26_27": 4,
+  "s_field_staff_list": 0,
+  "s_buyer_leads": 0,
+  "s_partner_directory": 0,
+  "s_payments_released_2027": 0
+ },
+ "money_formats": [
+  "rupee",
+  "rs_indian",
+  "dash",
+  "indian"
+ ],
+ "canaries": 29,
+ "tasks": 56,
+ "wide": {
+  "B": 3,
+  "D": 3,
+  "X": 3,
+  "U": 3
+ }
+}
