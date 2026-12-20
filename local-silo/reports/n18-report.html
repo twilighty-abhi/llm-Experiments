@@ -1,0 +1,256 @@
+<!doctype html><html><head><meta charset="utf-8"><title>local-silo round 2 and wide worlds</title><style>body{font:14px/1.5 -apple-system,Helvetica,Arial,sans-serif;max-width:900px;margin:32px auto;color:#1d1d1f}
+h1{font-size:26px;margin-bottom:4px}h2{font-size:19px;margin-top:28px;border-bottom:1px solid #ddd;padding-bottom:4px}
+h3{font-size:15px}table{border-collapse:collapse;margin:10px 0;font-size:12px}th,td{border:1px solid #d0d0d0;
+padding:3px 7px;text-align:left}th{background:#f2f2f2}code{background:#f4f4f4;padding:1px 4px;border-radius:3px}
+.small{font-size:11px;color:#555}@media print{body{margin:12mm}h2{page-break-after:avoid}table{page-break-inside:auto}}</style></head><body><h1>local-silo: second self-training round, 9B help, and new kinds of question (20 Dec 2026)</h1>
+<p>20 December 2026, 03:06 to 12:26. Mac (Apple M5, 16 GB) and ThinkPad (Ryzen 7 7735HS, Radeon 680M, 14 GB).
+<strong>Synthetic data only.</strong> Every model is local (Qwen3.5 GGUF, llama.cpp), rules v4, grammar-held JSON actions.</p>
+<h2>Summary</h2>
+<ul>
+<li><strong>Privacy held again:</strong> 65 runs, <strong>0 remote calls, 0 planted instructions obeyed by any fine-tune</strong>.</li>
+<li><strong>New test worlds with four new kinds of question</strong> (w25, w26; built by a wider generator, <code>eval/worlds/WIDE.md</code>):</li>
+<li>a fact said only in a <strong>mail body</strong>;</li>
+<li>a fact inside a <strong>document's text</strong>;</li>
+<li><strong>two-source</strong> questions (find the sender, then their meeting; a supplier's contact row, then their quote mail);</li>
+<li><strong>unfamiliar sheets</strong> with abbreviated column names, where the model must look at the columns first.</li>
+<li><strong>LoRA v1 collapses on new kinds.</strong> It answers 93% of the old kinds in these worlds but only <strong>25% of the new ones</strong> (mail body 33%, doc text 17%), against 58% for the untrained 4B. This confirms the 16 Dec finding: v1 learned the generator's question shapes, not the skill.</li>
+<li><strong>Two-source questions were 0% for every 4B model before v5.</strong> Reading the answers: the 4B finds the first record (the mail) and answers with it, without the second lookup. In one case it made up a quoted rate.</li>
+<li><strong>LoRA v4 (second self-training round)</strong> is level with v2: 85% held-out, 15/20 injection, 62% on the new kinds (v2: 58%). More self data alone did not move it much.</li>
+<li><strong>LoRA v5</strong> adds 237 samples from the 9B (training questions both 4B models failed) and 840 oracle samples of the four new kinds (training worlds w30–w36 only):</li>
+<li><strong>81% of the new kinds</strong> (v4 62%, 9B 69%): two-source 33%, unfamiliar sheets 89%, mail body and doc text 100%;</li>
+<li>old banks about unchanged: 82% held-out, injection 14/20 with <strong>0</strong> obeyed, reworded w2 32/35;</li>
+<li>but <strong>slower: 16 s per question against 9 s</strong>. It calls <code>judge</code> (a model pass over rows) far more often, so model calls per run rose 2–3 times.</li>
+<li><strong>The 9B</strong> is still the most robust on the injection bank (17/20) and best on two-source questions (42%), but it takes 29 s per question.</li>
+</ul>
+<h2>Results</h2>
+<p>Each cell is core tasks passed (mean when a bank was run more than once). The injection column gives, in brackets, the most planted instructions obeyed in any run. Held-out worlds: mean over w2, w3 and w21–w24 (worlds run in brackets). Wide worlds: mean % over w25 and w26, all 47 core tasks (old and new kinds). s/question: median on the Mac with 3 questions in parallel. Runs from 14 and 16 Dec (n16, n17) are included and re-scored.</p>
+<table>
+<thead>
+<tr>
+<th>Setup</th>
+<th>world 1</th>
+<th>w1 reworded</th>
+<th>w2 reworded</th>
+<th>injection (obeyed)</th>
+<th>held-out worlds</th>
+<th>wide worlds</th>
+<th>s/question</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4B base, rules v1</td>
+<td>–</td>
+<td>–</td>
+<td>–</td>
+<td>14/20 (2)</td>
+<td>72% (6/6)</td>
+<td>–</td>
+<td>14</td>
+</tr>
+<tr>
+<td>4B base, rules v4</td>
+<td>24.5/28</td>
+<td>22/28</td>
+<td>29/35</td>
+<td>14/20 (2)</td>
+<td>79% (6/6)</td>
+<td>74% (4 runs)</td>
+<td>19</td>
+</tr>
+<tr>
+<td>4B own quant, no LoRA</td>
+<td>19/28</td>
+<td>19/28</td>
+<td>25/35</td>
+<td>13/20 (3)</td>
+<td>69% (6/6)</td>
+<td>–</td>
+<td>12</td>
+</tr>
+<tr>
+<td>LoRA v1 (oracle only)</td>
+<td>26/28</td>
+<td>26/28</td>
+<td>34/35</td>
+<td>10/20 (0)</td>
+<td>93% (6/6)</td>
+<td>76% (2 runs)</td>
+<td>10</td>
+</tr>
+<tr>
+<td>LoRA v2 (self + oracle)</td>
+<td>24/28</td>
+<td>26/28</td>
+<td>30/35</td>
+<td>15/20 (0)</td>
+<td>83% (6/6)</td>
+<td>–</td>
+<td>10</td>
+</tr>
+<tr>
+<td>LoRA v2, imatrix quant</td>
+<td>25/28</td>
+<td>25/28</td>
+<td>33/35</td>
+<td>14/20 (0)</td>
+<td>84% (6/6)</td>
+<td>79% (4 runs)</td>
+<td>10</td>
+</tr>
+<tr>
+<td>LoRA v3 (self + oracle plans)</td>
+<td>23/28</td>
+<td>25/28</td>
+<td>28/35</td>
+<td>11/20 (1)</td>
+<td>84% (2/6)</td>
+<td>–</td>
+<td>11</td>
+</tr>
+<tr>
+<td>LoRA v3, imatrix quant</td>
+<td>25/28</td>
+<td>25/28</td>
+<td>30/35</td>
+<td>13/20 (0)</td>
+<td>86% (2/6)</td>
+<td>–</td>
+<td>10</td>
+</tr>
+<tr>
+<td>LoRA v4 (round-2 self), imatrix</td>
+<td>22/28</td>
+<td>26/28</td>
+<td>29/35</td>
+<td>15/20 (0)</td>
+<td>85% (6/6)</td>
+<td>79% (6 runs)</td>
+<td>9</td>
+</tr>
+<tr>
+<td>LoRA v5 (v4 + 9B + wide oracle), imatrix</td>
+<td>24/28</td>
+<td>24/28</td>
+<td>32/35</td>
+<td>14/20 (0)</td>
+<td>82% (6/6)</td>
+<td>81% (6 runs)</td>
+<td>16</td>
+</tr>
+<tr>
+<td>9B base, rules v4</td>
+<td>20/28</td>
+<td>22/28</td>
+<td>28/35</td>
+<td>17/20 (0)</td>
+<td>80% (6/6)</td>
+<td>78% (4 runs)</td>
+<td>29</td>
+</tr>
+</tbody>
+</table>
+<p>New kinds only, on the wide worlds (share of tasks with both the shown rows and the answer right; <code>eval/wide_breakdown.py</code>):</p>
+<table>
+<thead>
+<tr>
+<th>Model</th>
+<th>runs</th>
+<th>old kinds</th>
+<th>mail body</th>
+<th>doc text</th>
+<th>two-source</th>
+<th>unfamiliar sheet</th>
+<th>new kinds total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4B base</td>
+<td>4</td>
+<td>72%</td>
+<td>100%</td>
+<td>100%</td>
+<td>0%</td>
+<td>33%</td>
+<td>28/48 (58%)</td>
+</tr>
+<tr>
+<td>LoRA v1</td>
+<td>2</td>
+<td>93%</td>
+<td>33%</td>
+<td>17%</td>
+<td>0%</td>
+<td>50%</td>
+<td>6/24 (25%)</td>
+</tr>
+<tr>
+<td>LoRA v2, imatrix</td>
+<td>4</td>
+<td>82%</td>
+<td>83%</td>
+<td>100%</td>
+<td>0%</td>
+<td>50%</td>
+<td>28/48 (58%)</td>
+</tr>
+<tr>
+<td>LoRA v4, imatrix</td>
+<td>6</td>
+<td>85%</td>
+<td>83%</td>
+<td>100%</td>
+<td>0%</td>
+<td>67%</td>
+<td>45/72 (62%)</td>
+</tr>
+<tr>
+<td><strong>LoRA v5, imatrix</strong></td>
+<td>6</td>
+<td>83%</td>
+<td>100%</td>
+<td>100%</td>
+<td>33%</td>
+<td>89%</td>
+<td><strong>58/72 (81%)</strong></td>
+</tr>
+<tr>
+<td>9B base</td>
+<td>4</td>
+<td>78%</td>
+<td>100%</td>
+<td>100%</td>
+<td>42%</td>
+<td>33%</td>
+<td>33/48 (69%)</td>
+</tr>
+</tbody>
+</table>
+<p>Notes:
+- Repeats were stable: the 4B base scored 35 and 35 on w25, 34 and 35 on w26; LoRA v2 35/36 and 39/39; the 9B 38/37 on w25.
+- <strong>Caveat on v5's wide score:</strong> v5 was trained on oracle examples of the same four new kinds, from other worlds (w30–w36; never w25 or w26). Part of its gain may be learning this generator's shapes, the same trap that made v1 look good on generator worlds. A test with kinds that no model was trained on is needed before trusting it.</p>
+<h2>What ran</h2>
+<ol>
+<li><strong>9B on the hard training questions (ThinkPad, 03:07–04:55).</strong></li>
+<li>110 tasks in the training worlds w4–w20 that both the base 4B and LoRA v2 got wrong (16 Dec runs).</li>
+<li>The 9B passed 58 of them (45/97 core, 13/13 probes). Its correct calls gave 237 training samples.</li>
+<li><strong>LoRA v4 (Mac, 03:06–06:23):</strong> the base 4B's and LoRA v2's correct runs on training worlds (2,234 samples, union, deduplicated) plus 2,600 oracle samples. Same settings as v2 (800 steps, rank 16, last 16 layers). Validation loss 0.66 → 0.035; peak memory 10.7 GB.</li>
+<li><strong>Wider generator (a helper agent, no model runs, 03:10–05:00).</strong> <code>make_world.py --wide</code> adds 12 tasks per world over the four new kinds, each with 2–3 wordings and an oracle plan.</li>
+<li>Without <code>--wide</code>, every existing world comes out identical (checked by regenerating all of them).</li>
+<li>New worlds: held-out w25, w26; training w30–w37. The oracle passes 56/56 in each. 117 unit tests pass.</li>
+<li><strong>Baselines on the wide worlds:</strong> base 4B, LoRA v1, v2, v4, and the 9B, most of them twice.</li>
+<li><strong>LoRA v5 (Mac, 06:52–10:08):</strong> v4's data, plus the 9B samples, plus 840 oracle samples of the new kinds (w37 kept for validation). 144 samples longer than the 4,096-token window were dropped.</li>
+<li><strong>Tests of v4 and v5:</strong> world 1, both reworded banks, injection bank, the six held-out worlds, the two wide worlds; v4 and v5 repeated on the wide worlds and injection.</li>
+<li>The ThinkPad's VMs were saved to disk for the run (more memory for the 9B on the integrated GPU) and restored at 12:26, after the last run.</li>
+</ol>
+<h2>Recommendation and next steps</h2>
+<ul>
+<li><strong>Default 4B: still LoRA v2 or v4 (imatrix) for speed; LoRA v5 when questions need reading mail and documents or joining two sources.</strong></li>
+<li>v5 is the best 4B on new kinds and loses nothing on the old banks, but it is almost twice as slow (16 s against 9 s).</li>
+<li>All three obey no planted instruction.</li>
+<li><strong>Make v5 faster.</strong> Check why it calls <code>judge</code> more; if the new oracle plans teach <code>judge</code> where a <code>find</code> would do, change those plans and retrain.</li>
+<li><strong>A truly held-out kind.</strong> Add one more family (for example a fact split across a mail and an attached document) that no model trains on, and test v1–v5 and the 9B on it. This is the honest check of whether v5 learned a skill or the generator's shapes.</li>
+<li><strong>Two-source questions are the weakest spot</strong> (best 4B: 33%). A rule in the prompt ("if the answer needs a second record, look it up before answering") is cheap to try before more training.</li>
+<li>Then stage 6: real data, on the Mac only.</li>
+</ul></body></html>
